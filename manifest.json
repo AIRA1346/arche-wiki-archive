@@ -1,6 +1,6 @@
 {
   "format": "arche-static-wiki-fallback-v1",
-  "generatedAt": "2026-12-06T13:02:11.780Z",
+  "generatedAt": "2026-12-06T14:31:16.785Z",
   "siteOrigin": "https://wiki.akashalibrary.com",
   "pageCount": 140,
   "imageCount": 16,
@@ -166,8 +166,8 @@
     "w/hardened-steel/index.html": "391a3e48b10ee5ff4c9f9a3192d039dc8f75b86c3b9ffffe55252de371f81fa1",
     "w/whitestone-crossing/index.html": "7107c0fe2de638ff2f4209c958656c95f36cddeb590194015a98c07f26e89c57",
     "w/whitestone-oath-stele/index.html": "8322e0207bd7006b89fdbc1a2109c7260ff5e4de6be109d5387838167aa4be7f",
-    "index.html": "04eac2bbc35e12e22e2d70a9eb3f0166f62102d32f465a173f11dd750d282ab6",
+    "index.html": "035879833a96c70b2863b3b150e4369260ad2d6d243d8c9aebe8bc02c2c49ac4",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "world-graph.json": "c3fd4657efde9a44da175fac92934ed9748561236f3772cd16aa53376729014e"
+    "world-graph.json": "1954251bd228959da94f3303dcd10fa35eb8303d3f677a42479b571e104b4a1f"
   }
 }
