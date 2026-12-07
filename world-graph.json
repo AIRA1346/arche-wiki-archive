@@ -11,18 +11,18 @@
   },
   "stats": {
     "nodeCount": 150,
-    "edgeCount": 1760,
+    "edgeCount": 1786,
     "typedEdgeCount": 360,
     "directionalEdgeCount": 44,
     "translatedNodeCount": 150,
     "coverImageCount": 25,
     "globePinCount": 35,
-    "openQuestionCount": 26,
+    "openQuestionCount": 28,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 119,
+      "truth": 122,
       "belief": 29,
-      "open": 26
+      "open": 28
     },
     "readiness": {
       "totalPlaces": 34,
@@ -59,7 +59,7 @@
         "ko": "태초의 층위 결합기(제0기)부터 다종족 정착, 고대 첨탑, 대단층 파열, 광역 협약을 거쳐 현재의 교차 위기(제5기)까지 이어지는 아르케 대륙 6대 시대 역사 허브.",
         "en": "The six-era historical hub of Arche spanning from the Primordial Planar Binding (Era 0) through multi-species settlement, ancient spires, the Great Fault Rupture, and macro-regional accords to the living Era 5 present."
       },
-      "currentRevision": 2
+      "currentRevision": 3
     },
     {
       "order": 1,
@@ -72,7 +72,7 @@
         "ko": "물질층과 에테르층이 처음 한 좌표에 겹쳐 행성 영맥 순환과 360일/54일 주기가 정착한 태초의 시대와, 이를 각기 다르게 기억하는 다원 창세 신화.",
         "en": "The primordial era when the Material Layer and Ether Layer first overlapped on shared coordinates—establishing planetary leyline circulation and the 360-day/54-day cycles—and the plural creation myths remembering it differently."
       },
-      "currentRevision": 1
+      "currentRevision": 2
     },
     {
       "order": 2,
@@ -85,7 +85,7 @@
         "ko": "30개 종족이 각 권역의 지맥·기후·감각 환경에 적응하며 분화하고, 간조기와 재해를 넘기기 위해 최초의 서약비와 다원 신앙을 세운 고대 전기.",
         "en": "The early ancient age when thirty species adapted to regional leylines, climates, and sensory environments to diverge, raising the first oath steles and plural faiths to survive low tides and disasters."
       },
-      "currentRevision": 1
+      "currentRevision": 2
     },
     {
       "order": 3,
@@ -98,7 +98,7 @@
         "ko": "자연 구배 기반의 고대 마나 첨탑과 지하 회로, 초기 기계종·배양체 공방이 번영했으나, 54일 간조기를 억지로 없애려 한 과출력 인출로 지층 피로가 누적된 시대.",
         "en": "An era when gradient-powered Ancient Mana Spires, subterranean circuits, and early Machine-Kin and Homunculus workshops flourished—yet over-output extraction aimed at abolishing the 54-day low tide accumulated fatal crustal fatigue."
       },
-      "currentRevision": 1
+      "currentRevision": 2
     },
     {
       "order": 4,
@@ -111,7 +111,7 @@
         "ko": "대간조기와 고대 첨탑 과출력이 충돌해 대륙 지맥이 파열하며 4대 특수 구역이 탄생하고, 만능 마법의 종말과 현대 분산 생존 철학이 자리 잡은 대재앙기.",
         "en": "The cataclysmic era when a great low tide collided with Ancient Spire over-extraction, rupturing continental leylines to birth the Four Special Zones and ushering in the end of omnipotent magic and modern decentralized survival."
       },
-      "currentRevision": 1
+      "currentRevision": 2
     },
     {
       "order": 5,
@@ -124,7 +124,7 @@
         "ko": "대단층 파열의 교훈 위에 5대 마법 학파와 공방 길드, 자유 배양체 조합이 출범하고, 조간대 나루·심연 단층 등 광역 협약 체계가 제도화된 재건기.",
         "en": "The reconstruction era built on the lessons of the Great Fault Rupture, founding the Five Magic Schools, Artisan Guilds, and Free Homunculus Cooperative while institutionalizing macro-regional accords across the tidal port and abyssal fault."
       },
-      "currentRevision": 2
+      "currentRevision": 3
     },
     {
       "order": 6,
@@ -817,9 +817,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "4464c3fb5142f2147e8241518954132b2838b6e6543e2a81c0d2b0826acca4a9",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "e42c7a22321b557c91e9526424e393d82b9997d460a4d8a1ebf7884fac5a9d89",
+      "updatedAt": "2026-12-07T15:15:47.618Z",
       "title": {
         "ko": "천사",
         "en": "Angel"
@@ -1527,9 +1527,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "93db348abc5946a802076ac6dc3f2c165f796f314b5eeff3520ef2c610069d36",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "f8f12788123f06d1713168149379b8ff230359c660f2d5a4b4baef6b48d798bd",
+      "updatedAt": "2026-12-07T15:15:47.744Z",
       "title": {
         "ko": "v6.0 핵심 규칙 확정 판결집",
         "en": "v6.0 Core Canon Rulings Compendium"
@@ -1547,7 +1547,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 0,
         "open": 0
       },
@@ -1798,9 +1798,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "1e1c5d00f81a42a27b9417cac7826dbcba74e6456fc8c911e18bc3e1c3a1e7b6",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "bcb9004e5c4ecbec1ba8d1f0d1a983178eb149bdb082b76756f4c64830c64d1b",
+      "updatedAt": "2026-12-07T15:15:47.694Z",
       "title": {
         "ko": "문명·체격 스케일·다종족 법과 전투 규칙",
         "en": "Civilization, Body Scales, Multi-Species Law & Combat Rules"
@@ -1821,9 +1821,9 @@
       "perspectives": {
         "truth": 1,
         "belief": 0,
-        "open": 0
+        "open": 1
       },
-      "openQuestionCount": 0,
+      "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/civilization-habitat-combat"
     },
     {
@@ -1870,9 +1870,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "03e6b051071fbab2398c9f2545fc2d2345edc9b2115ed2d6a6a5fc8fdae24b67",
-      "updatedAt": "2026-12-06T10:18:32.291Z",
+      "currentRevision": 3,
+      "contentSha256": "5ca749cf0617ea2ea1357a89c372eb01f1c0b4c9ed2f92f66f4c1e6f27ff0522",
+      "updatedAt": "2026-12-07T15:15:47.770Z",
       "title": {
         "ko": "아르케 대륙 연대기 총람",
         "en": "Continental Chronology Overview"
@@ -2102,16 +2102,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "7ac3648dbcf9c119a2e02b7aed14ea62cd9282166423ff5bc61c274f28704cd9",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "6263e74af71671035b2f1bdd147d7900c15ac8a2813271bda3f5fc2e58eb02b7",
+      "updatedAt": "2026-12-07T15:15:47.607Z",
       "title": {
         "ko": "다크엘프",
         "en": "Dark Elf"
       },
       "summary": {
         "ko": "거칠고 불안정한 심연·암반 단층 마나에 맞춰 회로를 차폐·단련해 온 엘프의 환경·문화 분파.",
-        "en": "Subterranean elven branch adapted to low-light fungal underways and fractured deep veins through tactile vibration and bioluminescent symbiosis."
+        "en": "An environmental and cultural branch of Elves who honed circuit shielding and pressure dispersion within the harsh subterranean faults of Abyss Canyon."
       },
       "aliases": [
         "Dark Elf",
@@ -2999,9 +2999,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "0e22dc52c848b98d28df5b1d0ae78e4bc10938bd7cae136c733830cfa2690334",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "f6385aa75d50653b80a68e177cd96449d82b624972c517c889cd912fb97e8b89",
+      "updatedAt": "2026-12-07T15:15:47.631Z",
       "title": {
         "ko": "생태 4단계 스펙트럼과 마나 오염",
         "en": "Four-Tier Ecological Spectrum & Mana Pollution"
@@ -3035,16 +3035,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "12452c91736b546a2593f712b9311be2d7c61cc2ea21dc8a2707064e75877832",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "3029adc493ad825761e2afcfc10b5a2fbfe843d4afa9336c7a72257a2b24c2a9",
+      "updatedAt": "2026-12-07T15:15:47.542Z",
       "title": {
         "ko": "엘프",
         "en": "Elf"
       },
       "summary": {
         "ko": "유기 육체와 높은 에테르 결합도를 함께 지닌 경계 공명 종족. 환경과 수련에 따라 하이엘프·다크엘프로 분화한다.",
-        "en": "Long-lived watershed-attuned hominids whose auditory-ether resonance organs evolved in symbiosis with Silver Forest root conduits."
+        "en": "A boundary-resonance species combining an organic body with high Ether coupling, diverging by habitat and discipline into High Elves and Dark Elves."
       },
       "aliases": [
         "Elf",
@@ -3100,9 +3100,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "cc12b73cb670a200020cc32fa36f61fcf64b1ed481edbf92fb21a9cc0cb3e442",
-      "updatedAt": "2026-11-26T09:24:45.892Z",
+      "currentRevision": 2,
+      "contentSha256": "fb69204de4a7611f612f3cbb75f4c6fd04bdff6ad1aa0791dc1ce8376aa6695f",
+      "updatedAt": "2026-12-07T15:15:47.782Z",
       "title": {
         "ko": "제0기 · 층위 결합기와 다원 창세 전승",
         "en": "Era 0 · Planar Binding & Plural Creation Myths"
@@ -3136,9 +3136,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "5bd22698b5ce5f52b2445750632c221849bd7ee118e73d0d376cb722ea70b405",
-      "updatedAt": "2026-11-26T09:24:45.903Z",
+      "currentRevision": 2,
+      "contentSha256": "ae240716cbefe6eb8ac680dd64a1cf0ed266e98ab5f2f0b661798f20bc177a51",
+      "updatedAt": "2026-12-07T15:15:47.794Z",
       "title": {
         "ko": "제1기 · 다종족 정착과 분화의 시대",
         "en": "Era 1 · Age of Multi-Species Settlement & Divergence"
@@ -3172,9 +3172,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "6926beed7cb50547a4c3a550e6c0f7fe43d3c451ad7dee761680992a17238f07",
-      "updatedAt": "2026-11-26T09:24:45.907Z",
+      "currentRevision": 2,
+      "contentSha256": "3ffbe0e61026f84146faa0aefa63c6c86f328662dd8269c0423127ab8d8854bb",
+      "updatedAt": "2026-12-07T15:15:47.804Z",
       "title": {
         "ko": "제2기 · 고대 유적과 첨탑의 시대",
         "en": "Era 2 · Age of Ancient Ruins & Spires"
@@ -3208,9 +3208,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "0d82553a06c79c024f577d0dc94169c3e00c6209a98103398da0c846c689f997",
-      "updatedAt": "2026-11-26T09:24:45.911Z",
+      "currentRevision": 2,
+      "contentSha256": "eeb8cda813d785457191541cc7ff8351a22f857e66eeb061e1a62ded2da760c4",
+      "updatedAt": "2026-12-07T15:15:47.815Z",
       "title": {
         "ko": "제3기 · 대단층 파열과 침묵의 시대",
         "en": "Era 3 · The Great Fault Rupture & Age of Silence"
@@ -3245,9 +3245,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "1d2c717c0c118011b57d89cee2e67e5761697faf1ac8b2a2ffe274170cdfb31c",
-      "updatedAt": "2026-12-06T10:18:32.317Z",
+      "currentRevision": 3,
+      "contentSha256": "47df027e1e5917ecca753a96f5362e544d7ed6f0e7ffa908fc389c985ed9beed",
+      "updatedAt": "2026-12-07T15:15:47.837Z",
       "title": {
         "ko": "제4기 · 학파·길드와 광역 협약의 시대",
         "en": "Era 4 · Age of Schools, Guilds & Macro-Regional Accords"
@@ -3519,9 +3519,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "94a6a927468945ea67e6242d41a7ba527b9121a4b896e044b713ac0cfc729473",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "2c4afaf2e557a550cf1f5dafb193da45ed1b31101318f4ed856192a4b5f4dd64",
+      "updatedAt": "2026-12-07T15:15:47.735Z",
       "title": {
         "ko": "신앙·서약·5대 학파와 길드 규칙",
         "en": "Faith, Oaths, Five Magic Schools & Guild Rules"
@@ -3685,9 +3685,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "a6dab929c0fcd3b498239ffc07f80105b8d371a9f4dcebd0072f2d34a98e6af3",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "bbc3d16bcd67351bbdfc2e09d1e8c4033b20269c8e58c75594b5e76bd636d4a0",
+      "updatedAt": "2026-12-07T15:15:47.673Z",
       "title": {
         "ko": "4층 경계 우주론과 고차 간섭 규칙",
         "en": "Four-Plane Boundary Cosmology & Higher-Order Interference"
@@ -4384,16 +4384,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "2ff3bad626cc95a3ab917b96a6870999e5e95900428e0d5cc0fe72b97bed91fb",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "152f711597843aa56aebc00d5a960de4a897931f18bf51288fefcf29b61b943c",
+      "updatedAt": "2026-12-07T15:15:47.595Z",
       "title": {
         "ko": "하이엘프",
         "en": "High Elf"
       },
       "summary": {
         "ko": "완만하고 맑은 고밀도 식생 마나 흐름에 회로를 조율해 온 엘프의 환경·문화 분파.",
-        "en": "Spire-dwelling elven branch adapted to high-density amplified Ether around Ancient Mana Spires, trading rugged mobility for precision phase control."
+        "en": "An environmental and cultural branch of Elves tuned to the lucid, gentle vegetative Mana watersheds of Silver Forest."
       },
       "aliases": [
         "High Elf",
@@ -4671,9 +4671,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "10f51f9f911ac8f9cb079943c4902135903833c88adcd8723d4de2ebbf97f1e0",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "d6584c894a11045a3bc1ada29d546d6af7505d7057d8fbb512b6493d1b3733f2",
+      "updatedAt": "2026-12-07T15:15:47.663Z",
       "title": {
         "ko": "의식·치유·질병과 종간 경계 규칙",
         "en": "Consciousness, Healing, Disease & Cross-Species Boundaries"
@@ -4694,9 +4694,9 @@
       "perspectives": {
         "truth": 2,
         "belief": 1,
-        "open": 0
+        "open": 1
       },
-      "openQuestionCount": 0,
+      "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/life-healing-soul-boundaries"
     },
     {
@@ -4773,9 +4773,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "6b262b138e06cb20d49b7d855a1d831807c763968a4dd4cace2ed75ac6745811",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "2a969787cf7b22248f681e8d43cff118941e7b0b2a96e3bab1f7cbe590b541a9",
+      "updatedAt": "2026-12-07T15:15:47.719Z",
       "title": {
         "ko": "광역 영맥·기후와 3대 교통 규칙",
         "en": "Macro-Leylines, Climate & Three Transit Networks"
@@ -4793,7 +4793,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 0,
         "open": 0
       },
@@ -5351,9 +5351,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "c1e97b67745f1893fd8fa6f79ae532ca2b0cf09ea64ffa5814e8d41ecc041bb9",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "fd5ae9e87f27785d832ac9b761ba1c8fe05aeda3385cb421d7c35a6f62239156",
+      "updatedAt": "2026-12-07T15:15:47.758Z",
       "title": {
         "ko": "다종족 교역·화폐와 감각 계량 표준",
         "en": "Multi-Species Trade, Currency & Sensory Metrology Standards"
@@ -5371,7 +5371,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 0,
+        "truth": 1,
         "belief": 0,
         "open": 0
       },
@@ -8089,6 +8089,14 @@
     },
     {
       "from": "angel",
+      "to": "oathstone-granite",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "angel",
       "to": "red-scar-plateau",
       "relation": null,
       "relationEn": null,
@@ -9713,6 +9721,22 @@
     },
     {
       "from": "canon-rulings-v6",
+      "to": "civilization-habitat-combat",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "canon-rulings-v6",
+      "to": "continental-chronology",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "canon-rulings-v6",
       "to": "dragon-palace",
       "relation": null,
       "relationEn": null,
@@ -9726,6 +9750,14 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "canon-rulings-v6",
+      "to": "ecology-pollution-rules",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "canon-rulings-v6",
@@ -9746,6 +9778,14 @@
     {
       "from": "canon-rulings-v6",
       "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "canon-rulings-v6",
+      "to": "faith-schools-guilds",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -9817,6 +9857,14 @@
     },
     {
       "from": "canon-rulings-v6",
+      "to": "macro-leyline-climate-transport",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "canon-rulings-v6",
       "to": "mana",
       "relation": null,
       "relationEn": null,
@@ -9834,6 +9882,14 @@
     {
       "from": "canon-rulings-v6",
       "to": "medusa",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "canon-rulings-v6",
+      "to": "multi-species-trade-currency",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -10233,6 +10289,14 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "fairy",
       "relation": null,
       "relationEn": null,
@@ -10297,7 +10361,23 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "magic-circuit-cost",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "material-four-axes",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -10342,6 +10422,14 @@
       "relationEn": "Linked Rule",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "shadow-circuit",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "civilization-habitat-combat",
@@ -11142,6 +11230,14 @@
       "relationEn": "Homeland",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "dark-elf",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "dark-elf",
@@ -12601,6 +12697,14 @@
     },
     {
       "from": "ecology-pollution-rules",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ecology-pollution-rules",
       "to": "cerberus",
       "relation": null,
       "relationEn": null,
@@ -12618,6 +12722,14 @@
     {
       "from": "ecology-pollution-rules",
       "to": "dragonbone-stabilized",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ecology-pollution-rules",
+      "to": "ether-dead-zone",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -12649,6 +12761,14 @@
     },
     {
       "from": "ecology-pollution-rules",
+      "to": "qilin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ecology-pollution-rules",
       "to": "rift-scarred-mines",
       "relation": null,
       "relationEn": null,
@@ -12658,6 +12778,14 @@
     {
       "from": "ecology-pollution-rules",
       "to": "rift-seal-alloy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ecology-pollution-rules",
+      "to": "spirit-fox",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -12681,6 +12809,14 @@
     },
     {
       "from": "ecology-pollution-rules",
+      "to": "vent-shell-symbiote",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ecology-pollution-rules",
       "to": "wild-slime",
       "relation": null,
       "relationEn": null,
@@ -12694,6 +12830,14 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "ecology-pollution-rules",
+      "to": "world-clock-ether-tide",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "ecology-pollution-rules",
@@ -12758,6 +12902,14 @@
       "relationEn": "Environmental Branch",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "elf",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "elf",
@@ -14442,6 +14594,14 @@
     {
       "from": "faith-schools-guilds",
       "to": "spirit-fox",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "faith-schools-guilds",
+      "to": "undead",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -16601,6 +16761,14 @@
     },
     {
       "from": "macro-leyline-climate-transport",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "macro-leyline-climate-transport",
       "to": "coastal-abyss-accord-chronicle",
       "relation": null,
       "relationEn": null,
@@ -17449,6 +17617,14 @@
     },
     {
       "from": "multi-species-trade-currency",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-trade-currency",
       "to": "abyssal-tide-coast",
       "relation": null,
       "relationEn": null,
@@ -17513,6 +17689,14 @@
     },
     {
       "from": "multi-species-trade-currency",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-trade-currency",
       "to": "mycelial-underway",
       "relation": null,
       "relationEn": null,
@@ -17553,11 +17737,27 @@
     },
     {
       "from": "multi-species-trade-currency",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-trade-currency",
       "to": "sensory-language-memory",
       "relation": "상위 원리",
       "relationEn": "Parent Principle",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "multi-species-trade-currency",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "multi-species-trade-currency",
@@ -17590,6 +17790,14 @@
       "relationEn": "Trade Tool",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "multi-species-trade-currency",
+      "to": "world-clock-ether-tide",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "mycelial-underway",
@@ -21640,6 +21848,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "b8eb20a154e9e6c76bf4a23d4db99f93c8f3d88d46e6d22e1c6a7e6aa257db2e",
-  "exportedAt": "2026-12-07T12:37:52.476Z"
+  "contentSha256": "502406f0b1df6274987d3bb892be5d90e0d23a37635ff1acdccf9762caa03093",
+  "exportedAt": "2026-12-07T15:16:16.254Z"
 }
