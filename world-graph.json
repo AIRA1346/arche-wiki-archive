@@ -18,6 +18,7 @@
     "coverImageCount": 25,
     "globePinCount": 35,
     "openQuestionCount": 26,
+    "timelineEventCount": 14,
     "perspectiveTotals": {
       "truth": 119,
       "belief": 29,
@@ -139,6 +140,445 @@
       "currentRevision": 1
     }
   ],
+  "timelineEvents": [
+    {
+      "id": "evt-era-0-planar-binding",
+      "slug": "era-0-planar-binding",
+      "eraId": "era-0",
+      "order": 10,
+      "domainKind": "cosmology",
+      "title": {
+        "ko": "제0기 · 층위 결합기와 다원 창세 전승",
+        "en": "Era 0 · Planar Binding & Plural Creation Myths"
+      },
+      "beforeState": {
+        "ko": "물질층과 에테르층이 결합되기 이전의 태고 미분화 상태(다원 창세 전승 영역).",
+        "en": "Pre-coupling primordial state prior to Material–Ether binding (plural creation lore)."
+      },
+      "afterState": {
+        "ko": "42,000 km 구체에 0° 여명 발원축·180° 황혼 수렴축·±70° 극광 환류 고리와 54일 에테르 조석이 고정됨.",
+        "en": "0° Dawn Upwelling, 180° Dusk Subduction, ±70° Polar Reflux Rings, and 54-day Ether Tides locked across the 42,000 km sphere."
+      },
+      "affectedPlaces": [
+        "arche-planetary-geography",
+        "ashen-spine",
+        "mana-waterway"
+      ],
+      "participants": [
+        "god",
+        "dragon",
+        "yong"
+      ]
+    },
+    {
+      "id": "evt-era-1-settlement",
+      "slug": "era-1-settlement-divergence",
+      "eraId": "era-1",
+      "order": 20,
+      "domainKind": "ecology",
+      "title": {
+        "ko": "제1기 · 다종족 정착과 분화의 시대",
+        "en": "Era 1 · Age of Multi-Species Settlement & Divergence"
+      },
+      "beforeState": {
+        "ko": "야생 영맥과 미정착 원시 지형 위에 초기 종족 집단이 분산 이동하던 상태.",
+        "en": "Unsettled natural watersheds and subterranean veins traversed by dispersed early bands."
+      },
+      "afterState": {
+        "ko": "하이엘프(은빛 숲)·다크엘프(심연 협곡)·드워프(지맥)·오크(적흔 고원)·해인족(용궁·연안) 등 권역별 정착과 분파 분화 완료.",
+        "en": "Distinct species homelands and environmental branches crystallized across Silver Forest, Abyss Canyon, Red-Scar Plateau, and Dragon Palace."
+      },
+      "affectedPlaces": [
+        "silver-forest",
+        "abyss-canyon",
+        "ashen-seam-basin",
+        "red-scar-plateau",
+        "dragon-palace"
+      ],
+      "participants": [
+        "high-elf",
+        "dark-elf",
+        "human",
+        "dwarf",
+        "orc",
+        "sea-folk"
+      ]
+    },
+    {
+      "id": "evt-era-2-spires",
+      "slug": "era-2-spires-and-ruins",
+      "eraId": "era-2",
+      "order": 30,
+      "domainKind": "continent",
+      "title": {
+        "ko": "제2기 · 고대 유적과 첨탑의 시대",
+        "en": "Era 2 · Age of Ancient Ruins & Spires"
+      },
+      "beforeState": {
+        "ko": "자연 유량과 소규모 지역 완충에 의존하던 분산형 정착 문명.",
+        "en": "Decentralized regional settlements relying solely on natural flow and local buffering."
+      },
+      "afterState": {
+        "ko": "고대 마나 첨탑·연안 조석 석조 아치·심해 열수 광산이 대규모 가동되며 출력이 정점에 달하되 미세 피로가 누적됨.",
+        "en": "Ancient Mana Spires, coastal tidal masonry arches, and vent foundries reached peak throughput while accumulating micro-crystalline fatigue."
+      },
+      "affectedPlaces": [
+        "ancient-mana-spire",
+        "sunken-arch-trench",
+        "hydrothermal-vent-foundry",
+        "gorgon-petrified-sanctuary"
+      ],
+      "participants": [
+        "high-elf",
+        "dark-elf",
+        "dwarf",
+        "crystal-folk"
+      ]
+    },
+    {
+      "id": "evt-era-3-rupture",
+      "slug": "era-3-great-fault-rupture",
+      "eraId": "era-3",
+      "order": 40,
+      "domainKind": "continent",
+      "title": {
+        "ko": "제3기 · 대단층 파열과 침묵의 시대",
+        "en": "Era 3 · The Great Fault Rupture & Age of Silence"
+      },
+      "beforeState": {
+        "ko": "고대 첨탑과 연안 석조 교각 수로가 활발히 가동되던 제2기 고출력 망.",
+        "en": "High-output Era 2 network of active spires and coastal masonry waterworks."
+      },
+      "afterState": {
+        "ko": "대단층 파열로 고대 첨탑 영구 정지, 연안 아치 해구 수몰, 에테르 공백지와 갈라진 균열 틈이 대륙의 영구 경계로 고착됨.",
+        "en": "Great Fault Rupture shut down the spires, drowned coastal arches into Sunken Arch Trench, and fixed Ether Deadzones and Thin-Seam Rift across the continent."
+      },
+      "affectedPlaces": [
+        "ancient-mana-spire",
+        "sunken-arch-trench",
+        "ether-dead-zone",
+        "thin-seam-rift",
+        "deep-fault-deadzone"
+      ],
+      "participants": [
+        "high-elf",
+        "dark-elf",
+        "dwarf",
+        "human",
+        "sea-folk"
+      ]
+    },
+    {
+      "id": "evt-era-4-seam-accord",
+      "slug": "seam-accord-founding",
+      "eraId": "era-4",
+      "order": 50,
+      "domainKind": "accord",
+      "title": {
+        "ko": "이음터 수계 분배 협약 체결",
+        "en": "Founding of the Seamstead Watershed Accord"
+      },
+      "beforeState": {
+        "ko": "대단층 파열 직후 불안정해진 마나의 물길 취수권을 둘러싸고 인간·드워프·하이엘프 간 마찰이 격화됨.",
+        "en": "Post-rupture water and Mana scarcity triggered escalating withdrawal disputes among Humans, Dwarves, and High Elves."
+      },
+      "afterState": {
+        "ko": "이음터 합류점에 3중 공개 계량 수문과 서약비 화강암 규약이 설치되어 간조기 식수·완충림 최우선 배분 원칙이 확립됨.",
+        "en": "Triple-stage neutral metering sluices and Oathstone Granite rules at Seamstead guaranteed low-tide priority for drinking water and buffer forests."
+      },
+      "affectedPlaces": [
+        "seamstead",
+        "ashen-seam-basin",
+        "mana-waterway"
+      ],
+      "participants": [
+        "human",
+        "dwarf",
+        "high-elf",
+        "artisan-material-guilds"
+      ]
+    },
+    {
+      "id": "evt-era-4-schools-guilds",
+      "slug": "era-4-schools-guilds-accords",
+      "eraId": "era-4",
+      "order": 55,
+      "domainKind": "accord",
+      "title": {
+        "ko": "제4기 · 학파·길드와 광역 협약의 시대",
+        "en": "Era 4 · Age of Schools, Guilds & Macro-Regional Accords"
+      },
+      "beforeState": {
+        "ko": "종족·지역별로 고립된 도량형과 비공개 마법 전수 체계가 충돌하던 분절 상태.",
+        "en": "Fragmented regional measurement units and closed magical traditions prone to inter-species friction."
+      },
+      "afterState": {
+        "ko": "5대 마법 학파·공방 길드·영호족 서고회 및 조간대·심연 단층 협약망이 구축되어 다종족 공개 검증 질서가 정착됨.",
+        "en": "Five Magic Schools, Artisan Guilds, Spirit Fox Archive Circle, and coastal-abyss accords institutionalized open multi-sensory verification."
+      },
+      "affectedPlaces": [
+        "whitestone-crossing",
+        "tidal-exchange-port",
+        "azure-vein-falls",
+        "dragon-palace"
+      ],
+      "participants": [
+        "five-magic-schools",
+        "artisan-material-guilds",
+        "spirit-fox-archive-circle"
+      ]
+    },
+    {
+      "id": "evt-era-4-coastal-abyss",
+      "slug": "coastal-abyss-accord-chronicle",
+      "eraId": "era-4",
+      "order": 60,
+      "domainKind": "accord",
+      "title": {
+        "ko": "조간대 나루·심연 단층 협약 연표",
+        "en": "Tidal Port & Abyssal Fault Accord Chronicle"
+      },
+      "beforeState": {
+        "ko": "조간대 이중 기압 교역 충돌과 심연 단층 채굴 진동으로 연안·지하 생태계와 교역이 위협받던 상태.",
+        "en": "Unregulated intertidal pressure transfer and deep-fault mining tremors threatened coastal and subterranean ecosystems."
+      },
+      "afterState": {
+        "ko": "조간대 이중 기압 헌장과 심연 단층 채굴 진동 협약이 발효되어 감압 마나 셀과 촉각 계량봉 기준이 표준화됨.",
+        "en": "Tidal Pressure Charter and Abyss Mining Truce standardized pressure-seal cells and tactile vibration metrology."
+      },
+      "affectedPlaces": [
+        "tidal-exchange-port",
+        "abyssal-tide-coast",
+        "crystal-deep-vein",
+        "abyss-canyon"
+      ],
+      "participants": [
+        "sea-folk",
+        "carapace-folk",
+        "crystal-folk",
+        "dwarf",
+        "dark-elf"
+      ]
+    },
+    {
+      "id": "evt-era-5-calendar-pact",
+      "slug": "civic-calendar-standardization-pact",
+      "eraId": "era-5",
+      "order": 68,
+      "domainKind": "accord",
+      "title": {
+        "ko": "대륙 공통 기년·도량형 대조 협약",
+        "en": "Continental Calendar & Metrology Cross-Reference Pact"
+      },
+      "beforeState": {
+        "ko": "종족별 고유 달력과 감각 계량 단위가 어긋나 광역 항해·유역 방재 기록에 오차가 누적됨.",
+        "en": "Divergent ethnic calendars and sensory units caused mounting drift across long-range maritime and watershed logs."
+      },
+      "afterState": {
+        "ko": "고유 달력을 존중하되 360일 태양력·54일 에테르 조석 병기표와 다감각 원기 대조 기준이 대륙 전역에 배포됨.",
+        "en": "Synchronized 360-day solar and 54-day Ether Tide cross-reference tables plus multi-sensory prototypes standardized continental records."
+      },
+      "affectedPlaces": [
+        "seamstead",
+        "mistwillow-buffer",
+        "tidal-exchange-port"
+      ],
+      "participants": [
+        "spirit-fox-archive-circle",
+        "five-magic-schools",
+        "artisan-material-guilds"
+      ]
+    },
+    {
+      "id": "evt-era-5-autumn-crisis",
+      "slug": "autumn-low-tide-crisis",
+      "eraId": "era-5",
+      "order": 72,
+      "domainKind": "ecology",
+      "title": {
+        "ko": "늦가을 간조기 유역 위기",
+        "en": "Autumn Low-Tide Basin Crisis"
+      },
+      "beforeState": {
+        "ko": "이음터 수계 분배 협약 아래 평년 수준으로 유지되던 잿빛이음 유역과 안개버들 완충림.",
+        "en": "Ashen Seam Basin and Mistwillow Buffer running within nominal Seamstead Accord quotas."
+      },
+      "afterState": {
+        "ko": "늦가을 한파와 54일 심간조가 정면 교차하며 수계 저하가 장기화되어 상층 기류 계류 관측정 가설과 첨탑 공의회 소집을 촉발함.",
+        "en": "Late-autumn cooling collided with Deep Low Tide, straining buffer forests and triggering both tethered sky telemetry and the Spire Conclave."
+      },
+      "affectedPlaces": [
+        "ashen-seam-basin",
+        "seamstead",
+        "mistwillow-buffer",
+        "sky-current-spire-station"
+      ],
+      "participants": [
+        "human",
+        "high-elf",
+        "dwarf",
+        "avian-folk"
+      ]
+    },
+    {
+      "id": "evt-era-5-vent-deadzone",
+      "slug": "great-vent-surge-and-deadzone-trek",
+      "eraId": "era-5",
+      "order": 76,
+      "domainKind": "conflict",
+      "title": {
+        "ko": "열수구 분출 위기와 공백지 첫 횡단 기록",
+        "en": "Hydrothermal Vent Surge & First Deadzone Crossing"
+      },
+      "beforeState": {
+        "ko": "열수구 압력 과잉과 에테르 공백지 무마법 단층 때문에 권역 3·4 간 비상 구난 연계가 단절된 상태.",
+        "en": "Hydrothermal pressure spikes and magic-null deadzones isolated emergency corridors across Regions 3 and 4."
+      },
+      "afterState": {
+        "ko": "흑철 궤도와 감압 셀·합동 구조 규약으로 공백지 첫 횡단과 열수구 감압 우회에 성공해 에테르 공백지 합동 구조 협약이 정착됨.",
+        "en": "Mechanical rails and pressure-seal relays achieved the first verified Deadzone crossing and institutionalized the Deadzone Salvage Protocol."
+      },
+      "affectedPlaces": [
+        "hydrothermal-vent-foundry",
+        "ether-dead-zone",
+        "deep-fault-deadzone",
+        "mycelial-underway"
+      ],
+      "participants": [
+        "sea-folk",
+        "carapace-folk",
+        "machine-kin",
+        "mycelian"
+      ]
+    },
+    {
+      "id": "evt-era-5-aurora-voyage",
+      "slug": "first-aurora-strait-voyage",
+      "eraId": "era-5",
+      "order": 82,
+      "domainKind": "expedition",
+      "title": {
+        "ko": "북극 극광 해협 첫 횡단 항해",
+        "en": "First Crossing of the North Aurora Ice Strait"
+      },
+      "beforeState": {
+        "ko": "북위 70° 극광 빙해 단축 항로와 0° 여명 발원축 외연이 계산상의 가설로만 남아 있던 상태.",
+        "en": "The 4,500 km 70°N polar shortcut and 0° Dawn Upwelling Meridian existed only as mathematical calculations."
+      },
+      "afterState": {
+        "ko": "극지 환류 공명 나침반으로 첫 왕복 횡단에 성공해 극광 빙해 전초·여명축 외연 등대초를 표지하고 침몰 아치 해구 표본을 인양함.",
+        "en": "Polar Reflux Compasses enabled the first round-trip Arctic crossing, founding Aurora Ice Sea Watchpost, Dawn Rim Beacon, and Sunken Arch surveys."
+      },
+      "affectedPlaces": [
+        "aurora-ice-sea-outpost",
+        "dawn-meridian-rim-beacon",
+        "sunken-arch-trench"
+      ],
+      "participants": [
+        "sea-folk",
+        "carapace-folk",
+        "machine-kin",
+        "spirit-fox-archive-circle"
+      ]
+    },
+    {
+      "id": "evt-era-5-spire-conclave",
+      "slug": "spire-reactivation-conclave",
+      "eraId": "era-5",
+      "order": 86,
+      "domainKind": "conflict",
+      "title": {
+        "ko": "고대 마나 첨탑 재가동 공의회 논쟁",
+        "en": "Conclave Debate on Ancient Mana Spire Reactivation"
+      },
+      "beforeState": {
+        "ko": "간조기 위기 극복을 위해 고대 마나 첨탑 하부 완충부를 부분 복원하자는 여론이 급부상함.",
+        "en": "Recurring low-tide shocks spurred proposals to reactivate the lower buffer chamber of the dormant Ancient Mana Spire."
+      },
+      "afterState": {
+        "ko": "침몰 아치 해구의 제2기 석조 피로 증거가 제출되며 본가동 표결이 유예되고 3년간 무부하 계측 관측 체제로 진입함.",
+        "en": "Era 2 masonry fatigue evidence from Sunken Arch Trench deferred reactivation, placing the Spire under a contested 3-year zero-load survey."
+      },
+      "affectedPlaces": [
+        "ancient-mana-spire",
+        "silver-forest",
+        "sunken-arch-trench",
+        "sky-current-spire-station"
+      ],
+      "participants": [
+        "high-elf",
+        "dark-elf",
+        "five-magic-schools"
+      ]
+    },
+    {
+      "id": "evt-era-5-equinox-drift",
+      "slug": "great-equinox-drift-log",
+      "eraId": "era-5",
+      "order": 92,
+      "domainKind": "expedition",
+      "title": {
+        "ko": "첫 남반구 역계절 항해 기록",
+        "en": "First Southern Antipodal Voyage Log"
+      },
+      "beforeState": {
+        "ko": "동류 순풍 반구·180° 황혼 수렴축·남반구 역계절·남극 빙원이 모두 미실측 행성 이론으로만 존재함.",
+        "en": "Prograde East currents, the 180° Dusk Trench, inverted southern seasons, and the South Silent Ice Sheet remained unverified theory."
+      },
+      "afterState": {
+        "ko": "5대 외해 거점 표지·황혼 침강재 채집·양반구 역계절 조석 역서 편찬·적흔 열풍 중계정 연결 및 외해 표지·조난 구조 협약 체결 완료.",
+        "en": "Five outer beacons charted, Dusk Ash Sediment harvested, Antipodal Tide Almanac compiled, Red-Scar Relay Kite linked, and Outer-Horizon Charter signed."
+      },
+      "affectedPlaces": [
+        "prograde-gale-archipelago",
+        "dusk-trench-buoy-station",
+        "austral-tide-observatory",
+        "south-silent-ice-cairn",
+        "outer-retrograde-atoll",
+        "gale-ridge-relay-kite"
+      ],
+      "participants": [
+        "sea-folk",
+        "carapace-folk",
+        "machine-kin",
+        "human",
+        "avian-folk",
+        "orc"
+      ]
+    },
+    {
+      "id": "evt-era-5-present",
+      "slug": "era-5-crossed-tides",
+      "eraId": "era-5",
+      "order": 98,
+      "domainKind": "conflict",
+      "title": {
+        "ko": "제5기 · 교차 위기와 외해 탐사의 시대",
+        "en": "Era 5 · Age of Crossed Crises & Outer Expeditions"
+      },
+      "beforeState": {
+        "ko": "서류 중앙대륙 내부의 협약 질서 안에서 완결되던 제4기 세계.",
+        "en": "An Era 4 continental order contained within the Retrograde Central Continent."
+      },
+      "afterState": {
+        "ko": "내부 유역·첨탑 갈등과 행성 전역 35개 거점 개척이 동시에 교차하는 살아 있는 현재(미탐사 대륙 내륙·연호 원년은 열린 쟁점).",
+        "en": "Living present where inland watershed/Spire tensions intersect with 35 mapped planetary outposts while uncharted interiors remain open."
+      },
+      "affectedPlaces": [
+        "seamstead",
+        "ancient-mana-spire",
+        "sky-current-spire-station",
+        "gale-ridge-relay-kite",
+        "dawn-meridian-rim-beacon"
+      ],
+      "participants": [
+        "five-magic-schools",
+        "artisan-material-guilds",
+        "spirit-fox-archive-circle",
+        "centaur-wind-relay"
+      ]
+    }
+  ],
   "nodes": [
     {
       "slug": "abyss-canyon",
@@ -171,7 +611,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-4"
+        "regionCode": "region-4",
+        "foundedEra": "era-1"
       },
       "coverImage": {
         "imageId": "wimg-ead82b80-fc61-4828-974e-080da441aad3",
@@ -306,7 +747,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-3"
+        "regionCode": "region-3",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -349,7 +791,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "nw-forest"
+        "regionCode": "nw-forest",
+        "foundedEra": "era-2"
       },
       "coverImage": {
         "imageId": "wimg-bfc13fe2-d8af-4cf1-911a-e7d2cedb7a04",
@@ -556,7 +999,8 @@
         "zoneId": "dawn-upwelling-meridian",
         "hemisphere": "dawn-axis",
         "polarBand": "active-meridian",
-        "regionCode": "dawn-axis"
+        "regionCode": "dawn-axis",
+        "foundedEra": "era-0"
       },
       "coverImage": {
         "imageId": "wimg-78040d5e-3343-41c3-9555-fe97aed0934b",
@@ -638,7 +1082,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-1"
+        "regionCode": "region-1",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -680,7 +1125,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-1"
+        "regionCode": "region-1",
+        "foundedEra": "era-0"
       },
       "coverImage": null,
       "perspectives": {
@@ -723,7 +1169,8 @@
         "zoneId": "north-aurora-ice-sea",
         "hemisphere": "retrograde-west",
         "polarBand": "polar-reflux-ring",
-        "regionCode": "polar-north"
+        "regionCode": "polar-north",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -766,7 +1213,8 @@
         "zoneId": "prograde-east-stream",
         "hemisphere": "prograde-east",
         "polarBand": "mid-latitude",
-        "regionCode": "austral-south"
+        "regionCode": "austral-south",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -905,7 +1353,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-2"
+        "regionCode": "region-2",
+        "foundedEra": "era-0"
       },
       "coverImage": {
         "imageId": "wimg-3bbfe818-c5d2-45a9-9b21-2ecb59d5decb",
@@ -952,7 +1401,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-2"
+        "regionCode": "region-2",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -1485,7 +1935,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-3"
+        "regionCode": "region-3",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -1564,7 +2015,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-4"
+        "regionCode": "region-4",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -1738,7 +2190,8 @@
         "zoneId": "dawn-upwelling-meridian",
         "hemisphere": "dawn-axis",
         "polarBand": "active-meridian",
-        "regionCode": "dawn-axis"
+        "regionCode": "dawn-axis",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -1853,7 +2306,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-4"
+        "regionCode": "region-4",
+        "foundedEra": "era-3"
       },
       "coverImage": null,
       "perspectives": {
@@ -2177,7 +2631,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-3"
+        "regionCode": "region-3",
+        "foundedEra": "era-1"
       },
       "coverImage": {
         "imageId": "wimg-fb589edb-6110-4a43-b01f-423b8296a17c",
@@ -2459,7 +2914,8 @@
         "zoneId": "dusk-subduction-meridian",
         "hemisphere": "dusk-axis",
         "polarBand": "active-meridian",
-        "regionCode": "dusk-axis"
+        "regionCode": "dusk-axis",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -2925,7 +3381,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-4"
+        "regionCode": "region-4",
+        "foundedEra": "era-3"
       },
       "coverImage": {
         "imageId": "wimg-a730e21e-60f2-4858-b562-efdc06803216",
@@ -3322,7 +3779,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-2-sky"
+        "regionCode": "region-2-sky",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -3713,7 +4171,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "west-coast"
+        "regionCode": "west-coast",
+        "foundedEra": "era-2"
       },
       "coverImage": null,
       "perspectives": {
@@ -4139,7 +4598,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-3"
+        "regionCode": "region-3",
+        "foundedEra": "era-2"
       },
       "coverImage": null,
       "perspectives": {
@@ -4503,7 +4963,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-1"
+        "regionCode": "region-1",
+        "foundedEra": "era-0"
       },
       "coverImage": null,
       "perspectives": {
@@ -4818,7 +5279,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "nw-forest"
+        "regionCode": "nw-forest",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -4948,7 +5410,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-4"
+        "regionCode": "region-4",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -5241,7 +5704,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "equatorial",
-        "regionCode": "outer-sw"
+        "regionCode": "outer-sw",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -5449,7 +5913,8 @@
         "zoneId": "prograde-east-stream",
         "hemisphere": "prograde-east",
         "polarBand": "mid-latitude",
-        "regionCode": "prograde-east"
+        "regionCode": "prograde-east",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -5538,7 +6003,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-2"
+        "regionCode": "region-2",
+        "foundedEra": "era-1"
       },
       "coverImage": null,
       "perspectives": {
@@ -5668,7 +6134,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-1"
+        "regionCode": "region-1",
+        "foundedEra": "era-2"
       },
       "coverImage": null,
       "perspectives": {
@@ -5864,7 +6331,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-1"
+        "regionCode": "region-1",
+        "foundedEra": "era-1"
       },
       "coverImage": {
         "imageId": "wimg-29f53f3a-8a27-4439-a83b-998a6ac3b984",
@@ -6080,7 +6548,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "nw-forest"
+        "regionCode": "nw-forest",
+        "foundedEra": "era-1"
       },
       "coverImage": {
         "imageId": "wimg-958c4f38-0e3f-462f-824d-88a377b22423",
@@ -6129,7 +6598,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-1-sky"
+        "regionCode": "region-1-sky",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -6172,7 +6642,8 @@
         "zoneId": "south-silent-ice-sheet",
         "hemisphere": "prograde-east",
         "polarBand": "polar-reflux-ring",
-        "regionCode": "polar-south"
+        "regionCode": "polar-south",
+        "foundedEra": "era-5"
       },
       "coverImage": null,
       "perspectives": {
@@ -6493,7 +6964,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-3"
+        "regionCode": "region-3",
+        "foundedEra": "era-2"
       },
       "coverImage": null,
       "perspectives": {
@@ -6570,7 +7042,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-2"
+        "regionCode": "region-2",
+        "foundedEra": "era-3"
       },
       "coverImage": {
         "imageId": "wimg-a3cad2ac-5e20-4054-a8e2-3289a2328cfb",
@@ -6618,7 +7091,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-3"
+        "regionCode": "region-3",
+        "foundedEra": "era-4"
       },
       "coverImage": null,
       "perspectives": {
@@ -6851,7 +7325,8 @@
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
         "polarBand": "mid-latitude",
-        "regionCode": "region-2"
+        "regionCode": "region-2",
+        "foundedEra": "era-4"
       },
       "coverImage": null,
       "perspectives": {
@@ -21165,6 +21640,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "9c67e7e3bd99e8a4a0c10076a27be08452ae518bc79ee59161f5a00b3d8c81c3",
-  "exportedAt": "2026-12-07T11:37:41.445Z"
+  "contentSha256": "b8eb20a154e9e6c76bf4a23d4db99f93c8f3d88d46e6d22e1c6a7e6aa257db2e",
+  "exportedAt": "2026-12-07T12:37:52.476Z"
 }
