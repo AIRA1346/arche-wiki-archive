@@ -4,13 +4,13 @@
 
 - **라이브 위키 (3D 행성 지도·실시간 검색):** https://wiki.akashalibrary.com
 - **24시간 정적 읽기 아카이브:** https://aira1346.github.io/arche-wiki-archive/
-- **구조화 세계관 그래프 (`arche-world-graph-v1`):** [`world-graph.json`](https://aira1346.github.io/arche-wiki-archive/world-graph.json) (`sha256: a4943a661dbdb85a...`)
+- **구조화 세계관 그래프 (`arche-world-graph-v1`):** [`world-graph.json`](https://aira1346.github.io/arche-wiki-archive/world-graph.json) (`sha256: c99f40b7a8292974...`)
 
 ## 현재 게시 스냅샷 요약
-- 공개 정본 문서: **140건**
-- 영문 번역 포함: **140건**
-- 대표 표지 삽화: **16종**
-- 생성 시각(UTC): `2026-12-06T14:31:16.785Z`
+- 공개 정본 문서: **150건**
+- 영문 번역 포함: **150건**
+- 대표 표지 삽화: **23종**
+- 생성 시각(UTC): `2026-12-07T10:07:14.745Z`
 
 ## 공개 경계 및 보안 원칙
 - 이 저장소에는 `visibility=public` 및 공개 암시(`teased`) 문서의 정적 HTML·표지 이미지·공개 그래프 JSON만 게시됩니다.

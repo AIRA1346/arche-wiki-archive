@@ -8,28 +8,28 @@
     "etherTideDays": 54
   },
   "stats": {
-    "nodeCount": 140,
-    "edgeCount": 1563,
-    "typedEdgeCount": 347,
-    "translatedNodeCount": 140,
-    "coverImageCount": 16,
-    "globePinCount": 29,
-    "openQuestionCount": 22,
+    "nodeCount": 150,
+    "edgeCount": 1760,
+    "typedEdgeCount": 360,
+    "translatedNodeCount": 150,
+    "coverImageCount": 23,
+    "globePinCount": 35,
+    "openQuestionCount": 26,
     "categoryCounts": {
       "lore": 23,
       "race": 35,
       "ecology": 7,
-      "item": 14,
-      "place": 28,
-      "relation": 8,
+      "item": 16,
+      "place": 34,
+      "relation": 9,
       "character": 12,
-      "history": 13
+      "history": 14
     },
     "layerCounts": {
-      "surface": 20,
+      "surface": 24,
       "subterranean": 4,
-      "abyssal": 4,
-      "sky": 1
+      "abyssal": 5,
+      "sky": 2
     }
   },
   "chronology": [
@@ -420,6 +420,53 @@
       "url": "https://wiki.akashalibrary.com/w/angel-nine-choirs"
     },
     {
+      "slug": "antipodal-tide-almanac",
+      "category": "item",
+      "categoryLabel": {
+        "ko": "물질·장치",
+        "en": "Materials & Devices"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "98496f3dffe936ddc03b0c57528326bf85f2cb8db79be7499c51040b999e4e68",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "양반구 역계절 조석 역서",
+        "en": "Bilateral Antipodal Tide Almanac"
+      },
+      "summary": {
+        "ko": "360일 북·남반구 역계절 태양력과 54일 행성 동시 에테르 조석의 교차 위상을 방수 양각 동판·내수 가죽 책자로 묶은 원양 항법 역서. 동류·남반구 외해 항해의 표준 기준서다.",
+        "en": "A waterproof embossed copper-leaf and oiled-leather oceanic reference volume cross-indexing 360-day Northern/Southern inverted seasons against the planet-wide 54-day Ether Tide for multi-sensory outer-sea navigation."
+      },
+      "aliases": [
+        "역계절 조석 역서",
+        "양반구 항해 역서"
+      ],
+      "facets": {
+        "conductivity": {
+          "ko": "낮음",
+          "en": "Low"
+        },
+        "engraving": {
+          "ko": "최상",
+          "en": "Supreme"
+        },
+        "phase_coupling": {
+          "ko": "중립",
+          "en": "Neutral"
+        },
+        "retention": {
+          "ko": "낮음",
+          "en": "Low"
+        }
+      },
+      "geo": null,
+      "coverImage": null,
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/antipodal-tide-almanac"
+    },
+    {
       "slug": "arche-planetary-geography",
       "category": "lore",
       "categoryLabel": {
@@ -607,6 +654,44 @@
       "coverImage": null,
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/aurora-ice-sea-outpost"
+    },
+    {
+      "slug": "austral-tide-observatory",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "df28eabc1c22bdce3b8e2b7ac047433422617cb29a6b2542db7b0dcbbb2fb2ce",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "남방 황혼 연안 관측소",
+        "en": "Austral Dusk Coastal Observatory"
+      },
+      "summary": {
+        "ko": "남위 29.0°·동류 136.5°E 남반구 황혼 대륙 외곽 해안 절벽에 세워진 역계절·조석 대조 관측소. 북반구와 계절이 정확히 반대로 돌아가는 남반구 기후와 54일 에테르 조석의 위상차를 실측한다.",
+        "en": "A stone solar-dial and tidal metrology outpost perched on coastal headlands of the Austral Dusk Continent at 29.0°S, 136.5°E, directly measuring Southern Hemisphere inverted seasons against the planet-wide 54-day Ether Tide."
+      },
+      "aliases": [
+        "남방 연안 관측소",
+        "남반구 역계절 관측소"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": -29,
+        "lon": 136.5,
+        "layer": "surface",
+        "zoneId": "prograde-east-stream",
+        "hemisphere": "prograde-east",
+        "polarBand": "mid-latitude",
+        "regionCode": "austral-south"
+      },
+      "coverImage": null,
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/austral-tide-observatory"
     },
     {
       "slug": "autumn-low-tide-crisis",
@@ -2027,6 +2112,91 @@
       "url": "https://wiki.akashalibrary.com/w/dual-layers"
     },
     {
+      "slug": "dusk-ash-sediment",
+      "category": "item",
+      "categoryLabel": {
+        "ko": "물질·장치",
+        "en": "Materials & Devices"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "1579a8b95cad2bf405b16a803d35c6076b173e99a92cfc601600511b55eb7e2a",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "황혼 침강재",
+        "en": "Dusk Ash Sediment"
+      },
+      "summary": {
+        "ko": "180° 황혼 수렴 해구 단층벽에서 노후 에테르 잔재와 심해 광물 점토가 장기간 압축·정화되어 굳은 암회색 미세 침강 분말. 전기·마나 절연성과 위상 차폐 능력이 뛰어나 내열·차폐 도료와 방습 봉인재로 쓰인다.",
+        "en": "A dark-gray ultrafine abyssal mineral clay compacted along the 180° Dusk Subduction Trench from spent Ether residue and basalt silt, prized as a spreadable phase-shielding, heat-insulating coating and archival seal."
+      },
+      "aliases": [
+        "황혼 해구 침강재",
+        "180도 침강 분말"
+      ],
+      "facets": {
+        "conductivity": {
+          "ko": "절연",
+          "en": "Insulating"
+        },
+        "engraving": {
+          "ko": "높음",
+          "en": "High"
+        },
+        "phase_coupling": {
+          "ko": "위상 차폐",
+          "en": "Phase Shielding"
+        },
+        "retention": {
+          "ko": "보통",
+          "en": "Moderate"
+        }
+      },
+      "geo": null,
+      "coverImage": null,
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/dusk-ash-sediment"
+    },
+    {
+      "slug": "dusk-trench-buoy-station",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "89db58fcca819bb32bba29362529549d1885b5dba6fa43afd21f21a445bd4936",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "황혼 수렴 해구 부표초",
+        "en": "Dusk Subduction Trench Buoy Station"
+      },
+      "summary": {
+        "ko": "남위 8.5°·동류 179.0°E 황혼 수렴축(180°) 심해 해구 상단에 정박된 내압 계류 부표 관측초. 여명축의 정반대편(21,000 km)에서 노후 마나가 심부로 가라앉는 침강 속도와 황혼 침강재를 채집한다.",
+        "en": "A deep-moored pressure-buoy observatory anchored along the 180° Dusk Subduction Meridian trench at 8.5°S, 179.0°E—21,000 km opposite the Dawn Axis—measuring mantle Ether downwelling and harvesting Dusk Ash Sediment."
+      },
+      "aliases": [
+        "황혼 해구 부표초",
+        "180도 수렴 해구 관측초"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": -8.5,
+        "lon": 179,
+        "layer": "abyssal",
+        "zoneId": "dusk-subduction-meridian",
+        "hemisphere": "dusk-axis",
+        "polarBand": "active-meridian",
+        "regionCode": "dusk-axis"
+      },
+      "coverImage": null,
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/dusk-trench-buoy-station"
+    },
+    {
       "slug": "dwarf",
       "category": "race",
       "categoryLabel": {
@@ -2390,7 +2560,12 @@
       ],
       "facets": {},
       "geo": null,
-      "coverImage": null,
+      "coverImage": {
+        "imageId": "wimg-3f092422-3f8c-42a9-a27b-db9846b06ca0",
+        "url": "https://wiki.akashalibrary.com/wiki-media/wimg-3f092422-3f8c-42a9-a27b-db9846b06ca0",
+        "sha256": "04bd417b324ff3866c0daedc1833c614be93e2986716093089c0b3618ec589aa",
+        "captionKo": "물질층과 에테르층 이중 중첩 유역 개념도 (AI 보조 개념 삽화)"
+      },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/ether"
     },
@@ -2428,7 +2603,12 @@
         "polarBand": "mid-latitude",
         "regionCode": "region-4"
       },
-      "coverImage": null,
+      "coverImage": {
+        "imageId": "wimg-a730e21e-60f2-4858-b562-efdc06803216",
+        "url": "https://wiki.akashalibrary.com/wiki-media/wimg-a730e21e-60f2-4858-b562-efdc06803216",
+        "sha256": "ab7f3c1d52ecc82b420d1c6d1fa1d1641ab157db753040aab1636675c89cdb92",
+        "captionKo": "메마른 차폐 단층(에테르 공백지) 무마법 흑철 궤도와 대피소 개념도 (AI 보조 개념 삽화)"
+      },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/ether-dead-zone"
     },
@@ -2742,6 +2922,44 @@
       "url": "https://wiki.akashalibrary.com/w/free-homunculus-coop"
     },
     {
+      "slug": "gale-ridge-relay-kite",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "b7cff0a461f8ab52a8f2a12cd0b8a86518c6148ca16f5aef923e35c7f4e9531f",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "적흔 고원 열풍 계류 중계정",
+        "en": "Red-Scar Thermal Tethered Relay Kite"
+      },
+      "summary": {
+        "ko": "적흔 고원·붉은터 북서 단애 상공(31.8°N·70.2°W)에 흑철 강선으로 계류된 고공 열풍 연(鳶)·기압 중계정. 상층 기류 계류 관측정과 남부 연안·외해 항로 사이의 광학·음향 조기 경보를 잇는 두 번째 하늘층 거점이다.",
+        "en": "A lightweight box-kite and thermal-updraft optical relay rig anchored by hardened-steel winches above the northwestern escarpment of Red-Scar Plateau (31.8°N, 70.2°W), forming Arche’s second physics-grounded high-altitude sky outpost."
+      },
+      "aliases": [
+        "적흔 열풍 중계정",
+        "적흔 고원 계류 연"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 31.8,
+        "lon": -70.2,
+        "layer": "sky",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "region-2-sky"
+      },
+      "coverImage": null,
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/gale-ridge-relay-kite"
+    },
+    {
       "slug": "giant",
       "category": "race",
       "categoryLabel": {
@@ -2792,7 +3010,12 @@
         }
       },
       "geo": null,
-      "coverImage": null,
+      "coverImage": {
+        "imageId": "wimg-9ae7dc90-b454-4ca3-b538-ac6ed753be3f",
+        "url": "https://wiki.akashalibrary.com/wiki-media/wimg-9ae7dc90-b454-4ca3-b538-ac6ed753be3f",
+        "sha256": "41a8df40028f6fcdbd6c4858115c96413ad1b6130149480fbddee0e3e3ca270e",
+        "captionKo": "거인족 연안 거석 방파제 축조와 고산 방풍 등대 개념도 (AI 보조 개념 삽화)"
+      },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/giant"
     },
@@ -2879,7 +3102,12 @@
         }
       },
       "geo": null,
-      "coverImage": null,
+      "coverImage": {
+        "imageId": "wimg-ef939ab7-234c-42f0-934b-eeb085779da3",
+        "url": "https://wiki.akashalibrary.com/wiki-media/wimg-ef939ab7-234c-42f0-934b-eeb085779da3",
+        "sha256": "acebcc730115bc082bdf2cbcd982311fe05d8b0571ccc5e234c8d4f54bbe2fb1",
+        "captionKo": "고블린족(틈새살이) 암반 틈새 공방과 황동 도르래 취락 개념도 (AI 보조 개념 삽화)"
+      },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/goblin"
     },
@@ -3147,6 +3375,36 @@
       "url": "https://wiki.akashalibrary.com/w/graeae-shared-artifact-pact"
     },
     {
+      "slug": "great-equinox-drift-log",
+      "category": "history",
+      "categoryLabel": {
+        "ko": "사건·연대기",
+        "en": "Events & History"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "a9f15a33bced871a259fefeb7ac3466cc8f85c6073cc36c2b2a712c026803bfc",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "첫 남반구 역계절 항해 기록",
+        "en": "First Southern Antipodal Voyage Log"
+      },
+      "summary": {
+        "ko": "제5기 중반 여명 발원축을 넘어 동류 순풍 열도·180° 황혼 수렴 해구·남방 황혼 연안·남극 침묵 빙원·서류 외해 산호 환초를 일주하고 귀환해 42,000 km 구체 행성의 역계절과 침강축을 실증한 원양 항해 연대기.",
+        "en": "The mid-Era 5 circumpolar-and-antipodal expedition beyond the Dawn Meridian across the Prograde Gale Archipelago, 180° Dusk Subduction Trench, Austral Dusk Coast, South Silent Ice Sheet, and Outer Retrograde Atoll, empirically verifying Arche’s 42,000 km global circulation."
+      },
+      "aliases": [
+        "남반구 역계절 항해",
+        "첫 전역 외해 일주 기록"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/great-equinox-drift-log"
+    },
+    {
       "slug": "great-vent-surge-and-deadzone-trek",
       "category": "history",
       "categoryLabel": {
@@ -3275,7 +3533,12 @@
         }
       },
       "geo": null,
-      "coverImage": null,
+      "coverImage": {
+        "imageId": "wimg-695eb9de-ec2d-4e3f-8369-c5f940e14ed8",
+        "url": "https://wiki.akashalibrary.com/wiki-media/wimg-695eb9de-ec2d-4e3f-8369-c5f940e14ed8",
+        "sha256": "5de579bec9d925199320b218f2209b906a7743a5ca837e6e0ac2ccdf1024a48c",
+        "captionKo": "하이엘프 은빛 숲 상층 수관 교량과 식물 공명 관측정 개념도 (AI 보조 개념 삽화)"
+      },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/high-elf"
     },
@@ -3661,7 +3924,12 @@
       ],
       "facets": {},
       "geo": null,
-      "coverImage": null,
+      "coverImage": {
+        "imageId": "wimg-3327bf7e-81a6-4929-8f93-79497f86e21b",
+        "url": "https://wiki.akashalibrary.com/wiki-media/wimg-3327bf7e-81a6-4929-8f93-79497f86e21b",
+        "sha256": "92c582c0da59ec9d5f9a6451e72688ff176d4fb3234403ae5d6c6efde3abc4af",
+        "captionKo": "수차·지열·영맥 계측으로 이어지는 마나 단일 에너지 변환 개념도 (AI 보조 개념 삽화)"
+      },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/mana"
     },
@@ -4343,6 +4611,74 @@
       "url": "https://wiki.akashalibrary.com/w/orc"
     },
     {
+      "slug": "outer-horizon-beacon-charter",
+      "category": "relation",
+      "categoryLabel": {
+        "ko": "서약·관계",
+        "en": "Oaths & Relations"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "072421906cb5ab528ec88c7ef43a176bc00fce5e1e6838ab87a73c113a9462bc",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "외해 표지·조난 구조 협약",
+        "en": "Outer-Horizon Beacon & Rescue Charter"
+      },
+      "summary": {
+        "ko": "중앙대륙 너머 극지·여명축·황혼축·남반구 외해에 설치된 무인 표지탑과 비상 보급소의 중립 보전, 조난자 무차별 구조, 미탐사 연안 불간섭 원칙을 규정한 제5기 원양 다종족 협약.",
+        "en": "An Era 5 multi-species oceanic treaty guaranteeing neutral access to planetary boundary beacons and emergency caches across the Poles, Dawn/Dusk Meridians, and Southern Hemisphere while forbidding unilateral inland claims on uncharted continents."
+      },
+      "aliases": [
+        "외해 표지 협약",
+        "원양 조난 구조 협약"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/outer-horizon-beacon-charter"
+    },
+    {
+      "slug": "outer-retrograde-atoll",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "641ee6728d7c17666ad24725f18a4162fc218eceade3d7e0a449489e889d6693",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "서류 외해 산호 환초",
+        "en": "Outer Retrograde Coral Atoll"
+      },
+      "summary": {
+        "ko": "남위 16.5°·서류 138.0°W 남서 외해 역류 와류대에 떠 있는 석회질 산호 환초 정박지. 황혼 해구에서 서류 반구 중앙대륙으로 귀환하는 원양 항해선이 역류 와류를 이용해 식수와 돛을 정비하는 중계 닻터다.",
+        "en": "A calcareous coral atoll anchorage in the southwestern Retrograde Ocean at 16.5°S, 138.0°W, serving as the mid-ocean freshwater and sail-refit stepping stone for ships returning from the 180° Dusk Trench toward the Central Continent."
+      },
+      "aliases": [
+        "서류 산호 환초",
+        "남서 외해 환초"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": -16.5,
+        "lon": -138,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "equatorial",
+        "regionCode": "outer-sw"
+      },
+      "coverImage": null,
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/outer-retrograde-atoll"
+    },
+    {
       "slug": "phoenix",
       "category": "race",
       "categoryLabel": {
@@ -4491,6 +4827,44 @@
       "coverImage": null,
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/pressure-seal-cell"
+    },
+    {
+      "slug": "prograde-gale-archipelago",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "50bdf41ff6a3a6196166c20889b8c7c6c0694f10c47943c3f66fe200141fb558",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "동류 순풍 열도 전초",
+        "en": "Prograde Gale Archipelago Outpost"
+      },
+      "summary": {
+        "ko": "북위 34.2°·동류 54.0°E 동류 반구 순풍 해역 외곽 현무암 군도에 세워진 계절형 방풍 기항 초소. 여명축을 넘어 동쪽으로 향하는 고속 영맥 편류와 편서 강풍을 처음 실측한 전초다.",
+        "en": "A seasonal windbreak anchorage established on volcanic basalt islets at 34.2°N, 54.0°E in the Prograde East Hemisphere—the first surveyed outpost measuring the high-speed combined planetary rotation and eastward leyline current beyond the Dawn Meridian."
+      },
+      "aliases": [
+        "동류 열도 전초",
+        "순풍 열도 전초"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 34.2,
+        "lon": 54,
+        "layer": "surface",
+        "zoneId": "prograde-east-stream",
+        "hemisphere": "prograde-east",
+        "polarBand": "mid-latitude",
+        "regionCode": "prograde-east"
+      },
+      "coverImage": null,
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/prograde-gale-archipelago"
     },
     {
       "slug": "qilin",
@@ -5098,6 +5472,44 @@
       "url": "https://wiki.akashalibrary.com/w/sky-current-spire-station"
     },
     {
+      "slug": "south-silent-ice-cairn",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "9fa690ec96d16f2bafdf3d14281a0a5c34ec77b8ca1fa052bf8bea56c6983c04",
+      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "title": {
+        "ko": "남극 침묵 빙원 표지석",
+        "en": "South Silent Ice Cairn"
+      },
+      "summary": {
+        "ko": "남위 73.5°·동류 118.0°E 남극 침묵의 빙원 외곽 해안 빙붕 끝에 세워진 화강암·차폐암 표지석. 북극 극광 빙해와 대칭되는 남극 70°S~85°S 환류 고리의 결빙 한계와 무풍 침강 경계를 표시한다.",
+        "en": "A stacked Oathstone Granite and Abyss Wardstone boundary beacon erected on exposed coastal bedrock at 73.5°S, 118.0°E along the rim of the South Polar Silent Ice Sheet, marking the southern twin of the 70°–85° Polar Reflux Ring."
+      },
+      "aliases": [
+        "남극 빙원 표지석",
+        "남극 침묵 표지석"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": -73.5,
+        "lon": 118,
+        "layer": "surface",
+        "zoneId": "south-silent-ice-sheet",
+        "hemisphere": "prograde-east",
+        "polarBand": "polar-reflux-ring",
+        "regionCode": "polar-south"
+      },
+      "coverImage": null,
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/south-silent-ice-cairn"
+    },
+    {
       "slug": "special-zones-ruins",
       "category": "lore",
       "categoryLabel": {
@@ -5446,7 +5858,12 @@
         "polarBand": "mid-latitude",
         "regionCode": "region-2"
       },
-      "coverImage": null,
+      "coverImage": {
+        "imageId": "wimg-a3cad2ac-5e20-4054-a8e2-3289a2328cfb",
+        "url": "https://wiki.akashalibrary.com/wiki-media/wimg-a3cad2ac-5e20-4054-a8e2-3289a2328cfb",
+        "sha256": "609b4e7fc29da13f0437d3c8041199512823861755c69ac049563cf856ddaded",
+        "captionKo": "갈라진 균열 틈 봉인 말뚝 경계선과 위상 왜곡 협곡 개념도 (AI 보조 개념 삽화)"
+      },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/thin-seam-rift"
     },
@@ -6412,6 +6829,153 @@
       "source": "body"
     },
     {
+      "from": "antipodal-tide-almanac",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "civic-calendar-standardization-pact",
+      "relation": "적용 규칙",
+      "relationEn": "Applied Rule",
+      "source": "infobox"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "material-four-axes",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "outer-retrograde-atoll",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "polar-reflux-compass",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "sky-current-spire-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "vibration-cipher-rod",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "world-clock-ether-tide",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "antipodal-tide-almanac",
+      "to": "world-clock-ether-tide",
+      "relation": "주기 변수",
+      "relationEn": "Cycle Variable",
+      "source": "infobox"
+    },
+    {
       "from": "arche-planetary-geography",
       "to": "abyssal-tide-coast",
       "relation": null,
@@ -6981,6 +7545,118 @@
     {
       "from": "aurora-ice-sea-outpost",
       "to": "yong",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "austral-tide-observatory",
+      "to": "world-clock-ether-tide",
       "relation": null,
       "relationEn": null,
       "source": "body"
@@ -9793,6 +10469,237 @@
       "source": "infobox"
     },
     {
+      "from": "dusk-ash-sediment",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "abyss-wardstone",
+      "relation": "물성 보완",
+      "relationEn": "Property Complement",
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "dawn-meridian-rim-beacon",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "material-four-axes",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "material-four-axes",
+      "relation": "작동 규칙",
+      "relationEn": "Operating Rule",
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-ash-sediment",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "dawn-meridian-rim-beacon",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "ecology-pollution-rules",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "hardened-steel",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "outer-retrograde-atoll",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "pressure-seal-cell",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "pressure-seal-cell",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "dusk-trench-buoy-station",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
       "from": "dwarf",
       "to": "rift-scarred-mines",
       "relation": null,
@@ -11935,6 +12842,167 @@
       "source": "infobox"
     },
     {
+      "from": "gale-ridge-relay-kite",
+      "to": "abyssal-tide-coast",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "counter-magic-extreme-casting",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "dawn-meridian-rim-beacon",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "era-5-crossed-tides",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "hardened-steel",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "hardened-steel",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "outer-retrograde-atoll",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "sky-current-spire-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "sky-current-spire-station",
+      "relation": "인접 지역",
+      "relationEn": "Adjacent Region",
+      "source": "infobox"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "gale-ridge-relay-kite",
+      "to": "thin-seam-rift",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
       "from": "giant",
       "to": "abyss-wardstone",
       "relation": null,
@@ -12308,6 +13376,230 @@
     {
       "from": "graeae-shared-artifact-pact",
       "to": "oath-and-pact",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "aurora-ice-sea-outpost",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "civic-calendar-standardization-pact",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "dawn-meridian-rim-beacon",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "era-5-crossed-tides",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "era-5-crossed-tides",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "first-aurora-strait-voyage",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "first-aurora-strait-voyage",
+      "relation": "선행 사건",
+      "relationEn": "Preceding Event",
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "machine-kin",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "outer-retrograde-atoll",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "outer-retrograde-atoll",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "great-equinox-drift-log",
+      "to": "tidal-exchange-port",
       "relation": null,
       "relationEn": null,
       "source": "body"
@@ -13993,6 +15285,307 @@
       "source": "infobox"
     },
     {
+      "from": "outer-horizon-beacon-charter",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "aurora-ice-sea-outpost",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "avian-folk",
+      "relation": "서약 당사자",
+      "relationEn": "Oath Party",
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "carapace-folk",
+      "relation": "서약 당사자",
+      "relationEn": "Oath Party",
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "civic-calendar-standardization-pact",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "dawn-meridian-rim-beacon",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "first-aurora-strait-voyage",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "great-equinox-drift-log",
+      "relation": "선행 사건",
+      "relationEn": "Preceding Event",
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "outer-retrograde-atoll",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "outer-retrograde-atoll",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "pressure-seal-cell",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "prograde-gale-archipelago",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "sea-folk",
+      "relation": "서약 당사자",
+      "relationEn": "Oath Party",
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "sky-current-spire-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "south-silent-ice-cairn",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "spirit-fox-archive-circle",
+      "relation": "서약 당사자",
+      "relationEn": "Oath Party",
+      "source": "infobox"
+    },
+    {
+      "from": "outer-horizon-beacon-charter",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "abyssal-tide-coast",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "coral-buffer-reef",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "dusk-trench-buoy-station",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "pressure-seal-cell",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "outer-retrograde-atoll",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
       "from": "phoenix",
       "to": "abyss-wardstone",
       "relation": null,
@@ -14250,6 +15843,104 @@
       "relation": "상위 원리",
       "relationEn": "Parent Principle",
       "source": "infobox"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "dawn-meridian-rim-beacon",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "dawn-meridian-rim-beacon",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "great-equinox-drift-log",
+      "relation": "선행 사건",
+      "relationEn": "Preceding Event",
+      "source": "infobox"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "macro-leyline-climate-transport",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "polar-reflux-compass",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "prograde-gale-archipelago",
+      "to": "pressure-seal-cell",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
     },
     {
       "from": "qilin",
@@ -15423,6 +17114,111 @@
     {
       "from": "sky-current-spire-station",
       "to": "world-clock-ether-tide",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "antipodal-tide-almanac",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "aurora-ice-sea-outpost",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "aurora-ice-sea-outpost",
+      "relation": "위상 대칭",
+      "relationEn": "Phase Symmetry",
+      "source": "infobox"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "austral-tide-observatory",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "counter-magic-extreme-casting",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "first-aurora-strait-voyage",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "great-equinox-drift-log",
+      "relation": null,
+      "relationEn": null,
+      "source": "infobox"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "oathstone-granite",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "source": "body"
+    },
+    {
+      "from": "south-silent-ice-cairn",
+      "to": "polar-reflux-compass",
       "relation": null,
       "relationEn": null,
       "source": "body"
@@ -16835,6 +18631,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "a4943a661dbdb85aa5d12f8f9515125e9c8183c38cdf06272ca78c3949662e49",
-  "exportedAt": "2026-12-06T14:31:16.781Z"
+  "contentSha256": "c99f40b7a8292974d9e882ce51b97c920a9774e409f1ea966c67b6634b0ad753",
+  "exportedAt": "2026-12-07T10:07:14.738Z"
 }
