@@ -1,12 +1,12 @@
 {
   "format": "arche-static-wiki-fallback-v1",
-  "generatedAt": "2026-12-07T10:07:14.745Z",
+  "generatedAt": "2026-12-07T11:37:41.450Z",
   "siteOrigin": "https://wiki.akashalibrary.com",
   "pageCount": 150,
-  "imageCount": 23,
+  "imageCount": 25,
   "enTranslationCount": 150,
   "worldGraphFormat": "arche-world-graph-v1",
-  "worldGraphSha256": "c99f40b7a8292974d9e882ce51b97c920a9774e409f1ea966c67b6634b0ad753",
+  "worldGraphSha256": "9c67e7e3bd99e8a4a0c10076a27be08452ae518bc79ee59161f5a00b3d8c81c3",
   "filesSha256": {
     "assets/static-wiki.css": "335d9f3444102aec6a3cc73ee3a977a1f751135b2a3540bbcf3fcc2b37a1ae95",
     "assets/static-wiki.js": "8db872f4f5fb2068c79389dcfd6da040c86302f981024fe10b001e5b477061d6",
@@ -50,7 +50,8 @@
     "w/austral-tide-observatory/index.html": "0458f08733aa73095f9e32e56c9a0e1c194d7f32260d9f468350148b4b5bbd99",
     "w/autumn-low-tide-crisis/index.html": "1eaf9dd1d0f6c7d2249477cbefd4fc826fb58f354fa5b68f612eed9ddca339ea",
     "w/multi-species-trade-currency/index.html": "303d6f1540786434e642a4e15b80613815535ab2d2b3fd65b1f647a3f75d2095",
-    "w/dark-elf/index.html": "04318378de461e15d3cee68cbdc5a565ca3432f5d995b0beeb32cbcbf512bbef",
+    "media/wimg-ce748709-fa40-49ea-91b7-7e54058d7276.jpg": "8c6e05ef019e7a1e52afaf77a23a441693f3009b7ef4b69197b4a9156734b3dc",
+    "w/dark-elf/index.html": "dfbf77c2ff13f1fde713d11856c57b11b1b97a7cb4b85b78df747652522c10f9",
     "w/civic-calendar-standardization-pact/index.html": "ba62a16cbf52d0c22589595de82255b4e16c71e446320e5dd5b54694e5827630",
     "w/counter-magic-extreme-casting/index.html": "e1114ca65e52f42ce707e427fcd212d27ef8abb8af2f8c886d997be88ed04854",
     "w/dokkaebi/index.html": "0a1ab8af8d3b74c2626e31497898918740d79700c904b72831fac6bc7575a794",
@@ -124,7 +125,8 @@
     "w/fairy/index.html": "daf5b93591757e72d5ba1b2d0f564a0c5b9c0f47e589b30392f6f43d34954323",
     "w/yong/index.html": "80f5b94480c40b61d0ad7d484565914259565fe8d0c828ca19fffd3f230f2e18",
     "w/dragonbone-stabilized/index.html": "64ea14c2d5d53ea33ced3dbd24a38a0f994186d49802981f6ff0bbda5fc27314",
-    "w/dragon-palace/index.html": "dab3f3d6bdf5dc88d39970c82718084c27a12e0de55d5900bec3d688ac128184",
+    "media/wimg-fb589edb-6110-4a43-b01f-423b8296a17c.jpg": "740acdd7eceb52a4aee841e8e8074d7729c5580b7315777cdef5a7bbbf7f7901",
+    "w/dragon-palace/index.html": "cbb91bda3f09ff6b1e8923a1010a61110ce9aa52f9eec1a5476a256cc828e557",
     "w/dragon-palace-leyline-pact/index.html": "516503111fd808e6a67695846e8e22f71170ceccca785116f332ab1ae8dcb1af",
     "w/dragon-king/index.html": "223dcde5b80ed67fa1c52991739f47313445d833f9bff337138b77e4fdb75e46",
     "w/dragonkin/index.html": "6c0e062c0034cce56f7508f1367e4b6d11510627bf646411102483527b243524",
@@ -185,6 +187,6 @@
     "w/whitestone-oath-stele/index.html": "8322e0207bd7006b89fdbc1a2109c7260ff5e4de6be109d5387838167aa4be7f",
     "index.html": "24bc34e0d18d0efe5ae03f2bd8721aecfdf409c5a019d6c1cbba57e1ae3ec6c7",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "world-graph.json": "ce736eb8501984d9e3a50b8b5c451cbbaa894cce554ba20050779a998056c04e"
+    "world-graph.json": "ca4c86cb0ab192d1fe45575d6e14a448c7ff033f31ff2a5ad69c1e050d0fab5b"
   }
 }
