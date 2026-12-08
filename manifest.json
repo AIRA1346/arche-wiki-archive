@@ -1,12 +1,12 @@
 {
   "format": "arche-static-wiki-fallback-v1",
-  "generatedAt": "2026-12-08T08:01:28.534Z",
+  "generatedAt": "2026-12-08T08:45:30.904Z",
   "siteOrigin": "https://wiki.akashalibrary.com",
   "pageCount": 150,
   "imageCount": 25,
   "enTranslationCount": 150,
   "worldGraphFormat": "arche-world-graph-v1",
-  "worldGraphSha256": "71dd0d2ae5ba9371c5c29dc7c7be7547792140475457fc63a889e438e76a5d92",
+  "worldGraphSha256": "abddaaf1c1ec3b36c32a2999d0c56ce0a5bd4e78ff60eb47f1864bedc89fbe50",
   "filesSha256": {
     "assets/static-wiki.css": "335d9f3444102aec6a3cc73ee3a977a1f751135b2a3540bbcf3fcc2b37a1ae95",
     "assets/static-wiki.js": "8db872f4f5fb2068c79389dcfd6da040c86302f981024fe10b001e5b477061d6",
@@ -97,7 +97,7 @@
     "media/wimg-e31c6e27-44f5-4e6f-9d71-6b6c483d450e.jpg": "ab5f6eb8c423b3e65031908d1196b05b6888f48e51fb1f90b4aff6dcc0bf6fd1",
     "w/continental-chronology/index.html": "d26d0e2802b0adb907d85044978b805a8fc9b3633f884aec8f0cb1b4e1811125",
     "media/wimg-78040d5e-3343-41c3-9555-fe97aed0934b.jpg": "6f1a1771048a5b722adb9b3cc916b9134a4c91c13e7614c722e728b59d0771d2",
-    "w/arche-planetary-geography/index.html": "5bc2f6de5fc52d7061c56dbf0dcb0c418335c84592c4ed141b914f584401791e",
+    "w/arche-planetary-geography/index.html": "9f03f0c33250d59d7270c1c67e41657135795a7fcabf05fdc37f3b83f500bf17",
     "w/demon/index.html": "8f874d1878a7351b966aa8b60108950914e48f14104d876d7a0913e2fe75218a",
     "w/mistwillow/index.html": "82c9c6867a806bdd4a4b5bc8907d0fe8edd45173bc1826cb99373e95035f01e5",
     "w/mistwillow-buffer/index.html": "8d8586913cd538d3aaff6a76a3d3b88307950d8391f94e553ba649c8faaff6e8",
@@ -187,6 +187,6 @@
     "w/whitestone-oath-stele/index.html": "8322e0207bd7006b89fdbc1a2109c7260ff5e4de6be109d5387838167aa4be7f",
     "index.html": "24bc34e0d18d0efe5ae03f2bd8721aecfdf409c5a019d6c1cbba57e1ae3ec6c7",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "world-graph.json": "cc33484410decdaf1af44c602a93ebfe5b544d54fc5164799d7b294ecdca8e27"
+    "world-graph.json": "bbbdd52da0381394ea0c5def6bbf4f3b9ffbc8e7ee44701d19fa64d545428334"
   }
 }
