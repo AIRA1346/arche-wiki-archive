@@ -11,18 +11,18 @@
   },
   "stats": {
     "nodeCount": 150,
-    "edgeCount": 1786,
+    "edgeCount": 1838,
     "typedEdgeCount": 360,
     "directionalEdgeCount": 44,
     "translatedNodeCount": 150,
     "coverImageCount": 25,
     "globePinCount": 35,
-    "openQuestionCount": 28,
+    "openQuestionCount": 29,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 122,
+      "truth": 124,
       "belief": 29,
-      "open": 28
+      "open": 29
     },
     "readiness": {
       "totalPlaces": 34,
@@ -972,9 +972,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "2bcc7fca1103a8dc772cd05005cdc87e03977f355973e25edf2d39c26d445f0d",
-      "updatedAt": "2026-11-26T09:24:45.881Z",
+      "currentRevision": 2,
+      "contentSha256": "ed0cd6bb319ef2d9ae354f93b9d88a4654d99679723133c7a26fc75fb227355b",
+      "updatedAt": "2026-12-08T08:00:38.045Z",
       "title": {
         "ko": "아르케 행성 구조와 여명·황혼 영맥 순환",
         "en": "Planetary Geography & Spherical Scale of Arche"
@@ -1009,11 +1009,11 @@
         "captionKo": "아르케 행성 구체 개념도 · 0° 여명 발원축과 ±70° 극지 오로라 고리 (AI 보조 개념 삽화)"
       },
       "perspectives": {
-        "truth": 2,
+        "truth": 3,
         "belief": 0,
-        "open": 0
+        "open": 1
       },
-      "openQuestionCount": 0,
+      "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/arche-planetary-geography"
     },
     {
@@ -1527,9 +1527,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "f8f12788123f06d1713168149379b8ff230359c660f2d5a4b4baef6b48d798bd",
-      "updatedAt": "2026-12-07T15:15:47.744Z",
+      "currentRevision": 3,
+      "contentSha256": "17739f51fa808a2e579c7712dd77a56d31ab96c0e9656dad74b1bf6f54c413af",
+      "updatedAt": "2026-12-08T08:00:38.119Z",
       "title": {
         "ko": "v6.0 핵심 규칙 확정 판결집",
         "en": "v6.0 Core Canon Rulings Compendium"
@@ -1798,9 +1798,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "bcb9004e5c4ecbec1ba8d1f0d1a983178eb149bdb082b76756f4c64830c64d1b",
-      "updatedAt": "2026-12-07T15:15:47.694Z",
+      "currentRevision": 3,
+      "contentSha256": "0956808194bdf44c295b757eb7cdf388bdaff0af8ec47cba5590b78d49975c95",
+      "updatedAt": "2026-12-08T08:00:38.080Z",
       "title": {
         "ko": "문명·체격 스케일·다종족 법과 전투 규칙",
         "en": "Civilization, Body Scales, Multi-Species Law & Combat Rules"
@@ -1819,7 +1819,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 0,
         "open": 1
       },
@@ -3035,9 +3035,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "3029adc493ad825761e2afcfc10b5a2fbfe843d4afa9336c7a72257a2b24c2a9",
-      "updatedAt": "2026-12-07T15:15:47.542Z",
+      "currentRevision": 3,
+      "contentSha256": "6df2d9efc20bde3dd4dd2a8f0e66ca6d46bf8d2a88e94e472c84221ee8a9ff37",
+      "updatedAt": "2026-12-08T08:00:38.135Z",
       "title": {
         "ko": "엘프",
         "en": "Elf"
@@ -8329,6 +8329,14 @@
     },
     {
       "from": "arche-planetary-geography",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
       "to": "abyssal-tide-coast",
       "relation": null,
       "relationEn": null,
@@ -8345,7 +8353,55 @@
     },
     {
       "from": "arche-planetary-geography",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
       "to": "azure-vein-scar",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "centaur",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "civilization-habitat-combat",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -8361,7 +8417,63 @@
     },
     {
       "from": "arche-planetary-geography",
+      "to": "crystal-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
       "to": "deep-fault-deadzone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "demonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "dokkaebi",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "dragon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "dragon-palace",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "dragonkin",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -8385,6 +8497,14 @@
     },
     {
       "from": "arche-planetary-geography",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
       "to": "ether",
       "relation": null,
       "relationEn": null,
@@ -8393,7 +8513,87 @@
     },
     {
       "from": "arche-planetary-geography",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "fairy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "golem",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "gorgon-petrified-sanctuary",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "high-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "homunculus",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
       "to": "leyline-resonance-stone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "machine-kin",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -8433,7 +8633,103 @@
     },
     {
       "from": "arche-planetary-geography",
+      "to": "mermaid",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "minotaur",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "phoenix",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
       "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "spirit",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "spirit-fox",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-planetary-geography",
+      "to": "whitestone-crossing",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -9713,6 +10009,14 @@
     },
     {
       "from": "canon-rulings-v6",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "canon-rulings-v6",
       "to": "ashen-spine",
       "relation": null,
       "relationEn": null,
@@ -10225,7 +10529,31 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "artisan-material-guilds",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -10257,7 +10585,23 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "dragon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "dragon-palace",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -10298,6 +10642,14 @@
     {
       "from": "civilization-habitat-combat",
       "to": "fairy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "five-magic-schools",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -10361,6 +10713,14 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "macro-leyline-climate-transport",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "magic-circuit-cost",
       "relation": null,
       "relationEn": null,
@@ -10393,6 +10753,14 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "mycelial-underway",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "mycelian",
       "relation": null,
       "relationEn": null,
@@ -10409,7 +10777,23 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "seamstead",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -10433,7 +10817,39 @@
     },
     {
       "from": "civilization-habitat-combat",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
       "to": "undead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "whitestone-crossing",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -21848,6 +22264,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "502406f0b1df6274987d3bb892be5d90e0d23a37635ff1acdccf9762caa03093",
-  "exportedAt": "2026-12-07T15:16:16.254Z"
+  "contentSha256": "71dd0d2ae5ba9371c5c29dc7c7be7547792140475457fc63a889e438e76a5d92",
+  "exportedAt": "2026-12-08T08:01:28.528Z"
 }
