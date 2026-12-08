@@ -972,9 +972,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "e26198b932a092c35503d2ff4b1ae01b0534cb66f9819c3635bf0e0c7422251a",
-      "updatedAt": "2026-12-08T08:45:03.690Z",
+      "currentRevision": 4,
+      "contentSha256": "6e62133340fc0e518b92ea5b2526a232d64c494e650f1ec698a27bc0586bc1a7",
+      "updatedAt": "2026-12-08T09:46:47.480Z",
       "title": {
         "ko": "아르케 행성 구조와 여명·황혼 영맥 순환",
         "en": "Planetary Geography & Spherical Scale of Arche"
@@ -22264,6 +22264,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "abddaaf1c1ec3b36c32a2999d0c56ce0a5bd4e78ff60eb47f1864bedc89fbe50",
-  "exportedAt": "2026-12-08T08:45:30.898Z"
+  "contentSha256": "84226e4924e8eab0b8f7e50ab035a8bd96373ef09c41b420c2285bb26a0c6d31",
+  "exportedAt": "2026-12-08T09:47:13.923Z"
 }
