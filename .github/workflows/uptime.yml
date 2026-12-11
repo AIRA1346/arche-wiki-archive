@@ -1,0 +1,83 @@
+# 라이브 위키(집 PC 서버) 접속 감시.
+# 15분마다 확인하고, 연속 실패하면 이슈를 열어 저장소 주인에게 메일 알림이 가게 한다.
+# 복구되면 같은 이슈에 복구 시각을 남기고 닫는다. (공개 저장소라 Actions 비용 $0)
+name: uptime
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe live endpoints
+        id: probe
+        shell: bash
+        run: |
+          set -u
+          urls=(
+            "https://arche-api.akashalibrary.com/healthz"
+            "https://wiki.akashalibrary.com/healthz"
+            "https://wiki.akashalibrary.com/reader/"
+          )
+          failed=""
+          for url in "${urls[@]}"; do
+            ok=0
+            # 일시적인 흔들림으로 알림이 가지 않도록 3번(20초 간격) 시도한다.
+            for attempt in 1 2 3; do
+              code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 -A 'arche-uptime-check' "$url" || echo 000)
+              if [ "$code" = "200" ]; then ok=1; break; fi
+              sleep 20
+            done
+            echo "$url -> $code"
+            if [ "$ok" != "1" ]; then failed="${failed}- ${url} (HTTP ${code})"$'\n'; fi
+          done
+          {
+            echo "failed<<EOF_FAILED"
+            printf '%s' "$failed"
+            echo "EOF_FAILED"
+          } >> "$GITHUB_OUTPUT"
+          if [ -n "$failed" ]; then echo "down=true" >> "$GITHUB_OUTPUT"; else echo "down=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Open or close the outage issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DOWN: ${{ steps.probe.outputs.down }}
+          FAILED: ${{ steps.probe.outputs.failed }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          title_prefix="[uptime] 라이브 위키 접속 장애"
+          now=$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST')
+          open_issue=$(gh api "repos/$REPO/issues?state=open&per_page=100" \
+            --jq "[.[] | select(.pull_request == null) | select(.title | startswith(\"$title_prefix\"))][0].number // empty")
+          runbook="https://github.com/AIRA1346/arche/blob/main/docs/active/LIVE-OUTAGE-RUNBOOK.md"
+          if [ "$DOWN" = "true" ]; then
+            if [ -z "$open_issue" ]; then
+              body=$(printf '%s\n\n%s\n%s\n\n%s\n%s\n' \
+                "@AIRA1346 ${now}부터 라이브 위키가 응답하지 않습니다." \
+                "실패한 주소:" "$FAILED" \
+                "대응 순서: ${runbook}" \
+                "복구되면 이 이슈는 자동으로 닫힙니다.")
+              gh api "repos/$REPO/issues" -f title="$title_prefix ($now)" -f body="$body" --jq .html_url
+            else
+              echo "Outage already tracked in #$open_issue"
+            fi
+          elif [ -n "$open_issue" ]; then
+            gh api "repos/$REPO/issues/$open_issue/comments" -f body="${now} 복구 확인. 모든 주소가 200을 돌려줍니다." >/dev/null
+            gh api -X PATCH "repos/$REPO/issues/$open_issue" -f state=closed -f state_reason=completed --jq .html_url
+          else
+            echo "All endpoints healthy."
+          fi
