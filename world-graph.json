@@ -10,28 +10,28 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 150,
-    "edgeCount": 1838,
-    "typedEdgeCount": 360,
-    "directionalEdgeCount": 44,
-    "translatedNodeCount": 150,
+    "nodeCount": 151,
+    "edgeCount": 1913,
+    "typedEdgeCount": 364,
+    "directionalEdgeCount": 46,
+    "translatedNodeCount": 151,
     "coverImageCount": 25,
     "globePinCount": 35,
-    "openQuestionCount": 29,
+    "openQuestionCount": 31,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 124,
+      "truth": 128,
       "belief": 29,
-      "open": 29
+      "open": 31
     },
     "readiness": {
       "totalPlaces": 34,
       "mappedPlaces": 34,
       "translatedPct": 100,
-      "directionalEdgeCount": 44
+      "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 23,
+      "lore": 24,
       "race": 35,
       "ecology": 7,
       "item": 16,
@@ -590,7 +590,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "356c5ed7c1166006626b7a837580e6940be4cc8e74324ac6311944e9ad5ae714",
+      "contentSha256": "57989e0b21e2494a5a4916bd1b522ee4f71bead27df0d2519213f5ece975d9f5",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "심연 협곡",
@@ -638,7 +638,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "5ae740d5e7d3994056bd2b1122f90955f63575bda54e920d2b93b58fc0e3bacc",
+      "contentSha256": "aa13c2b501774fdf4435094ed97ef78e2d58dc02484ad5fa669baee62b6c7dd6",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "심연 단층 채굴 진동 협약",
@@ -672,7 +672,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "ffa4348d83a33df6d030d5ade75973c46cd226d28632f8614cc838993c5b1998",
+      "contentSha256": "6ebf16e320a348238150917c1e99259efe3cafbe22840e61220da81dac7c35c2",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "심연 차폐암",
@@ -724,7 +724,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "55026fc4179be8e50954b64186fcae836af353680672c508838fa28e613c0c26",
+      "contentSha256": "301d9bccf75bdd69145056b878a5e2aa0741ecf21434af3e559ddc6f7d209121",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "해연·조간대 권역",
@@ -878,7 +878,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "3ee7cd4c75e213d97153fb0c68cc6f08277c5bc309626e1bde3668d456675f50",
+      "contentSha256": "89a333279e02a1565ead27091c88eb7025f8c3607e7106d66c3e5935b1871a2e",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "천사 9품 직위 체계",
@@ -1026,7 +1026,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "fc37d35d52f665c28af83b9515808e2a012dc8f017a8f87f0e0c040f22f51e9b",
+      "contentSha256": "993a26021178b9daddf0d42536224875fe5c23a75de215b303729d57e8eaad33",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "재료·접합 공방 길드 체계",
@@ -1061,7 +1061,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "f7d04c190b6d80005f14ca32261ebbb5a72e3e41ecd1a1ba51fca2be31c7b65f",
+      "contentSha256": "93162c550903cb00fa4c92824d1a9f8eb6a2d5a8c2f4fa0826a5275aa4263e96",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "잿빛이음 유역",
@@ -1104,7 +1104,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "2e96e4a79e63c35036e1af03bda9c1ef2bc65648733b10a6158ad60cf6a11b51",
+      "contentSha256": "19200f669d624343d8276c751ffdee990642f577798cf8b46f3421fd70f7512a",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "잿빛 등마루",
@@ -1235,7 +1235,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "65fbc5d972471b9ab72eed00f527ebbbd6ed4051f645c84e8dc23d58055a2856",
+      "contentSha256": "8f01382946ca2ebb8a27c31c9c0e2098e5ff5cc17a1d790f040474b9337e4616",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "늦가을 간조기 유역 위기",
@@ -1270,7 +1270,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "e01bfa56346eda5087fdf436c0c13b5619eb23bbe30a60e0ccbd749e26147518",
+      "contentSha256": "e58bb011c85d0c2785cde18c5adb3d3ffdd3b12f56f42162ad43fddf3179faf0",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "조인족",
@@ -1331,7 +1331,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "55c5c4f9022a454766a88972b5abe5d4b02dacd4e5f0743d3621a0a373e487ad",
+      "contentSha256": "bc5d6bc39d4505c86ac7a2f4b7ed6deb3a3a30f04bd7cfc9ff105d12dd6f55ce",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "청맥 폭포와 운해 협곡",
@@ -1380,7 +1380,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "0d63ef1209f6967d7c17fe20bf23bc7676057d8f3fafe8b5b98e05ff58c2820f",
+      "contentSha256": "3f7e7ea946b3643b7e5036ae9e1068c39b06c2f17aec5c17ded981e429f6071c",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "청맥·적흔 경계",
@@ -1423,7 +1423,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "13bd9d8efe9eaf298b87e71dab6877cffb3edc593a0b9bc79b53fd8831dfbf08",
+      "contentSha256": "04876f798c081a2640ea653c016f6a1d20ebaeb7e0bdf92bb990f0974e15c34e",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "수인종",
@@ -1484,7 +1484,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "3dbe394cc56751e970401004f9d1f9e9355d31d9c96e5e225375ddc403e77569",
+      "contentSha256": "ffdb7fbb8b29295f46d1c2730f2ef6b151d280f391c628f843539fc6d370648b",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "경계 존재 판별과 10대 반-모순 가드레일",
@@ -1527,9 +1527,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "17739f51fa808a2e579c7712dd77a56d31ab96c0e9656dad74b1bf6f54c413af",
-      "updatedAt": "2026-12-08T08:00:38.119Z",
+      "currentRevision": 4,
+      "contentSha256": "e52fa3be3be67d3cbe1c80a0d23f3d4815e06d078c48d6ded5bb4bb81d734121",
+      "updatedAt": "2026-12-11T05:26:02.993Z",
       "title": {
         "ko": "v6.0 핵심 규칙 확정 판결집",
         "en": "v6.0 Core Canon Rulings Compendium"
@@ -1564,7 +1564,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "b3524156e582f615e907377b02247b03338f919c26775981e6c351f87c824945",
+      "contentSha256": "03080ad9661eee91cd90eb1909deaff988265b32239b28099f30418d237b04bd",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "갑각족",
@@ -1625,7 +1625,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "539499aadfb01afb4bd84eb1ca872e9b9a96ed66e1e3aea32c2fa7e9ab0e5f3a",
+      "contentSha256": "ea20de56823912faaed724e631a1a2e3529709a3102b87a84728f63b89b06d4a",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "켄타우로스",
@@ -1685,7 +1685,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "8c97b6942adab19c0d5cec4627a17a2346b25198caf1fca71cedd105ce5d0b0b",
+      "contentSha256": "372119fca18b1841a188e88aebe03aeeb849126949a5d8cfcc3427fc98323644",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "켄타우로스·조인족 광역 파발 연합",
@@ -1720,7 +1720,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "e1896aa288f1abbfd19d3e4687201224220cfddf4dcff729c03effcd7095ea3e",
+      "contentSha256": "db37758a7ce3327a7edaaf3631a089322c971528dab422c9a5fddde7c0428e5c",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "케르베로스",
@@ -1798,9 +1798,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "0956808194bdf44c295b757eb7cdf388bdaff0af8ec47cba5590b78d49975c95",
-      "updatedAt": "2026-12-08T08:00:38.080Z",
+      "currentRevision": 4,
+      "contentSha256": "6bf3b3977e51746f2d3d385e380c767f114a6bad5231be293264f830a97fb317",
+      "updatedAt": "2026-12-11T05:26:02.976Z",
       "title": {
         "ko": "문명·체격 스케일·다종족 법과 전투 규칙",
         "en": "Civilization, Body Scales, Multi-Species Law & Combat Rules"
@@ -1836,7 +1836,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "4cfd1fd65c30451e52ef8f1e3349370179d3405199ca0e7d0ee915cc3da520cf",
+      "contentSha256": "388b28d2c452f6a82fd3170b50d4d5e1806fa17d4eff50c34baa6cddb5d6275e",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "조간대 나루·심연 단층 협약 연표",
@@ -1913,7 +1913,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "4614dbf5a06ed2c4c9bc4b446933835c2cf0d4bc66c8b0121778095760bb78d4",
+      "contentSha256": "0417cf8fcbaaeb20ca403cb21c529f0bd42fc1e43720e364196a3e2a46d62c02",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "산호 완충초",
@@ -1957,7 +1957,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "7574540686e76efe57982e7b9d79b452f135c1189fcf199bf1e3fed83318b73d",
+      "contentSha256": "9f1206d6a9c36f32ee21e860052d62f155ee527b4bbc0ada28b8e9714b9eef20",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "대항 마법과 극한환경 시전 규칙",
@@ -1993,7 +1993,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "2901ac52eeece11d0e74e5427954e0e9fb77570ff24627934a7ab356a089fe3f",
+      "contentSha256": "018ad939d1637de16e879563d169e56da9664555befead16edfb44f7f3d1c805",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "규정 심층 맥",
@@ -2037,7 +2037,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "9199b20d7d442f04975dd7029c2fd260755741d9800862054e1030ac562989db",
+      "contentSha256": "c8c5adaae3d3819c09601709e5a63f7bf349d2635204382049c601030a00d128",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "결정족",
@@ -2212,7 +2212,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "b39f6ea0f083e5b8928325670dd65053b9ebe8dade93c521c04b7b92452477e9",
+      "contentSha256": "aa72e4253d000a9265af01f597fae6d796c4db9c047130b6d2ec5489f87ee220",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "에테르 공백지 합동 탐사·구조 협약",
@@ -2247,7 +2247,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "a53b89dd3b474d973da4bade4c10fafeefd71bc24ed84a9fe825b17184ea1bca",
+      "contentSha256": "e316ea91cffd082746fd32bc548b7e25a821e4c869491ac7c131e5c2207c6a69",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "사망·해체와 2차 잔류",
@@ -2283,7 +2283,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "c6d8cea02c556468d6e302a4f47d0abc756dd91548895a433828dc80197a994e",
+      "contentSha256": "075570bafa81e03c01c6c4f2aeecd779366bb865c2586432f43e598f23ab32d0",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "심연 단층·에테르 공백지 권역",
@@ -2328,7 +2328,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "99d5ee42a4388a75fcc5cef335d0e96c4aa0f6120dffd03c0c0d89672c9ad1b7",
+      "contentSha256": "ba437020d3131691a286d3ee5db1f2e52671051995a2ce936f062452e8f9b4fa",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "악마",
@@ -2388,7 +2388,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "411b36125b25bd8b03be01aedeabdcc715e57ca194944b0fcceaec01ff797c56",
+      "contentSha256": "957fc59124d89392eea0685fc79acdd378802ff2b5623e6976958cbe92d5e0bf",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "마족",
@@ -2448,7 +2448,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "f365b1331d48029e96a810a5cfd04f973c4e06f6d9cd6440c88518b00706afc4",
+      "contentSha256": "98b19b8b5fec10b0bd1f6ffeac34ec5a5cbd564d184f60d0d3da4da5f94ec924",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "도깨비족",
@@ -2508,7 +2508,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "20eca6689f8c63a86f616ab9c0839d1b662e6ba3175daf1ad4948ec4400adc58",
+      "contentSha256": "a737c03770aaaf6355a774d58eeb9a6c5e2159b371a38f6b8fe186482f3f7333",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "드래곤",
@@ -2573,7 +2573,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "38863977615bce0f20f6ac115883998d67f8d8202d822c0880d0538a5363f28c",
+      "contentSha256": "9cefa8350fc550cdb9bfcc5fc74f1eb8861ec66a8e0876d411a1cc9a2a0ddda2",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "용왕 (해양 대영맥 직위)",
@@ -2609,7 +2609,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "ed43733ae203efa5e008cdf466617b994e0d8822e65c227f1a26fcd3bfbbe11b",
+      "contentSha256": "46343fff8ff96ad668ea9d77f5a38a302d15842c347b3fc0b8155a36230ab9ed",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "용궁 (심해 영맥 복합 도시)",
@@ -2658,7 +2658,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "40c2a3e7f33d6ac2c8292dae222301dfcb050eb47a95a81cb70f0bcbae00f669",
+      "contentSha256": "ecc0217310c666f9480ee9b540a3d5e1d59794945b9496266bdaac3f20b5b628",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "용궁 해양 대영맥 서약",
@@ -2692,7 +2692,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "e5ee62f5fc16115132bda581ea33db53aba0cc31be334f5d5fdaba288bea2cc6",
+      "contentSha256": "04b31f877eedf6fc70b18cf8a3a742de495c0e8d6359cfd547ac7a62ae4f9975",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "용골·마수 안정재",
@@ -2744,7 +2744,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "48fa5567c4f0a0b61cc51e4ac03140dd9bcd1fb31de2f0ac435c92a8e9e2875e",
+      "contentSha256": "c9f41cbb5aaca77f20e1cb4e7e4145fe816d2f502ea303e00faffcc22f068140",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "용인족",
@@ -2804,7 +2804,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "d606decd00cf8caf98f7dbf004cd282f4c823cc809af1da69bde82271d4199be",
+      "contentSha256": "caf1aa2bb8c2f47fb30521b4bad8bcf0a70391ddaa89dff2d2c613ea44df5ced",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "이중 층위와 결합도",
@@ -2936,7 +2936,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "a4ed5301204bc341b1a3ef8e227c4bc800cdd05be9139635694e0040f80476ab",
+      "contentSha256": "988918267836e0dde1a34807f4789d5e3cb19b9ca002a6326ff4e65d1f84ca4a",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "드워프",
@@ -3318,7 +3318,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "122495fdb5196195c63cba6dfc6dfe9776fa3039798008dc164c7dc603eb46a8",
+      "contentSha256": "44fc329575b00814b4320f30b22338e3a7f0ac6c259b76076b469bd19bca9c77",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "에테르",
@@ -3359,7 +3359,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "4521406991cb62361d7fba753444c0678445f40623a10d5fb7f772c0948fa0aa",
+      "contentSha256": "ed9e92eab0faa42362ccde5558bf1b52812f24e33e59cb6b9ba480044fae36b8",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "메마른 차폐 단층 (에테르 공백지)",
@@ -3408,7 +3408,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "4535ed027067a8377d456e47f0eb0bee8ddf821c69f2387cae20267323b1a110",
+      "contentSha256": "828ffe60a0240f1f28184ecdfe799c21b6e3e987c396d1e0f77b745e1297ce2a",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "요정족",
@@ -3468,7 +3468,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "aa636c6854de3d73eda1062484e3558d7d6cb34321d69c89efb77c2c7330670c",
+      "contentSha256": "4f78ea385d06c507b07ec6f6cb7a68c0fc4b091b36d957411d2fc031bf33142b",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "요정 매개 이슬·결정",
@@ -3556,7 +3556,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "209bdb67bba822e4488028d697587f49343ce94461c280e1cbb1080bac90dc9a",
+      "contentSha256": "0f665308d7651524e10eb17175b506bf1f41e5a5c8bcdc7ce865b8c62414479d",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "타천사",
@@ -3651,7 +3651,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "e17fad5f9c114cfcb308be99c7a3554d3b836b16f8d2a915fd52d3d9de8eda85",
+      "contentSha256": "c291f1d21942a487c72059fa88d115f8b8e1af5b53e95487f2f5632fa132de09",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "아르케 5대 마법 학파",
@@ -3722,7 +3722,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "8e74cbf6ad797fb65fe439d8ab3dae59b3f533e301294e91345ea33f88f7eee8",
+      "contentSha256": "4ac67a572bd9de53bdd87b939617893f4d99b7cedf4078b3f7aac2118d83bcf1",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "자유 배양체 상호 공방 조합",
@@ -3801,7 +3801,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "02808fc5ee3e256d2ee906663c596cdff4058682abbe86d54f7dd9e1d42cbf6c",
+      "contentSha256": "5b0f09cc23842971c97345ba82e6017ac030fc72fd0b9ec7cdb6607b75be80d3",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "거인족",
@@ -3866,7 +3866,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "4b23b5448535f43fd02d522d421f53cec5fc55a92708d3f7c074e20fb3dbfbeb",
+      "contentSha256": "b3ab85ec44e32f750d0a36f976cead823ed7119c3bc274e2f60b7267fac0cf2e",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "거인족 고산 방풍·석조 길드",
@@ -3901,7 +3901,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "6fb77e31349a5c27d339c062e27ef3ac5ebcf77b291ddaded00152a52ec651bd",
+      "contentSha256": "24be246b082c5784bb53851633a4be5f5b4b8be83ab8127fc53d12ed2cc7b55a",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "고블린족",
@@ -3968,7 +3968,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "fc48f420889120c017b651079cb53a4af833fd44ed94a485df15efaabed8ff65",
+      "contentSha256": "b3ea7982dbde20867ae214c0e90a29f389c3b3010293cabc2fe050ea3f4058aa",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "신",
@@ -4029,7 +4029,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "cfebb19df4d1847fc60e5d781d0e120514316d42004525b4ba6430cf0af95a31",
+      "contentSha256": "e33465e3e3eb7c15d233a6c53a4c2ac6cbcb54fea4c3b9e525f4f85e4b93b949",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "골렘",
@@ -4089,7 +4089,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "1aee65d11903139321119c5f94c8829ae2580dbf8a86ad280ca1bb40b70496f2",
+      "contentSha256": "eee91f24012283dff19867b648cbdcf58acdbf02dfa36b37cce9f3b8c235cbdc",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "고르곤족",
@@ -4149,7 +4149,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "3ed4bdd6f7d52897b82ca81298e200a89349101ca432fcb353f554329523d9fb",
+      "contentSha256": "b70fdee6cc67dce28fcf0e9d1ff9327d8bb5d83e2081a83b00d7f573e46c3867",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "해안 석화 유적 (고르곤 은거지)",
@@ -4193,7 +4193,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "99289a76b219fc19db253bdae74a709c1ecdb98601d2efc173b611ce9ab96c5b",
+      "contentSha256": "b80baf08476d37eeb932fbd38930f209435e676ea20135c75836160b62189895",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "그라이아이 (공유 관측 결사)",
@@ -4228,7 +4228,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "7fab2f25620863d30332c52fda920ff104b6906fe7dba03386179325a01ebca2",
+      "contentSha256": "72df1744108bab52be4806f91eb5bac5072591489d67ad11010a8f413cc894c4",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "그라이아이 공유 매개체 서약",
@@ -4297,7 +4297,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "b62a39e463b64f5256b60877c2412cd46ef18b05160ae47af1f7ee30f564e043",
+      "contentSha256": "d726fc4c0d947b8f48ed8fff5f4ce67c93dacb5cc317b5b738eb77a0f6bf59f8",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "열수구 분출 위기와 공백지 첫 횡단 기록",
@@ -4333,7 +4333,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "6d908aaa811553b0b0f3b60b71fc98a4f1470529d810813f6ad85e63f8f9d086",
+      "contentSha256": "6117087aacceddb1d1b701f86133bc30ca04a05fe444ed5c64e7bdf75b97ada9",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "흑철·강화 강철",
@@ -4450,7 +4450,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "411f7bd408fda8f710c580e061926d107863a85ae6bb51b77bc5c5eb1e6ecdc3",
+      "contentSha256": "a1e8a9c6ec7bb9cc56aad10f16579fdc3ffda7c8906d866db3d8acf3f1ea5455",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "배양체 (호문쿨루스)",
@@ -4511,7 +4511,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "66a5da6474dcccadcbd52fdad4450b2504227f013a0851b385a0a897141bcaf3",
+      "contentSha256": "51aaf9dd33f95b6ca7506c0f7d604dab988d781d693d8d2c53d3e6da62303767",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "인간",
@@ -4576,7 +4576,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "5382c37a4318098ffdf700a687d30d873e6c0f175b1ed1003e83a4d189682d52",
+      "contentSha256": "e89b5e540ad34fb23f5ebffe0bad8de19d86c1d62ce26420f6bca9ad59064132",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "열수구 공명 광산",
@@ -4620,7 +4620,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "7338e7272b71ace6a78d46ce285216f7b324feba0d594cda7973b4f7d49ce183",
+      "contentSha256": "5c051cc75626d1b7a52f3783358b608c8890e82ea17c8a3b6554397a833ffba9",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "영맥 공명석",
@@ -4709,7 +4709,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "959d8292cce9b6c2db47d479808cd9c182f25aeede51d53954d8d131ac1d2dfb",
+      "contentSha256": "c4ae5f63ac31ec9b4514a8d312974446980ee1f59b6352fe37ca935923c5a0c7",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "기계종",
@@ -4810,7 +4810,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "569b2cc00d33108507b3d7466f06f427af983fd199c558ede174cd55d19fdab9",
+      "contentSha256": "e234055ae505271fb1d23bddf94fd0ad0b97891753c32ef7c8a9466df66678ea",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "마법의 회로와 대가",
@@ -4846,7 +4846,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "69c92eb3e82650a3c8ed3cbd496ce9568f354e94a53dafc4de47d716bf749404",
+      "contentSha256": "62058283fde2a7cdf1546b7fdf3987eba47119599d97074bd88946893d498623",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "마나와 단일 에너지 원리",
@@ -4887,7 +4887,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "0b92b6b5623256bb8bf9bdb9e82fa4e67867e9d0ad4b24bc519e2d1028a72f97",
+      "contentSha256": "74012dece695674fe682f0e2e3e974fd952b801e0e687aabdba9010322ac1d22",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "마나 셀",
@@ -4939,7 +4939,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "b338317fe4a77d2071e02c4ab21c67b9c77f499bfbee87596d1b56bca77bf92b",
+      "contentSha256": "db3528927148945e5e719ce9d815798c9a1be8e6336a2b1b6ec306648aa54703",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "마나의 물길",
@@ -4985,7 +4985,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "0807740770ffc38ed104f6945e598a370824658437e80b4ac2d1393033c569cb",
+      "contentSha256": "29a0e04e19bf70e889b5d2e8504e040c84157fd98e33c48f650b0f6dc38d97ac",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "물질 4축 물성과 반-만능 법칙",
@@ -5021,7 +5021,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "b8d30e9842910b04e82a3e522e737304c1b7450bc35d39495c86f0bde8862b56",
+      "contentSha256": "4cb5a8fc0aff2a50f61c56d2e910d64ea1b88b8103a998e679922795da511ae3",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "메두사 (고르곤 전승 개체)",
@@ -5056,7 +5056,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "23192837d38813fa5be859217017b8354c4bcbbbacc57414b3511eeb17a7286a",
+      "contentSha256": "63e4041f9624e9d8e8ab3bf6549b3128e05e2f7fdf8cbc71c2ddf724bf897125",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "인어 (연안 해인)",
@@ -5118,7 +5118,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "027c5b32b8966116d255d4518940618cdd6877a51466f409221112e071394779",
+      "contentSha256": "c7df0a171a793c0becd673b7e7a0d0a10f82bc5c75d13c642b47db9e4f463edc",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "우인족 (미노타우르스)",
@@ -5179,7 +5179,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "ce0c2e329fb59e04b4c27a769a6b474db9180ab6ea573ef4160fb8dc59048603",
+      "contentSha256": "c5f47e434737a5ccf841e9555d2f3f26c41a3549a807d41f4469a40b626a33e4",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "우인족 지하 수문·미궁 감시단",
@@ -5214,7 +5214,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "64e96d62ca8b88c269865b9023a2a3ffbd8548211056e67dcc4013dd32d1b722",
+      "contentSha256": "3cb91c24e32e2dc4c66edf27459a863007368c691db1e82fde24328c8bb87324",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "안개버들",
@@ -5258,7 +5258,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "d7756bfe6bfeeee239608d7ff710d894bdee720828ca65f1aad226a37c1fc3c5",
+      "contentSha256": "3d1cfbb22666c13d26c329b80f92acc6c54133d0d09ea6e06d65141230d743b4",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "안개버들 완충림",
@@ -5301,7 +5301,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "0718021e4bb8cd07d2988cb69b2c6fbdf0ec8bca86b3f49e84e5576c401cec95",
+      "contentSha256": "e68df815cef53ce90700d68db3622bcdd2acb4baab613b8181c8652b68b1a96b",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "미스릴",
@@ -5341,6 +5341,44 @@
       },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/mithril"
+    },
+    {
+      "slug": "multi-species-law-vertical-jurisdiction",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "df88fa00021da79dd20efd11c8acfcbf0b186c576a286adf92ae08da90c7e17c",
+      "updatedAt": "2026-12-11T05:26:02.930Z",
+      "title": {
+        "ko": "다종족 법·치안과 4층 수직 관할권",
+        "en": "Multi-Species Law, Policing & 4-Layer Vertical Jurisdiction"
+      },
+      "summary": {
+        "ko": "세계 제국 경찰 없는 3층 다원 법질서, 지표·지하·심해·상층 기류 4층 수직 관할권 경계, 4대 중범죄와 반-만능 수사, 수명 비례 양형과 법적 인격권 최전선을 규정한 대원칙 E7 정본.",
+        "en": "Core World Rule E7 codifying Arche's three-tier plural judiciary without world-empire police, 4-layer vertical jurisdiction across Surface, Subterranean, Abyssal, and Upper-Air realms, four high Ether/infrastructure crimes, anti-omnipotent forensics, longevity-proportional sentencing, and open personhood frontiers."
+      },
+      "aliases": [
+        "4층 수직 관할권",
+        "수직 관할권",
+        "다종족 법과 치안",
+        "아르케 법률 체계",
+        "E7"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 3,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/multi-species-law-vertical-jurisdiction"
     },
     {
       "slug": "multi-species-trade-currency",
@@ -5388,7 +5426,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "547d8ec53f0713c99f8964dafc5e1daccd42a1db03e2b7cb28a0a5b6d2bb8fa7",
+      "contentSha256": "6f237e14b50f69b91c1ff440de01665474441ec6aed2c4efa3d0e89c294c53f7",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "균사 지하 교환망",
@@ -5432,7 +5470,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "536afd82c32ef5c7af79f351768a01628799e2d5aa5acd4a2a27d2c0668da718",
+      "contentSha256": "ad4dd90836b5479953b62c826ea157ba1ac4d9aab8e64d9886a0793cc0079881",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "균사족",
@@ -5492,9 +5530,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "f807deb29d389188650c19b19ae252b71eb18b11340c453386cc901c291d686c",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "ff354a749615de8644a66c0f46a0b97ae208b900bb782f1c6ea54b1f02a79b0b",
+      "updatedAt": "2026-12-11T05:26:02.954Z",
       "title": {
         "ko": "서약과 계약의 에테르 각인",
         "en": "Ether Engraving of Oaths & Pacts"
@@ -5514,7 +5552,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 0,
         "open": 0
       },
@@ -5531,7 +5569,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "da697afd971d05325375a322247e626cfec8efc1d55a9414501cd9a8680f1c44",
+      "contentSha256": "ded4df521e911b5ed6981c3595a3ebcb51bbfb76449cb8f58734c76b21e107f8",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "서약비 화강암",
@@ -5583,7 +5621,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "7b2b67ffb8219b8c1168729fd288faf862354aeba8c918df9bf3e4dbfd12bfce",
+      "contentSha256": "be0a2d8dc87c6729d34d3303a8f413771d737520c7d9a8ed2551a4f5d8e39839",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "오크",
@@ -5726,7 +5764,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "369940828bfc5905abadbfd788e3cee7e84cbb24eda87a8b8d3967c6f1bebeb4",
+      "contentSha256": "12949e93d8d3f85a0dc9091b4557c05a6a6a0a9e2ac1ad601cb72c6c532ba365",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "봉황",
@@ -5839,7 +5877,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "41fcd5285e73539fa0dec8c1689513da1f899439fe16b9981972829776175e95",
+      "contentSha256": "bdc09ffd6e48bca7044fc02875c5f1f3f097cbd69aa3c2523c9e9e3bbc6f0c4c",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "심해 감압 마나 셀",
@@ -5935,7 +5973,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "b72c6e72b17c4253f3c19f7c847207dffba0e718885df5c068765a1ceeea83de",
+      "contentSha256": "b993956db81dd5a819715d837a8dbd8c5651d894817ccc6da37ff907b54e7611",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "기린 (완충 지표 영수)",
@@ -5980,7 +6018,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "09f5f4b8265da62910e193738c64cd9bc5ace4dabca6cebd664016ec734b3220",
+      "contentSha256": "038c4a3d9e8ecf39487ca8e261de4080c7662c6f69545d15639efe3ec4691f6f",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "적흔 고원·붉은터",
@@ -6025,7 +6063,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "8f8162ec8e1d8034ca9a06c02a0f0cc4912997ad89c7449f80e950bbadec67b2",
+      "contentSha256": "4463204e6fd47565b8aa6c559b070043287e680e1455a5340e553d76b5604b06",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "정제 은합금",
@@ -6077,7 +6115,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "18ccf9d32b719955066e6dc025c69bb7606cfe2909fe53e83ca320e1a9dc3edf",
+      "contentSha256": "6d74e1d8c44ae33b4d19fd30552942f079c4dfe97906f9dd305ae292bd8f1507",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "자원의 비대체성과 세 가지 시간",
@@ -6112,7 +6150,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "fd4e071391c94f7afabbc73f59d8ef53dd8ebac3be3cdb499682290a229303ca",
+      "contentSha256": "3a7e7c5a2b1ad6229ca99fb06be7901cf94701fa29d0260d369f0eed9c7d8170",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "갈라진 폐광과 절벽",
@@ -6156,7 +6194,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "ccf9456d9e16920bd4b401307f39564ce669561ccf613212cb9868ed8350054f",
+      "contentSha256": "00b9bd8cb6f2d2815883415684488cfd08ff6af3ef8d1a3c73f79cff2f99da64",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "봉인 말뚝 합금",
@@ -6208,7 +6246,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "90aafc5aad60cf8009a9521c4ebb7c12408cad464a2ecd141e7788927812f0e6",
+      "contentSha256": "996ec78023415c9aee3d9d5e18839c263cca159d473215fc30fe2e940189e3ed",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "해인족",
@@ -6308,9 +6346,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "7b607063a4694805a0891745af0efc9ec7c5738b0ee92b34abe1c7b866442038",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "84c1600ca939446d4a36da8536d1ca6396a5dfb9b2fb27e52f7ef34164dfcbdb",
+      "updatedAt": "2026-12-11T05:26:02.965Z",
       "title": {
         "ko": "이음터",
         "en": "Seamstead"
@@ -6343,9 +6381,9 @@
       "perspectives": {
         "truth": 1,
         "belief": 1,
-        "open": 0
+        "open": 1
       },
-      "openQuestionCount": 0,
+      "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/seamstead"
     },
     {
@@ -6358,7 +6396,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "ae7e9dcbfc9c611f92afd79ec4eb72da1b46584e5f47f7f90c6430f0bce7b080",
+      "contentSha256": "9625a780767f2fc49a2f5ff44c177bd5ef266f984c700fe12fb7ab0da4db1d10",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "6대 감각 채널·언어와 기억 유한성",
@@ -6394,7 +6432,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "9b461739ef134dabca33c61893694da84824d4a07a9dffb46f88b40709b5443d",
+      "contentSha256": "91f64a8322abe5f2489e1e9383f1469b27b6c93ffa99322381c7f525a948fb9c",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "7대 현상 변환과 술식 4단 구조",
@@ -6430,7 +6468,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "083466a5547809bc66589288d295a2150ba7eb50ecbbaea5765f5945d9fda845",
+      "contentSha256": "fe67e6569023b9ce40f615116b5481eef0ce251f13a86fd6956bb39fa4ddaa5f",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "7대 집착 상위 악마 군주",
@@ -6526,7 +6564,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "84db7105545d75f791d479a73c0bf00a76dd54684e8ff0fe24a4e92db7107732",
+      "contentSha256": "bd2351b15d84b51a1cadf8dcb5bae7c500defc9e93e5cb670d666972e84abdef",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "은빛 숲",
@@ -6664,7 +6702,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "95f567956967e4216371d90a8a03934df13a1bc86cd3009498260b7a59ac8f56",
+      "contentSha256": "d0d7a0a17a3f76660e0f2ff80044d83bfd346059df0f00915b9c840a66495836",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "4대 특수 구역과 고대 유적 물리 규칙",
@@ -6735,7 +6773,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "608e2fc2f7c1f38c4681855652212c04f5246ca4fe9cdb1242f55cec7fba2387",
+      "contentSha256": "1a1570cd5d1fb49852936c1e44f6f9de0c38ba38cfaa878a0d62b52069f587a3",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "정령족",
@@ -6796,7 +6834,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "3be87071158e4479f1491da3d845ae1a7c45557638a78b9e5b6643eec34be0a6",
+      "contentSha256": "93af280b7e31e9aebffcc1232fde9b54ada4584bcfd16c2eeb176b4482b17511",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "영호족 (구미호)",
@@ -6863,7 +6901,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "12dc16f31e0f058e896b3ed5e5ff64774b6bdf94ecc569bc7e74808143a2d640",
+      "contentSha256": "501243eb1753672715d30b887d82601d13fd5ac223ce962de4de2bc386f42275",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "영호족 완충 서고회",
@@ -6898,7 +6936,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "bc38c6a684a37f6abb0c12c3b854ebcb15f128a448aecd9c357ea963cb219669",
+      "contentSha256": "72a8fef27fbef801d4dd55415f48bf05b1a92612f74d79d0b3e3130af7886640",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "지하 분해 균류",
@@ -6986,7 +7024,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "a4f9bbffa7e4295d1e7a54648843ffc5c18d0a468624731c73f4e5a6b0a86168",
+      "contentSha256": "f7298f4b6fdb8740ee1a39a34e7f624b2433f013359968decefbb8e8d349c172",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "갈라진 균열 틈 상인 계약",
@@ -7020,7 +7058,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "82b5ba1f9c7ce57ba7af1fecbf6d74ec306f67025cb1504f9a439dc6b00de734",
+      "contentSha256": "a89f3880e30e05168030a29703bf33c4c5779bcbb5399680282629b6dbff9997",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "갈라진 균열 틈",
@@ -7069,7 +7107,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "fcedb87c8a222f907812e6e0b22cebb44e833d52467625ec77f8a5d90bc0bf2d",
+      "contentSha256": "3533153cd211e5af8b4fa7aeadc7b7b794563eaae526dc2c3a518d027feee387",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "조간대 반수몰 나루",
@@ -7113,7 +7151,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "e42626d565a8b8dff76632ba832743c190ad9601da8fdf70596eac69d1cb79e1",
+      "contentSha256": "f0fa28a9db739ca5ee11a4563be9c8c904965df587d13c6662d6e942dd7309f5",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "조간대 이중 기압·감압 교역 헌장",
@@ -7148,7 +7186,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "fb4037cb0f7704595ff9a70195212a08c92878a769ff545616bb7bd02db54b2f",
+      "contentSha256": "84d6e6b21e761abcfddd2a37b7cbfaef6ebee523bfaeeabaa9082f8dbeacf464",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "언데드",
@@ -7208,7 +7246,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "40baa8b0f20b3490e70e0429b2835d4d460a59b81881c1b227a9e6a6e576a9f3",
+      "contentSha256": "ca815b2c210b9f008649d238aba5a4f9627799292b03d20b6f6fe570ede93d78",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "열수구 공생 갑각군",
@@ -7252,7 +7290,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "097ee3bc464d20c2714194bb9aeeb250cc31c20d2691326bf09c15abf738666f",
+      "contentSha256": "b5d71c39c8b40e26d4a588e628ae2731a718e5841f3741e71fe178ccd099474b",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "진동·촉각 공명 계량봉",
@@ -7304,7 +7342,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "779f45e328bfbb842144eb72e22594f6444a569e2ef1a9f316c035fb7346c932",
+      "contentSha256": "e74aa46b1faf779590fe253bbb9ebf4bb1a1acbb91b9661ea4dc294d323ceea0",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "흰돌 나루",
@@ -7347,7 +7385,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "91620dd821dd15664e8efd2f6e4a7b30ca9cfbbf8dc53df1d32855bdfa13866a",
+      "contentSha256": "22ffe193088f8d62df9504b53d8b82caf75d3a6047940a87cb4da0c142070a92",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "흰돌 나루 경계 서약",
@@ -7381,7 +7419,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "bab0ca166802c4ea2a0b05b83d6a3772bef2dd34b3aa1eb813e877cb1ca68923",
+      "contentSha256": "cdb8d23b099aed435d18598514984988043cf02060b482f1d1645b7381072b97",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "야생 슬라임",
@@ -7425,7 +7463,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "eed002e7bb770915a8c0dae65270c0b588aadfb927bbd287235cb29384d8f943",
+      "contentSha256": "18d39d53538362a60614e6188b4ec48ffdbd8872dddd488a5e536f8931921997",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "세계 시계와 에테르 조석",
@@ -7462,7 +7500,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "c0811a5e55313f9b2ba1d116a1680e794bb2a0057310217c6a8b5e9709da8754",
+      "contentSha256": "7567017350bf9567c41b3aa36ff7745373bc10d120ba6c0b82e5b09b16eaadb0",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "와이번",
@@ -7506,7 +7544,7 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "d17af40d271aa1016a28c3dcfe6fd8ae33bc83a6086c3e1fae5cdb84d1d2ea5a",
+      "contentSha256": "7dad7a54dc9f717c51fc24c0d195a1af7eb8eec984695f3ad63a05bc8df1a2d6",
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "용",
@@ -10193,6 +10231,22 @@
     },
     {
       "from": "canon-rulings-v6",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "canon-rulings-v6",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": "적용 규칙",
+      "relationEn": "Applied Rule",
+      "directional": true,
+      "source": "infobox"
+    },
+    {
+      "from": "canon-rulings-v6",
       "to": "multi-species-trade-currency",
       "relation": null,
       "relationEn": null,
@@ -10206,6 +10260,14 @@
       "relationEn": "Applied Rule",
       "directional": true,
       "source": "infobox"
+    },
+    {
+      "from": "canon-rulings-v6",
+      "to": "oath-and-pact",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "canon-rulings-v6",
@@ -10746,6 +10808,22 @@
     {
       "from": "civilization-habitat-combat",
       "to": "material-four-axes",
+      "relation": "연계 규칙",
+      "relationEn": "Linked Rule",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "multi-species-law-vertical-jurisdiction",
       "relation": "연계 규칙",
       "relationEn": "Linked Rule",
       "directional": false,
@@ -18032,6 +18110,534 @@
       "source": "infobox"
     },
     {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "abyss-mining-truce",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "abyss-mining-truce",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "canon-rulings-v6",
+      "relation": "적용 규칙",
+      "relationEn": "Applied Rule",
+      "directional": true,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "civilization-habitat-combat",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "civilization-habitat-combat",
+      "relation": "상위 원리",
+      "relationEn": "Parent Principle",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "crystal-deep-vein",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "crystal-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "deadzone-salvage-protocol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "death-and-residue",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "dragon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "dragon-palace",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "dragon-palace-leyline-pact",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "free-homunculus-coop",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "golem",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "graeae-order",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "high-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "homunculus",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "leyline-resonance-stone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "machine-kin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "macro-leyline-climate-transport",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "magic-circuit-cost",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "multi-species-trade-currency",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "mycelial-underway",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "oath-and-pact",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "oathstone-granite",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "outer-horizon-beacon-charter",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "seam-accord-founding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "seam-accord-founding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "sensory-language-memory",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "sky-current-spire-station",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "thin-seam-rift",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "tidal-pressure-charter",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "tidal-pressure-charter",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "undead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "vibration-cipher-rod",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "world-clock-ether-tide",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "wyvern",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "multi-species-law-vertical-jurisdiction",
+      "to": "yong",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "multi-species-trade-currency",
       "to": "abyss-canyon",
       "relation": null,
@@ -18361,6 +18967,14 @@
     },
     {
       "from": "oath-and-pact",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "oath-and-pact",
       "to": "spirit",
       "relation": null,
       "relationEn": null,
@@ -18374,6 +18988,14 @@
       "relationEn": "Resonance Subject",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "oath-and-pact",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "oath-and-pact",
@@ -19886,6 +20508,22 @@
       "relationEn": "Buffer Dependency",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "seamstead",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "seamstead",
+      "to": "seam-accord-founding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "seamstead",
@@ -22264,6 +22902,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "84226e4924e8eab0b8f7e50ab035a8bd96373ef09c41b420c2285bb26a0c6d31",
-  "exportedAt": "2026-12-08T09:47:13.923Z"
+  "contentSha256": "1abfd73dd2ab335627f48fe826c32a58eed6f7aa9b3c83ccc94d093d9444bf14",
+  "exportedAt": "2026-12-11T05:26:21.203Z"
 }
