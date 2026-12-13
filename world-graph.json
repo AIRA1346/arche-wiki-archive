@@ -10,38 +10,38 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 151,
-    "edgeCount": 1913,
-    "typedEdgeCount": 364,
+    "nodeCount": 164,
+    "edgeCount": 2171,
+    "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 151,
+    "translatedNodeCount": 164,
     "coverImageCount": 25,
-    "globePinCount": 35,
-    "openQuestionCount": 31,
+    "globePinCount": 44,
+    "openQuestionCount": 39,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 128,
-      "belief": 29,
-      "open": 31
+      "truth": 167,
+      "belief": 46,
+      "open": 39
     },
     "readiness": {
-      "totalPlaces": 34,
-      "mappedPlaces": 34,
+      "totalPlaces": 43,
+      "mappedPlaces": 43,
       "translatedPct": 100,
       "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 24,
+      "lore": 25,
       "race": 35,
-      "ecology": 7,
+      "ecology": 9,
       "item": 16,
-      "place": 34,
+      "place": 43,
       "relation": 9,
-      "character": 12,
+      "character": 13,
       "history": 14
     },
     "layerCounts": {
-      "surface": 24,
+      "surface": 33,
       "subterranean": 4,
       "abyssal": 5,
       "sky": 2
@@ -56,10 +56,10 @@
         "en": "Continental Chronology Overview"
       },
       "summary": {
-        "ko": "태초의 층위 결합기(제0기)부터 다종족 정착, 고대 첨탑, 대단층 파열, 광역 협약을 거쳐 현재의 교차 위기(제5기)까지 이어지는 아르케 대륙 6대 시대 역사 허브.",
-        "en": "The six-era historical hub of Arche spanning from the Primordial Planar Binding (Era 0) through multi-species settlement, ancient spires, the Great Fault Rupture, and macro-regional accords to the living Era 5 present."
+        "ko": "층위 결합(제0기)부터 큰 물, 첫 균열 전쟁과 첨탑 문명, 대단층 파열과 긴 침묵을 거쳐 조석의 귀환 뒤 지금(제4기 후기)까지 이어지는 아르케 다섯 시대 역사 허브. 제5기는 아직 오지 않았다.",
+        "en": "Hub for the five eras of Arche: from planar binding (Era 0) through the Great Flood, the First Rift War and the spire civilization, the Great Fault Rupture and the Long Silence, to the present after the Return of the Tides (Late Era 4). The Fifth Era has not yet come."
       },
-      "currentRevision": 3
+      "currentRevision": 5
     },
     {
       "order": 1,
@@ -69,10 +69,10 @@
         "en": "Era 0 · Planar Binding & Plural Creation Myths"
       },
       "summary": {
-        "ko": "물질층과 에테르층이 처음 한 좌표에 겹쳐 행성 영맥 순환과 360일/54일 주기가 정착한 태초의 시대와, 이를 각기 다르게 기억하는 다원 창세 신화.",
-        "en": "The primordial era when the Material Layer and Ether Layer first overlapped on shared coordinates—establishing planetary leyline circulation and the 360-day/54-day cycles—and the plural creation myths remembering it differently."
+        "ko": "물질층과 에테르층이 처음 한 좌표에 겹쳐 행성 영맥 순환과 360일/54일 주기가 정착한 태초의 시대와 다원 창세 신화. 시대 끝 무렵 인간과 엘프의 공통 조상 옛 사람이 나타나 두 갈래로 나뉜다.",
+        "en": "The primordial era when the Material Layer and Ether Layer first overlapped on shared coordinates—establishing planetary leyline circulation and the 360-day/54-day cycles—and the plural creation myths remembering it differently. Near its end the Old People, common ancestors of Humans and Elves, appear and split in two."
       },
-      "currentRevision": 2
+      "currentRevision": 3
     },
     {
       "order": 2,
@@ -82,10 +82,10 @@
         "en": "Era 1 · Age of Multi-Species Settlement & Divergence"
       },
       "summary": {
-        "ko": "30개 종족이 각 권역의 지맥·기후·감각 환경에 적응하며 분화하고, 간조기와 재해를 넘기기 위해 최초의 서약비와 다원 신앙을 세운 고대 전기.",
-        "en": "The early ancient age when thirty species adapted to regional leylines, climates, and sensory environments to diverge, raising the first oath steles and plural faiths to survive low tides and disasters."
+        "ko": "극광 고리 점화로 극지가 녹아 바다가 차오른 큰 물로 시작해, 바다에 갈린 30개 종족이 각 권역의 지맥·기후·감각 환경에 적응하며 분화하고 최초의 서약비와 다원 신앙을 세운 시대.",
+        "en": "The era that opened with the Great Flood, when the aurora ring ignited and the seas rose. Thirty species divided by the sea adapted to regional leylines, climates and sensory environments, diverged, and raised the first oath steles and plural faiths."
       },
-      "currentRevision": 2
+      "currentRevision": 5
     },
     {
       "order": 3,
@@ -95,10 +95,10 @@
         "en": "Era 2 · Age of Ancient Ruins & Spires"
       },
       "summary": {
-        "ko": "자연 구배 기반의 고대 마나 첨탑과 지하 회로, 초기 기계종·배양체 공방이 번영했으나, 54일 간조기를 억지로 없애려 한 과출력 인출로 지층 피로가 누적된 시대.",
-        "en": "An era when gradient-powered Ancient Mana Spires, subterranean circuits, and early Machine-Kin and Homunculus workshops flourished—yet over-output extraction aimed at abolishing the 54-day low tide accumulated fatal crustal fatigue."
+        "ko": "첫 균열 전쟁과 첫 마왕으로 시작해, 함께 싸운 종족들이 1만 3천 년에 걸쳐 고대 마나 첨탑과 지하 회로, 초기 기계종·배양체 공방을 꽃피웠으나 54일 간조기를 억지로 없애려 한 과출력 인출로 지층 피로가 누적된 시대.",
+        "en": "Opening with the First Rift War and the first Demon King, the era in which the species who fought together raised Ancient Mana Spires, subterranean circuits and early Machine-Kin and Homunculus workshops over 13,000 years, while over-output extraction aimed at abolishing the 54-day low tide built up crustal fatigue."
       },
-      "currentRevision": 2
+      "currentRevision": 3
     },
     {
       "order": 4,
@@ -108,10 +108,10 @@
         "en": "Era 3 · The Great Fault Rupture & Age of Silence"
       },
       "summary": {
-        "ko": "대간조기와 고대 첨탑 과출력이 충돌해 대륙 지맥이 파열하며 4대 특수 구역이 탄생하고, 만능 마법의 종말과 현대 분산 생존 철학이 자리 잡은 대재앙기.",
-        "en": "The cataclysmic era when a great low tide collided with Ancient Spire over-extraction, rupturing continental leylines to birth the Four Special Zones and ushering in the end of omnipotent magic and modern decentralized survival."
+        "ko": "약 7,000년 전 대간조기와 고대 첨탑 과출력이 충돌해 대륙 지맥이 파열하며 4대 특수 구역이 탄생하고, 조석이 흔들리는 3,000년의 긴 침묵 속에 만능 마법의 종말과 현대 분산 생존 철학이 자리 잡은 대재앙기.",
+        "en": "The cataclysmic era that began about 7,000 years ago when a great low tide collided with Ancient Spire over-extraction, rupturing continental leylines to birth the Four Special Zones; through 3,000 years of Long Silence, omnipotent magic ended and modern decentralized survival took hold."
       },
-      "currentRevision": 2
+      "currentRevision": 5
     },
     {
       "order": 5,
@@ -121,23 +121,23 @@
         "en": "Era 4 · Age of Schools, Guilds & Macro-Regional Accords"
       },
       "summary": {
-        "ko": "대단층 파열의 교훈 위에 5대 마법 학파와 공방 길드, 자유 배양체 조합이 출범하고, 조간대 나루·심연 단층 등 광역 협약 체계가 제도화된 재건기.",
-        "en": "The reconstruction era built on the lessons of the Great Fault Rupture, founding the Five Magic Schools, Artisan Guilds, and Free Homunculus Cooperative while institutionalizing macro-regional accords across the tidal port and abyssal fault."
+        "ko": "약 4,000년 전 54일 조석이 다시 규칙적으로 돌아온 조석의 귀환으로 시작한 지금의 시대. 전기에 인간 왕국들이 서고, 중기에 5대 마법 학파와 공방 길드, 자유 배양체 조합, 광역 협약 체계가 제도화되었다. 약 400년 전부터는 제4기 후기다.",
+        "en": "The present era, which began about 4,000 years ago with the Return of the Tides, when the 54-day tide came back to a steady rhythm. Human kingdoms rose in the Early period; in the Middle period the Five Magic Schools, Artisan Guilds, the Free Homunculus Cooperative and macro-regional accords were institutionalized. Late Era 4 began about 400 years ago."
       },
-      "currentRevision": 3
+      "currentRevision": 5
     },
     {
       "order": 6,
       "slug": "era-5-crossed-tides",
       "title": {
-        "ko": "제5기 · 교차 위기와 외해 탐사의 시대",
-        "en": "Era 5 · Age of Crossed Crises & Outer Expeditions"
+        "ko": "제4기 후기 · 교차 위기와 외해 탐사의 시대",
+        "en": "Late Era 4 · Age of Crossed Crises & Outer Expeditions"
       },
       "summary": {
-        "ko": "최근 30년부터 현재까지 이어지는 아르케의 살아 있는 시대. 간조기 유역 위기와 첨탑 재가동 논쟁, 상층 기류 관측과 북극 극광 빙해·여명축 외연 탐사가 교차하고 있다.",
-        "en": "The living present of Arche spanning the past thirty years to today, where low-tide basin crises and Ancient Spire reactivation debates intersect with upper-air telemetry and North Aurora Ice Sea expeditions."
+        "ko": "약 400년 전 다시 이은 바다부터 지금까지 이어지는 제4기의 마지막 시기. 두 번째 마왕 침공과 북방 맹약, 대분출과 지금의 마왕을 거쳐, 최근 30년에는 간조기 유역 위기와 첨탑 재가동 논쟁, 상층 기류 관측과 극지·여명축 외해 탐사가 교차하고 있다.",
+        "en": "The last period of Era 4, from the Rejoined Sea about 400 years ago to the present. Through the second Demon King invasion and the Northern Pact, the Great Eruption and the present Demon King, the past thirty years have seen low-tide basin crises and the spire reactivation debate cross paths with upper-air telemetry and polar and Dawn-axis voyages."
       },
-      "currentRevision": 1
+      "currentRevision": 3
     }
   ],
   "timelineEvents": [
@@ -185,8 +185,8 @@
         "en": "Unsettled natural watersheds and subterranean veins traversed by dispersed early bands."
       },
       "afterState": {
-        "ko": "하이엘프(은빛 숲)·다크엘프(심연 협곡)·드워프(지맥)·오크(적흔 고원)·해인족(용궁·연안) 등 권역별 정착과 분파 분화 완료.",
-        "en": "Distinct species homelands and environmental branches crystallized across Silver Forest, Abyss Canyon, Red-Scar Plateau, and Dragon Palace."
+        "ko": "엘프의 하이·다크 분화(고향 환상 대륙)와 바다 건너 은빛 숲·심연 협곡 정착, 드워프(지맥)·오크(적흔 고원)·해인족(용궁·연안) 등 권역별 정착과 분파 분화 완료.",
+        "en": "Elves split into High and Dark branches in their Ring Continent homeland and crossed the sea to Silver Forest and Abyss Canyon, while species homelands and branches crystallized across Red-Scar Plateau, Yonggung, and beyond."
       },
       "affectedPlaces": [
         "silver-forest",
@@ -275,16 +275,16 @@
       "order": 50,
       "domainKind": "accord",
       "title": {
-        "ko": "이음터 수계 분배 협약 체결",
-        "en": "Founding of the Seamstead Watershed Accord"
+        "ko": "이운 수계 분배 협약 체결",
+        "en": "Founding of the Iun Watershed Accord"
       },
       "beforeState": {
         "ko": "대단층 파열 직후 불안정해진 마나의 물길 취수권을 둘러싸고 인간·드워프·하이엘프 간 마찰이 격화됨.",
         "en": "Post-rupture water and Mana scarcity triggered escalating withdrawal disputes among Humans, Dwarves, and High Elves."
       },
       "afterState": {
-        "ko": "이음터 합류점에 3중 공개 계량 수문과 서약비 화강암 규약이 설치되어 간조기 식수·완충림 최우선 배분 원칙이 확립됨.",
-        "en": "Triple-stage neutral metering sluices and Oathstone Granite rules at Seamstead guaranteed low-tide priority for drinking water and buffer forests."
+        "ko": "이운 합류점에 3중 공개 계량 수문과 서약비 화강암 규약이 설치되어 간조기 식수·완충림 최우선 배분 원칙이 확립됨.",
+        "en": "Triple-stage neutral metering sluices and Oathstone Granite rules at Iun guaranteed low-tide priority for drinking water and buffer forests."
       },
       "affectedPlaces": [
         "seamstead",
@@ -335,8 +335,8 @@
       "order": 60,
       "domainKind": "accord",
       "title": {
-        "ko": "조간대 나루·심연 단층 협약 연표",
-        "en": "Tidal Port & Abyssal Fault Accord Chronicle"
+        "ko": "개온·심연 단층 협약 연표",
+        "en": "Gaeon & Abyssal Fault Accord Chronicle"
       },
       "beforeState": {
         "ko": "조간대 이중 기압 교역 충돌과 심연 단층 채굴 진동으로 연안·지하 생태계와 교역이 위협받던 상태.",
@@ -400,8 +400,8 @@
         "en": "Autumn Low-Tide Basin Crisis"
       },
       "beforeState": {
-        "ko": "이음터 수계 분배 협약 아래 평년 수준으로 유지되던 잿빛이음 유역과 안개버들 완충림.",
-        "en": "Ashen Seam Basin and Mistwillow Buffer running within nominal Seamstead Accord quotas."
+        "ko": "이운 수계 분배 협약 아래 평년 수준으로 유지되던 잿빛이음 유역과 안개버들 완충림.",
+        "en": "Ashen Seam Basin and Mistwillow Buffer running within nominal Iun Accord quotas."
       },
       "afterState": {
         "ko": "늦가을 한파와 54일 심간조가 정면 교차하며 수계 저하가 장기화되어 상층 기류 계류 관측정 가설과 첨탑 공의회 소집을 촉발함.",
@@ -553,8 +553,8 @@
       "order": 98,
       "domainKind": "conflict",
       "title": {
-        "ko": "제5기 · 교차 위기와 외해 탐사의 시대",
-        "en": "Era 5 · Age of Crossed Crises & Outer Expeditions"
+        "ko": "제4기 후기 · 교차 위기와 외해 탐사의 시대",
+        "en": "Late Era 4 · Age of Crossed Crises & Outer Expeditions"
       },
       "beforeState": {
         "ko": "서류 중앙대륙 내부의 협약 질서 안에서 완결되던 제4기 세계.",
@@ -589,24 +589,24 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "57989e0b21e2494a5a4916bd1b522ee4f71bead27df0d2519213f5ece975d9f5",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 3,
+      "contentSha256": "089a85c501787e2224c5dc3d1fc335ec463f56e182419a309fda6cd729977125",
+      "updatedAt": "2026-12-12T13:36:56.105Z",
       "title": {
         "ko": "심연 협곡",
         "en": "Abyss Canyon"
       },
       "summary": {
-        "ko": "남서부 깊은 단층과 거친 지하 마나 수맥이 교차하는 다크엘프의 본거 권역.",
-        "en": "Southwestern deep fault region where turbulent subterranean Mana aquifers intersect, serving as the ancestral stronghold of the Dark Elves."
+        "ko": "남서부 깊은 단층과 거친 지하 마나 수맥이 교차하는 곳으로, 중앙대륙 다크엘프의 거점이다.",
+        "en": "Southwestern deep fault region where turbulent subterranean Mana aquifers intersect, serving as the stronghold of the Central Continent's Dark Elves."
       },
       "aliases": [
         "Abyss Canyon"
       ],
       "facets": {},
       "geo": {
-        "lat": 32.6,
-        "lon": -99.5,
+        "lat": 30.3,
+        "lon": -102.3,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -621,7 +621,7 @@
         "captionKo": "심연 협곡 지하 다크엘프 발광 균류 단지와 수로 개념도 (AI 보조 개념 삽화)"
       },
       "perspectives": {
-        "truth": 0,
+        "truth": 1,
         "belief": 0,
         "open": 0
       },
@@ -671,9 +671,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "6ebf16e320a348238150917c1e99259efe3cafbe22840e61220da81dac7c35c2",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "ba1d644f449869a4a5d29b592232e303ee17d56395b1883c012cf016f5d7f282",
+      "updatedAt": "2026-12-13T01:25:08.808Z",
       "title": {
         "ko": "심연 차폐암",
         "en": "Abyss Wardstone"
@@ -723,15 +723,15 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "301d9bccf75bdd69145056b878a5e2aa0741ecf21434af3e559ddc6f7d209121",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "b4f7312e18e55365ad2af8130e4322544d09820aae7af7ef846008d2abbaca71",
+      "updatedAt": "2026-12-13T01:25:08.945Z",
       "title": {
         "ko": "해연·조간대 권역",
         "en": "Abyssal Tide Coast"
       },
       "summary": {
-        "ko": "조인족 절벽 활공대부터 조간대 반수몰 나루, 산호 완충초, 열수구 공명 광산, 심해 용궁까지 수직 4층으로 이어지는 3번째 살아 있는 권역.",
+        "ko": "조인족 절벽 활공대부터 개온, 산호 완충초, 열수구 공명 광산, 심해 용궁까지 수직 4층으로 이어지는 3번째 살아 있는 권역.",
         "en": "Region 3 southern maritime shelf governed by extreme 54-day Ether spring tides, coral buffer reefs, intertidal ports, and deep hydrothermal vents."
       },
       "aliases": [
@@ -741,8 +741,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 27.4,
-        "lon": -74,
+        "lat": 25.2,
+        "lon": -73,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -785,8 +785,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 48.2,
-        "lon": -95.5,
+        "lat": 48.1,
+        "lon": -100.1,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -817,9 +817,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "e42c7a22321b557c91e9526424e393d82b9997d460a4d8a1ebf7884fac5a9d89",
-      "updatedAt": "2026-12-07T15:15:47.618Z",
+      "currentRevision": 4,
+      "contentSha256": "d6d5da185dade21eeed32478e56243062c03c1447239bcde54a6206ee44bc01c",
+      "updatedAt": "2026-12-13T07:33:16.982Z",
       "title": {
         "ko": "천사",
         "en": "Angel"
@@ -972,9 +972,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 4,
-      "contentSha256": "6e62133340fc0e518b92ea5b2526a232d64c494e650f1ec698a27bc0586bc1a7",
-      "updatedAt": "2026-12-08T09:46:47.480Z",
+      "currentRevision": 5,
+      "contentSha256": "2659206d51d594a0255692f563edbd0d4fff3d8faa23cb4cc520c2e857d607a2",
+      "updatedAt": "2026-12-13T01:25:08.996Z",
       "title": {
         "ko": "아르케 행성 구조와 여명·황혼 영맥 순환",
         "en": "Planetary Geography & Spherical Scale of Arche"
@@ -1025,9 +1025,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "993a26021178b9daddf0d42536224875fe5c23a75de215b303729d57e8eaad33",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "c6325c55eed6c26a3caf1f4ed5509e7c986610b3e801ed7168e0c6d21f21823d",
+      "updatedAt": "2026-12-13T01:25:08.868Z",
       "title": {
         "ko": "재료·접합 공방 길드 체계",
         "en": "Material & Joinery Artisan Guild System"
@@ -1060,24 +1060,24 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "93162c550903cb00fa4c92824d1a9f8eb6a2d5a8c2f4fa0826a5275aa4263e96",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "3d56501851a60c4739e391190035df79471ffd50fdfee0945ab145f49c3118a5",
+      "updatedAt": "2026-12-13T01:25:08.614Z",
       "title": {
         "ko": "잿빛이음 유역",
         "en": "Ashen Seam Basin"
       },
       "summary": {
         "ko": "휴면 드래곤 능선·완충 숲·복합 정착지·폐광이 맞물려 물길과 마나 길이 어긋나는 중북부 유역.",
-        "en": "Region 1 multi-species river basin south of Ashen Spine where engineered Mana Waterways, Seamstead locks, and post-volcanic silt sustain dense trade."
+        "en": "Region 1 multi-species river basin south of Ashen Spine where engineered Mana Waterways, Iun locks, and post-volcanic silt sustain dense trade."
       },
       "aliases": [
         "Ashen-Seam Basin"
       ],
       "facets": {},
       "geo": {
-        "lat": 41.5,
-        "lon": -82.5,
+        "lat": 41.7,
+        "lon": -83,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -1103,9 +1103,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "19200f669d624343d8276c751ffdee990642f577798cf8b46f3421fd70f7512a",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "3e3f53a01a1e9dc63c1dab6c44ab0c0091473f2cbab7387a5e097471d0bd7284",
+      "updatedAt": "2026-12-13T01:25:08.625Z",
       "title": {
         "ko": "잿빛 등마루",
         "en": "Ashen Spine"
@@ -1119,8 +1119,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 45.8,
-        "lon": -82,
+        "lat": 46.6,
+        "lon": -83.3,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -1146,16 +1146,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "03de371979df054da26eb3e14126a49cf217ce6efe08fc0775275103f1a6cce9",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 3,
+      "contentSha256": "59f85ab40a9ea3cceeda5cc65a6464264ff96b138c9ea354081dbb7b66186f6e",
+      "updatedAt": "2026-12-13T07:33:17.309Z",
       "title": {
         "ko": "극광 빙해 관측 전초",
         "en": "Aurora Ice Sea Watchpost"
       },
       "summary": {
-        "ko": "북위 71.5° 북극 극광 빙해 외곽 부빙과 현무암 암초에 세워진 계절형 극지 관측 전초. ±70° 오로라 방열대와 극지 환류 속도를 계측한다.",
-        "en": "A seasonal polar survey shelter built on pack-ice-bound basalt skerries at 71.5°N along the rim of the North Aurora Ice Sea, monitoring the ±70° auroral dissipation belt and polar reflux currents."
+        "ko": "북위 70.4° 북극 극광 빙해 외곽 부빙과 현무암 암초에 세워진 계절형 극지 관측 전초. ±70° 오로라 방열대와 극지 환류 속도를 계측한다.",
+        "en": "A seasonal polar survey shelter built on pack-ice-bound basalt skerries at 70.4°N along the rim of the North Aurora Ice Sea, monitoring the ±70° auroral dissipation belt and polar reflux currents."
       },
       "aliases": [
         "북극 관측 전초",
@@ -1163,8 +1163,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 71.5,
-        "lon": -78,
+        "lat": 70.4,
+        "lon": -94.2,
         "layer": "surface",
         "zoneId": "north-aurora-ice-sea",
         "hemisphere": "retrograde-west",
@@ -1182,6 +1182,51 @@
       "url": "https://wiki.akashalibrary.com/w/aurora-ice-sea-outpost"
     },
     {
+      "slug": "aurun",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 3,
+      "contentSha256": "ecfc0f20453db2425779182ce5969be1dad5944886498b629da609ba03c0f0c3",
+      "updatedAt": "2026-12-13T07:33:17.058Z",
+      "title": {
+        "ko": "아우른",
+        "en": "Aurun"
+      },
+      "summary": {
+        "ko": "잿빛이음 유역 동쪽 고지의 제후 연맹. 제4기 이운 협약 때 여러 제후가 맹약으로 묶여 세웠고, 왕 대신 맹약회의가 다스린다.",
+        "en": "A league of princes in the highlands east of the Ashen Seam Basin. Founded when several princes bound themselves by covenant at the Era 4 Iun Accord, it is governed by a Covenant Council instead of a king."
+      },
+      "aliases": [
+        "Aurun",
+        "아우른 맹약",
+        "아우른 연맹"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 40.1,
+        "lon": -72.7,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-4"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/aurun"
+    },
+    {
       "slug": "austral-tide-observatory",
       "category": "place",
       "categoryLabel": {
@@ -1190,16 +1235,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "df28eabc1c22bdce3b8e2b7ac047433422617cb29a6b2542db7b0dcbbb2fb2ce",
-      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "currentRevision": 3,
+      "contentSha256": "b9eb043942082464a2c87a8190a9ff52b69d1be2a5181865848ead9decaaba97",
+      "updatedAt": "2026-12-13T01:25:09.117Z",
       "title": {
         "ko": "남방 황혼 연안 관측소",
         "en": "Austral Dusk Coastal Observatory"
       },
       "summary": {
-        "ko": "남위 29.0°·동류 136.5°E 남반구 황혼 대륙 외곽 해안 절벽에 세워진 역계절·조석 대조 관측소. 북반구와 계절이 정확히 반대로 돌아가는 남반구 기후와 54일 에테르 조석의 위상차를 실측한다.",
-        "en": "A stone solar-dial and tidal metrology outpost perched on coastal headlands of the Austral Dusk Continent at 29.0°S, 136.5°E, directly measuring Southern Hemisphere inverted seasons against the planet-wide 54-day Ether Tide."
+        "ko": "남위 25.6°·동류 140.7°E 남반구 황혼 대륙 외곽 해안 절벽에 세워진 역계절·조석 대조 관측소. 북반구와 계절이 정확히 반대로 돌아가는 남반구 기후와 54일 에테르 조석의 위상차를 실측한다.",
+        "en": "A stone solar-dial and tidal metrology outpost perched on coastal headlands of the Austral Dusk Continent at 25.6°S, 140.7°E, directly measuring Southern Hemisphere inverted seasons against the planet-wide 54-day Ether Tide."
       },
       "aliases": [
         "남방 연안 관측소",
@@ -1207,8 +1252,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": -29,
-        "lon": 136.5,
+        "lat": -25.6,
+        "lon": 140.7,
         "layer": "surface",
         "zoneId": "prograde-east-stream",
         "hemisphere": "prograde-east",
@@ -1234,9 +1279,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "8f01382946ca2ebb8a27c31c9c0e2098e5ff5cc17a1d790f040474b9337e4616",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "107dec1f2df1d080872286203123c309a656457fdfb6f543765e330096fa3a69",
+      "updatedAt": "2026-12-13T01:25:08.761Z",
       "title": {
         "ko": "늦가을 간조기 유역 위기",
         "en": "Autumn Low-Tide Basin Crisis"
@@ -1269,9 +1314,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "e58bb011c85d0c2785cde18c5adb3d3ffdd3b12f56f42162ad43fddf3179faf0",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "0fe17046060106780a59ad22f2b1544b24e8ac9019b33ed1210032b2584fae84",
+      "updatedAt": "2026-12-12T08:19:55.935Z",
       "title": {
         "ko": "조인족",
         "en": "Avian-Folk"
@@ -1314,7 +1359,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 0,
         "open": 0
       },
@@ -1330,9 +1375,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "bc5d6bc39d4505c86ac7a2f4b7ed6deb3a3a30f04bd7cfc9ff105d12dd6f55ce",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "0e58ccd7b64a74db450fde2ef040900b392e225d79150d40ebb635c915533c4f",
+      "updatedAt": "2026-12-13T01:25:08.661Z",
       "title": {
         "ko": "청맥 폭포와 운해 협곡",
         "en": "Azure-Vein Falls & Cloud-Sea Gorge"
@@ -1347,8 +1392,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 35.4,
-        "lon": -74.8,
+        "lat": 34.8,
+        "lon": -76.2,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -1379,15 +1424,15 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "3f7e7ea946b3643b7e5036ae9e1068c39b06c2f17aec5c17ded981e429f6071c",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 3,
+      "contentSha256": "43af78389ec4a4819f4f8d373a1a4d85bf970aefe1768ef44224b4b326da0157",
+      "updatedAt": "2026-12-13T01:25:08.655Z",
       "title": {
         "ko": "청맥·적흔 경계",
         "en": "Azure-Vein & Red-Scar Frontier"
       },
       "summary": {
-        "ko": "동양형 용의 대영맥 협곡, 경계 교역소 흰돌 나루, 마족·오크·묘인의 적흔 고원, 외부 균열이 맞물린 동남부 권역.",
+        "ko": "동양형 용의 대영맥 협곡, 경계 교역소 힌돌, 마족·오크·묘인의 적흔 고원, 외부 균열이 맞물린 동남부~남중부 권역.",
         "en": "Region 2 southeastern plateau where luminous azure Mana falls collide with vitrified red-scar badlands left by historic dual-layer decoupling."
       },
       "aliases": [
@@ -1395,8 +1440,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 33.5,
-        "lon": -72.5,
+        "lat": 32.5,
+        "lon": -71.5,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -1414,6 +1459,50 @@
       "url": "https://wiki.akashalibrary.com/w/azure-vein-scar"
     },
     {
+      "slug": "baren",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "6c2664ec8e4758cc589b923671caf06392839f85b450bc81d99a63cf00bd9e33",
+      "updatedAt": "2026-12-12T12:45:17.776Z",
+      "title": {
+        "ko": "바렌",
+        "en": "Baren"
+      },
+      "summary": {
+        "ko": "중앙대륙 남서쪽 에테르 공백지와 그 둘레의 주인 없는 황야. 술식이 잘 듣지 않아 나라가 서지 못했고, 광산 개척민과 쫓겨난 사람들이 흩어져 산다.",
+        "en": "The masterless wilds around the Ether deadzone in the southwest of the Central Continent. Spellwork barely functions there, so no state has taken root; mining settlers and exiles live scattered across it."
+      },
+      "aliases": [
+        "Baren",
+        "바렌 황야"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 26.3,
+        "lon": -100.5,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-3"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/baren"
+    },
+    {
       "slug": "beastkin",
       "category": "race",
       "categoryLabel": {
@@ -1422,9 +1511,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "04876f798c081a2640ea653c016f6a1d20ebaeb7e0bdf92bb990f0974e15c34e",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "4b5c207b1b8de8ea329cc57476983c2298900c61590aaadf6e078e0621d37854",
+      "updatedAt": "2026-12-13T01:25:08.535Z",
       "title": {
         "ko": "수인종",
         "en": "Beastkin"
@@ -1483,9 +1572,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "ffdb7fbb8b29295f46d1c2730f2ef6b151d280f391c628f843539fc6d370648b",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "74eb5409845a13b748b19d48f477ba18e81cb70cbb95aedaa9158afd98897ccf",
+      "updatedAt": "2026-12-12T08:19:55.913Z",
       "title": {
         "ko": "경계 존재 판별과 10대 반-모순 가드레일",
         "en": "Boundary-Entity Taxonomy & Ten Anti-Contradiction Guardrails"
@@ -1527,16 +1616,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 4,
-      "contentSha256": "e52fa3be3be67d3cbe1c80a0d23f3d4815e06d078c48d6ded5bb4bb81d734121",
-      "updatedAt": "2026-12-11T05:26:02.993Z",
+      "currentRevision": 6,
+      "contentSha256": "e7c33f5111142178008d909719a51c5ea026539a767cbbe97d23f2e111c060b8",
+      "updatedAt": "2026-12-13T07:33:17.165Z",
       "title": {
         "ko": "v6.0 핵심 규칙 확정 판결집",
         "en": "v6.0 Core Canon Rulings Compendium"
       },
       "summary": {
         "ko": "에테르 공백지 반감기, 엘프 수명, 근연 혼혈, 고블린 자칭명, 배양체 공방, 용궁 시간, 봉황 수용량, 다원 신명 등 8대 규칙 공백 확정 판결.",
-        "en": "Finalized rulings resolving eight canon gaps: Ether Deadzone half-life, Elf lifespan, adjacent-kin hybridization, Goblin autonym, Homunculus workshops, Dragon Palace time, Phoenix carrying capacity, and plural divine names."
+        "en": "Finalized rulings resolving eight canon gaps: Ether Deadzone half-life, Elf lifespan, adjacent-kin hybridization, Goblin autonym, Homunculus workshops, Yonggung time, Phoenix carrying capacity, and plural divine names."
       },
       "aliases": [
         "v6 판결집",
@@ -1684,9 +1773,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "372119fca18b1841a188e88aebe03aeeb849126949a5d8cfcc3427fc98323644",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "b6a607d7af4ee5de9ac614a065bafb297e079abcfb24693c4163ba8f6e4dbc89",
+      "updatedAt": "2026-12-13T01:25:08.968Z",
       "title": {
         "ko": "켄타우로스·조인족 광역 파발 연합",
         "en": "Centaur & Avian-Folk Macro-Relay Union"
@@ -1709,6 +1798,108 @@
       },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/centaur-wind-relay"
+    },
+    {
+      "slug": "central-human-kingdoms",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 4,
+      "contentSha256": "925b89de728e90148c409ca11cf16725d842ea2a81cf6a7ef8d5975ba5e95b4d",
+      "updatedAt": "2026-12-13T07:33:17.024Z",
+      "title": {
+        "ko": "중앙대륙 인간 왕국과 변경",
+        "en": "Human Kingdoms of the Central Continent"
+      },
+      "summary": {
+        "ko": "지금 중앙대륙에 선 인간 왕국 여섯(테마른·하르돌·아우른·나루엘·엘바른·케르담)과 봉신령 오르텐, 그리고 왕국 밖의 힌돌 자유도시와 바렌 황야를 한눈에 정리한 개관.",
+        "en": "An overview of the six human kingdoms of the present Central Continent (Temarn, Hardol, Aurun, Naruel, Elvarn, Kerdam), the vassal march of Orten, and the human lands outside any kingdom: the Hindol free cities and the Baren wilds."
+      },
+      "aliases": [
+        "인간 왕국",
+        "중앙대륙 왕국",
+        "Human Kingdoms"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 38.9,
+        "lon": -81.9,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-3"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 3,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/central-human-kingdoms"
+    },
+    {
+      "slug": "central-landforms",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "1df39fb6745c91509fd4dffd34889399a2dff5ac629954c16e1e05d51761598f",
+      "updatedAt": "2026-12-13T01:25:16.956Z",
+      "title": {
+        "ko": "중앙대륙 산맥·강·호수",
+        "en": "Ranges, Rivers & Lakes of the Central Continent"
+      },
+      "summary": {
+        "ko": "지형 v1.1로 생긴 중앙대륙의 큰 산맥·강·호수와 그 이름. 큰 지형은 고유명 하나(하넬 산맥, 가르나 강, 미르 호), 작은 지형은 뜻으로 부르는 설명형 이름을 쓴다.",
+        "en": "The great ranges, rivers, and lakes of the Central Continent from terrain v1.1 and their names. Great landforms bear single proper names (Hanel Range, Garna River, Lake Mir); smaller ones keep descriptive names."
+      },
+      "aliases": [
+        "중앙대륙 자연 지명",
+        "하넬 산맥",
+        "히메르 산맥",
+        "누레 강",
+        "가르나 강",
+        "자카르 강",
+        "말가 강",
+        "미르 호",
+        "Hanel Range",
+        "Himer Range",
+        "Nure River",
+        "Garna River",
+        "Jakar River",
+        "Malga River",
+        "Lake Mir"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 45.7,
+        "lon": -80.4,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-0"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 3,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/central-landforms"
     },
     {
       "slug": "cerberus",
@@ -1763,9 +1954,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "f7035d4776d263b8d12259f6772ae9737d731b45ef2471628f2bc793d9658255",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 3,
+      "contentSha256": "75426126fd825f967d5fe117777e1eb628e12bc85b24a53e8b2afb79f3bf7900",
+      "updatedAt": "2026-12-13T07:33:17.339Z",
       "title": {
         "ko": "대륙 공통 기년·도량형 대조 협약",
         "en": "Continental Calendar & Metrology Cross-Reference Pact"
@@ -1798,9 +1989,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 4,
-      "contentSha256": "6bf3b3977e51746f2d3d385e380c767f114a6bad5231be293264f830a97fb317",
-      "updatedAt": "2026-12-11T05:26:02.976Z",
+      "currentRevision": 7,
+      "contentSha256": "52efb2be929f04a0e2bf2755f3ce19fa51e4888e41a65e37d04ef5351a0ac8aa",
+      "updatedAt": "2026-12-13T07:33:17.134Z",
       "title": {
         "ko": "문명·체격 스케일·다종족 법과 전투 규칙",
         "en": "Civilization, Body Scales, Multi-Species Law & Combat Rules"
@@ -1835,20 +2026,21 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "388b28d2c452f6a82fd3170b50d4d5e1806fa17d4eff50c34baa6cddb5d6275e",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "1c396da39cf60777dbf85c6707a2cbb36f4786c2c0a4c6a6bf09d9a5d934d96a",
+      "updatedAt": "2026-12-13T01:25:08.897Z",
       "title": {
-        "ko": "조간대 나루·심연 단층 협약 연표",
-        "en": "Tidal Port & Abyssal Fault Accord Chronicle"
+        "ko": "개온·심연 단층 협약 연표",
+        "en": "Gaeon & Abyssal Fault Accord Chronicle"
       },
       "summary": {
-        "ko": "연안 조간대 반수몰 나루 개통, 심연 단층 채굴 진동 협약 체결, 5대 학파·공방 길드 표준 확립의 흐름을 정리한 v5.0 광역 연표.",
-        "en": "A v5.0 macro-regional chronicle tracing the opening of the coastal Tidal Exchange Port, the signing of the Abyssal Fault Mining Vibration Accord, and the standardization of the Five Magic Schools and Artisan Guilds."
+        "ko": "연안 개온 개통, 심연 단층 채굴 진동 협약 체결, 5대 학파·공방 길드 표준 확립의 흐름을 정리한 v5.0 광역 연표.",
+        "en": "A v5.0 macro-regional chronicle tracing the opening of the coastal Gaeon, the signing of the Abyssal Fault Mining Vibration Accord, and the standardization of the Five Magic Schools and Artisan Guilds."
       },
       "aliases": [
         "광역 협약 연표",
-        "v5 연표"
+        "v5 연표",
+        "조간대 나루·심연 단층 협약 연표"
       ],
       "facets": {},
       "geo": null,
@@ -1870,20 +2062,21 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "5ca749cf0617ea2ea1357a89c372eb01f1c0b4c9ed2f92f66f4c1e6f27ff0522",
-      "updatedAt": "2026-12-07T15:15:47.770Z",
+      "currentRevision": 5,
+      "contentSha256": "b66dbd6c7e07cf98d8f7fd093e07a79eb15cdc2cfa11005fec586baced2e5eaf",
+      "updatedAt": "2026-12-13T07:33:17.176Z",
       "title": {
         "ko": "아르케 대륙 연대기 총람",
         "en": "Continental Chronology Overview"
       },
       "summary": {
-        "ko": "태초의 층위 결합기(제0기)부터 다종족 정착, 고대 첨탑, 대단층 파열, 광역 협약을 거쳐 현재의 교차 위기(제5기)까지 이어지는 아르케 대륙 6대 시대 역사 허브.",
-        "en": "The six-era historical hub of Arche spanning from the Primordial Planar Binding (Era 0) through multi-species settlement, ancient spires, the Great Fault Rupture, and macro-regional accords to the living Era 5 present."
+        "ko": "층위 결합(제0기)부터 큰 물, 첫 균열 전쟁과 첨탑 문명, 대단층 파열과 긴 침묵을 거쳐 조석의 귀환 뒤 지금(제4기 후기)까지 이어지는 아르케 다섯 시대 역사 허브. 제5기는 아직 오지 않았다.",
+        "en": "Hub for the five eras of Arche: from planar binding (Era 0) through the Great Flood, the First Rift War and the spire civilization, the Great Fault Rupture and the Long Silence, to the present after the Return of the Tides (Late Era 4). The Fifth Era has not yet come."
       },
       "aliases": [
         "대륙 연대기",
         "아르케 역사",
+        "다섯 시대 구분",
         "6대 시대 구분",
         "아르케 연대기"
       ],
@@ -1897,7 +2090,7 @@
       },
       "perspectives": {
         "truth": 0,
-        "belief": 0,
+        "belief": 1,
         "open": 1
       },
       "openQuestionCount": 1,
@@ -1912,9 +2105,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "0417cf8fcbaaeb20ca403cb21c529f0bd42fc1e43720e364196a3e2a46d62c02",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "b0259cd72df62e1fca4715e57a9bd7f236d018257711eaf700d1730b57decb0e",
+      "updatedAt": "2026-12-13T01:25:08.962Z",
       "title": {
         "ko": "산호 완충초",
         "en": "Coral Buffer Reef"
@@ -1929,8 +2122,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 26.2,
-        "lon": -72.6,
+        "lat": 23.9,
+        "lon": -71.4,
         "layer": "abyssal",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -2009,8 +2202,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 31.7,
-        "lon": -101.4,
+        "lat": 29.1,
+        "lon": -104.5,
         "layer": "subterranean",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -2102,16 +2295,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "6263e74af71671035b2f1bdd147d7900c15ac8a2813271bda3f5fc2e58eb02b7",
-      "updatedAt": "2026-12-07T15:15:47.607Z",
+      "currentRevision": 3,
+      "contentSha256": "be4ab4ad2ff2d1bf1359cfa4e363d10d77323be2881a9feb3e2d7b18c93f0ad4",
+      "updatedAt": "2026-12-12T05:09:11.622Z",
       "title": {
         "ko": "다크엘프",
         "en": "Dark Elf"
       },
       "summary": {
         "ko": "거칠고 불안정한 심연·암반 단층 마나에 맞춰 회로를 차폐·단련해 온 엘프의 환경·문화 분파.",
-        "en": "An environmental and cultural branch of Elves who honed circuit shielding and pressure dispersion within the harsh subterranean faults of Abyss Canyon."
+        "en": "An environmental and cultural branch of Elves who honed circuit shielding and pressure dispersion in harsh faults, based in the Dusk Shattered Shards with a Central Continent branch in Abyss Canyon."
       },
       "aliases": [
         "Dark Elf",
@@ -2167,16 +2360,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "c22fe13079828a51c41976b27c9ebbd83c0f46f4e28c93813ec44fd0b8c271c7",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 3,
+      "contentSha256": "46bb44a92a31d8b3bbed5c96569eff954f6991415dfa38782936f2e2d6f12137",
+      "updatedAt": "2026-12-13T07:33:17.325Z",
       "title": {
         "ko": "여명 발원축 외연 등대초",
         "en": "Dawn Meridian Rim Beacon"
       },
       "summary": {
-        "ko": "경도 동류 2.0° 여명 발원축 외연 암초에 세워진 외해 원정용 차폐 등대초. 고밀도 발원 기류 속에서 감압 마나 셀 충전 한계와 외해 항로를 시험하는 최전선 거점.",
-        "en": "A wardstone-armored oceanic navigation cairn and recharging refuge on basalt reefs at 18.5°N, 2.0°E along the rim of the 0° Dawn Upwelling Meridian, marking the eastern threshold of outer-sea trials."
+        "ko": "경도 동류 2.2° 여명 발원축 외연 암초에 세워진 외해 원정용 차폐 등대초. 고밀도 발원 기류 속에서 감압 마나 셀 충전 한계와 외해 항로를 시험하는 최전선 거점.",
+        "en": "A wardstone-armored oceanic navigation cairn and recharging refuge on basalt reefs at 18.4°N, 2.2°E along the rim of the 0° Dawn Upwelling Meridian, marking the eastern threshold of outer-sea trials."
       },
       "aliases": [
         "여명축 등대초",
@@ -2184,8 +2377,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 18.5,
-        "lon": 2,
+        "lat": 18.4,
+        "lon": 2.2,
         "layer": "surface",
         "zoneId": "dawn-upwelling-meridian",
         "hemisphere": "dawn-axis",
@@ -2246,9 +2439,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "e316ea91cffd082746fd32bc548b7e25a821e4c869491ac7c131e5c2207c6a69",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "8c5ff1cabc85b647cda49956d55271087075bcd48ccce5408932c2cc692920c1",
+      "updatedAt": "2026-12-13T01:25:08.477Z",
       "title": {
         "ko": "사망·해체와 2차 잔류",
         "en": "Death, Dissolution & Secondary Residue"
@@ -2300,8 +2493,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 30.8,
-        "lon": -96,
+        "lat": 28.3,
+        "lon": -98.3,
         "layer": "subterranean",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -2327,9 +2520,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "ba437020d3131691a286d3ee5db1f2e52671051995a2ce936f062452e8f9b4fa",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "4d13a5f9c0a662c1f39b07e0d78c2bba1a8e524fba65e4dd23d7c322ab21ce8b",
+      "updatedAt": "2026-12-12T08:19:55.899Z",
       "title": {
         "ko": "악마",
         "en": "Demon"
@@ -2379,6 +2572,42 @@
       "url": "https://wiki.akashalibrary.com/w/demon"
     },
     {
+      "slug": "demon-king",
+      "category": "character",
+      "categoryLabel": {
+        "ko": "인물·단체·직위",
+        "en": "People, Groups & Ranks"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 3,
+      "contentSha256": "4c58afdb5bc4c2887668a870032e1f225f74da8b24521669448bf89811442f58",
+      "updatedAt": "2026-12-13T07:33:17.152Z",
+      "title": {
+        "ko": "마왕",
+        "en": "Demon King"
+      },
+      "summary": {
+        "ko": "악마 군주와 대계약을 맺고 균열 위 마왕성에서 마물을 거느리며 악마의 물질층 교두보를 지키는 필멸자의 자리. 종족이 아니며 한 시대에 여럿일 수 있다.",
+        "en": "The seat of a mortal who has made a great pact with a demon lord and, from a fortress upon a rift, commands Mamul and guards the demons' foothold in the Material Layer. It is not a species, and there can be several in one age."
+      },
+      "aliases": [
+        "Demon King",
+        "마왕성",
+        "마왕령"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 3,
+        "belief": 2,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/demon-king"
+    },
+    {
       "slug": "demonkin",
       "category": "race",
       "categoryLabel": {
@@ -2387,9 +2616,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "957fc59124d89392eea0685fc79acdd378802ff2b5623e6976958cbe92d5e0bf",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 3,
+      "contentSha256": "002a255943038d7a3b3ee960eae86959e0875ef4cd13415152e194379b589d6a",
+      "updatedAt": "2026-12-13T01:25:08.542Z",
       "title": {
         "ko": "마족",
         "en": "Demonkin"
@@ -2431,7 +2660,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 1,
         "open": 0
       },
@@ -2608,12 +2837,12 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "46343fff8ff96ad668ea9d77f5a38a302d15842c347b3fc0b8155a36230ab9ed",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "740874039bd220e9ec81a3332a25f7fe8e6a18e617e4adbac5f8202504c377fa",
+      "updatedAt": "2026-12-13T01:25:08.820Z",
       "title": {
         "ko": "용궁 (심해 영맥 복합 도시)",
-        "en": "Dragon Palace (Deep-Sea Leyline Complex City)"
+        "en": "Yonggung (Deep-Sea Leyline Complex City)"
       },
       "summary": {
         "ko": "해저 대영맥 결절 위에 용왕의 서약과 해인족·갑각족 공학이 합작해 세운 이중 기압 심해 복합 거점.",
@@ -2621,16 +2850,17 @@
       },
       "aliases": [
         "용궁",
+        "Yonggung",
         "Dragon Palace"
       ],
       "facets": {},
       "geo": {
-        "lat": 22.4,
-        "lon": -68.2,
+        "lat": 19.6,
+        "lon": -66.2,
         "layer": "abyssal",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
-        "polarBand": "mid-latitude",
+        "polarBand": "equatorial",
         "regionCode": "region-3",
         "foundedEra": "era-1"
       },
@@ -2662,7 +2892,7 @@
       "updatedAt": "2026-11-25T14:15:30.229Z",
       "title": {
         "ko": "용궁 해양 대영맥 서약",
-        "en": "Dragon Palace Marine Grand Leyline Pact"
+        "en": "Yonggung Marine Grand Leyline Pact"
       },
       "summary": {
         "ko": "용왕과 해인족·연안 문명이 항로 안전, 어장 순환, 심해 균열 봉쇄를 묶어 체결한 광역 해양 서약.",
@@ -2743,9 +2973,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "c9f41cbb5aaca77f20e1cb4e7e4145fe816d2f502ea303e00faffcc22f068140",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "6423f689731f21fb28562a27544784af87ef0f1eb39ab9d43a5b7f2b9b1cf394",
+      "updatedAt": "2026-12-13T01:25:08.548Z",
       "title": {
         "ko": "용인족",
         "en": "Dragonkin"
@@ -2935,9 +3165,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "988918267836e0dde1a34807f4789d5e3cb19b9ca002a6326ff4e65d1f84ca4a",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "87f0260049185a4a6c1a46a4ec0d8fffc7c3d4fd656bccd1fb9ae2292ad8ae50",
+      "updatedAt": "2026-12-13T01:25:08.521Z",
       "title": {
         "ko": "드워프",
         "en": "Dwarf"
@@ -3035,16 +3265,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "6df2d9efc20bde3dd4dd2a8f0e66ca6d46bf8d2a88e94e472c84221ee8a9ff37",
-      "updatedAt": "2026-12-08T08:00:38.135Z",
+      "currentRevision": 5,
+      "contentSha256": "c3467dc5bcba297a82183090da9afe82eb1afcbee02c9335c81b46534c1c8d2a",
+      "updatedAt": "2026-12-13T07:33:16.945Z",
       "title": {
         "ko": "엘프",
         "en": "Elf"
       },
       "summary": {
-        "ko": "유기 육체와 높은 에테르 결합도를 함께 지닌 경계 공명 종족. 환경과 수련에 따라 하이엘프·다크엘프로 분화한다.",
-        "en": "A boundary-resonance species combining an organic body with high Ether coupling, diverging by habitat and discipline into High Elves and Dark Elves."
+        "ko": "유기 육체와 높은 에테르 결합도를 함께 지닌 경계 공명 종족. 고향은 서류 와류 환상 대륙이며, 그곳에서 하이엘프·다크엘프로 분화한 뒤 일부가 바다를 건너 중앙대륙에 자리 잡았다.",
+        "en": "A boundary-resonance species combining an organic body with high Ether coupling. Their homeland is the Retrograde Vortex Ring Continent, where they split into High Elves and Dark Elves before some crossed the sea to settle the Central Continent."
       },
       "aliases": [
         "Elf",
@@ -3084,12 +3314,56 @@
         "captionKo": "엘프 공명 취락과 은빛 목조·결정 첨탑 개념도 (AI 보조 개념 삽화)"
       },
       "perspectives": {
-        "truth": 2,
+        "truth": 4,
         "belief": 1,
         "open": 1
       },
       "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/elf"
+    },
+    {
+      "slug": "elvarn",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 2,
+      "contentSha256": "c48e561ffac5a81ad279cf2dbdedd2954dc97fbe25122c10a216de241c5c9eb9",
+      "updatedAt": "2026-12-13T07:33:17.076Z",
+      "title": {
+        "ko": "엘바른",
+        "en": "Elvarn"
+      },
+      "summary": {
+        "ko": "서해안의 왕국. 제1기에 은빛 숲 엘프와 처음 조약을 맺은 인간 공동체를 잇고 있으며, 엘프 땅을 침범한 자를 가장 엄하게 벌한다.",
+        "en": "A kingdom of the western coast. It carries on the human community that made the first treaty with the Silver Forest elves in Era 1, and punishes trespass on elven land most severely of all."
+      },
+      "aliases": [
+        "Elvarn",
+        "엘바른 왕국"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 39.7,
+        "lon": -114.1,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-1"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/elvarn"
     },
     {
       "slug": "era-0-planar-binding",
@@ -3100,27 +3374,28 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "fb69204de4a7611f612f3cbb75f4c6fd04bdff6ad1aa0791dc1ce8376aa6695f",
-      "updatedAt": "2026-12-07T15:15:47.782Z",
+      "currentRevision": 3,
+      "contentSha256": "899314058d709a6dbbc62be89b0f1d01f76d7abd9ee1f0aeac5f85b52d7f7cf3",
+      "updatedAt": "2026-12-13T07:33:17.198Z",
       "title": {
         "ko": "제0기 · 층위 결합기와 다원 창세 전승",
         "en": "Era 0 · Planar Binding & Plural Creation Myths"
       },
       "summary": {
-        "ko": "물질층과 에테르층이 처음 한 좌표에 겹쳐 행성 영맥 순환과 360일/54일 주기가 정착한 태초의 시대와, 이를 각기 다르게 기억하는 다원 창세 신화.",
-        "en": "The primordial era when the Material Layer and Ether Layer first overlapped on shared coordinates—establishing planetary leyline circulation and the 360-day/54-day cycles—and the plural creation myths remembering it differently."
+        "ko": "물질층과 에테르층이 처음 한 좌표에 겹쳐 행성 영맥 순환과 360일/54일 주기가 정착한 태초의 시대와 다원 창세 신화. 시대 끝 무렵 인간과 엘프의 공통 조상 옛 사람이 나타나 두 갈래로 나뉜다.",
+        "en": "The primordial era when the Material Layer and Ether Layer first overlapped on shared coordinates—establishing planetary leyline circulation and the 360-day/54-day cycles—and the plural creation myths remembering it differently. Near its end the Old People, common ancestors of Humans and Elves, appear and split in two."
       },
       "aliases": [
         "제0기",
         "층위 결합기",
-        "다원 창세 전승"
+        "다원 창세 전승",
+        "옛 사람"
       ],
       "facets": {},
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 1,
         "open": 1
       },
@@ -3136,28 +3411,29 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "ae240716cbefe6eb8ac680dd64a1cf0ed266e98ab5f2f0b661798f20bc177a51",
-      "updatedAt": "2026-12-07T15:15:47.794Z",
+      "currentRevision": 5,
+      "contentSha256": "d20b6a86d582e6b94fe44050dc36438a95704cad52bba927de97eca4aa88ba5d",
+      "updatedAt": "2026-12-13T07:33:17.213Z",
       "title": {
         "ko": "제1기 · 다종족 정착과 분화의 시대",
         "en": "Era 1 · Age of Multi-Species Settlement & Divergence"
       },
       "summary": {
-        "ko": "30개 종족이 각 권역의 지맥·기후·감각 환경에 적응하며 분화하고, 간조기와 재해를 넘기기 위해 최초의 서약비와 다원 신앙을 세운 고대 전기.",
-        "en": "The early ancient age when thirty species adapted to regional leylines, climates, and sensory environments to diverge, raising the first oath steles and plural faiths to survive low tides and disasters."
+        "ko": "극광 고리 점화로 극지가 녹아 바다가 차오른 큰 물로 시작해, 바다에 갈린 30개 종족이 각 권역의 지맥·기후·감각 환경에 적응하며 분화하고 최초의 서약비와 다원 신앙을 세운 시대.",
+        "en": "The era that opened with the Great Flood, when the aurora ring ignited and the seas rose. Thirty species divided by the sea adapted to regional leylines, climates and sensory environments, diverged, and raised the first oath steles and plural faiths."
       },
       "aliases": [
         "제1기",
         "다종족 정착과 분화의 시대",
-        "정착과 분화의 시대"
+        "정착과 분화의 시대",
+        "큰 물"
       ],
       "facets": {},
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
-        "belief": 0,
+        "truth": 2,
+        "belief": 1,
         "open": 1
       },
       "openQuestionCount": 1,
@@ -3172,27 +3448,28 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "3ffbe0e61026f84146faa0aefa63c6c86f328662dd8269c0423127ab8d8854bb",
-      "updatedAt": "2026-12-07T15:15:47.804Z",
+      "currentRevision": 3,
+      "contentSha256": "c72b53e0e9b4e6ef8234bb02847f06180545a1cf548d07787a8fe9cf28df7be3",
+      "updatedAt": "2026-12-13T07:33:17.223Z",
       "title": {
         "ko": "제2기 · 고대 유적과 첨탑의 시대",
         "en": "Era 2 · Age of Ancient Ruins & Spires"
       },
       "summary": {
-        "ko": "자연 구배 기반의 고대 마나 첨탑과 지하 회로, 초기 기계종·배양체 공방이 번영했으나, 54일 간조기를 억지로 없애려 한 과출력 인출로 지층 피로가 누적된 시대.",
-        "en": "An era when gradient-powered Ancient Mana Spires, subterranean circuits, and early Machine-Kin and Homunculus workshops flourished—yet over-output extraction aimed at abolishing the 54-day low tide accumulated fatal crustal fatigue."
+        "ko": "첫 균열 전쟁과 첫 마왕으로 시작해, 함께 싸운 종족들이 1만 3천 년에 걸쳐 고대 마나 첨탑과 지하 회로, 초기 기계종·배양체 공방을 꽃피웠으나 54일 간조기를 억지로 없애려 한 과출력 인출로 지층 피로가 누적된 시대.",
+        "en": "Opening with the First Rift War and the first Demon King, the era in which the species who fought together raised Ancient Mana Spires, subterranean circuits and early Machine-Kin and Homunculus workshops over 13,000 years, while over-output extraction aimed at abolishing the 54-day low tide built up crustal fatigue."
       },
       "aliases": [
         "제2기",
         "고대 유적과 첨탑의 시대",
-        "첨탑의 시대"
+        "첨탑의 시대",
+        "첫 균열 전쟁"
       ],
       "facets": {},
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 1,
         "open": 0
       },
@@ -3208,22 +3485,23 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "eeb8cda813d785457191541cc7ff8351a22f857e66eeb061e1a62ded2da760c4",
-      "updatedAt": "2026-12-07T15:15:47.815Z",
+      "currentRevision": 5,
+      "contentSha256": "ad33b5acb34e072386b3c212ac4f838bc9ff904c127a0200c14e3f54691f627e",
+      "updatedAt": "2026-12-13T07:33:17.247Z",
       "title": {
         "ko": "제3기 · 대단층 파열과 침묵의 시대",
         "en": "Era 3 · The Great Fault Rupture & Age of Silence"
       },
       "summary": {
-        "ko": "대간조기와 고대 첨탑 과출력이 충돌해 대륙 지맥이 파열하며 4대 특수 구역이 탄생하고, 만능 마법의 종말과 현대 분산 생존 철학이 자리 잡은 대재앙기.",
-        "en": "The cataclysmic era when a great low tide collided with Ancient Spire over-extraction, rupturing continental leylines to birth the Four Special Zones and ushering in the end of omnipotent magic and modern decentralized survival."
+        "ko": "약 7,000년 전 대간조기와 고대 첨탑 과출력이 충돌해 대륙 지맥이 파열하며 4대 특수 구역이 탄생하고, 조석이 흔들리는 3,000년의 긴 침묵 속에 만능 마법의 종말과 현대 분산 생존 철학이 자리 잡은 대재앙기.",
+        "en": "The cataclysmic era that began about 7,000 years ago when a great low tide collided with Ancient Spire over-extraction, rupturing continental leylines to birth the Four Special Zones; through 3,000 years of Long Silence, omnipotent magic ended and modern decentralized survival took hold."
       },
       "aliases": [
         "제3기",
         "대단층 파열",
         "대단층 파열과 침묵의 시대",
-        "침묵의 시대"
+        "침묵의 시대",
+        "긴 침묵"
       ],
       "facets": {},
       "geo": null,
@@ -3245,27 +3523,29 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "47df027e1e5917ecca753a96f5362e544d7ed6f0e7ffa908fc389c985ed9beed",
-      "updatedAt": "2026-12-07T15:15:47.837Z",
+      "currentRevision": 5,
+      "contentSha256": "1739bd7c50b438780d2ccc02e579f1474e51cbeba029790e342abd4fb201548c",
+      "updatedAt": "2026-12-13T07:33:17.258Z",
       "title": {
         "ko": "제4기 · 학파·길드와 광역 협약의 시대",
         "en": "Era 4 · Age of Schools, Guilds & Macro-Regional Accords"
       },
       "summary": {
-        "ko": "대단층 파열의 교훈 위에 5대 마법 학파와 공방 길드, 자유 배양체 조합이 출범하고, 조간대 나루·심연 단층 등 광역 협약 체계가 제도화된 재건기.",
-        "en": "The reconstruction era built on the lessons of the Great Fault Rupture, founding the Five Magic Schools, Artisan Guilds, and Free Homunculus Cooperative while institutionalizing macro-regional accords across the tidal port and abyssal fault."
+        "ko": "약 4,000년 전 54일 조석이 다시 규칙적으로 돌아온 조석의 귀환으로 시작한 지금의 시대. 전기에 인간 왕국들이 서고, 중기에 5대 마법 학파와 공방 길드, 자유 배양체 조합, 광역 협약 체계가 제도화되었다. 약 400년 전부터는 제4기 후기다.",
+        "en": "The present era, which began about 4,000 years ago with the Return of the Tides, when the 54-day tide came back to a steady rhythm. Human kingdoms rose in the Early period; in the Middle period the Five Magic Schools, Artisan Guilds, the Free Homunculus Cooperative and macro-regional accords were institutionalized. Late Era 4 began about 400 years ago."
       },
       "aliases": [
         "제4기",
         "학파·길드와 광역 협약의 시대",
-        "협약의 시대"
+        "협약의 시대",
+        "조석의 시대",
+        "조석의 귀환"
       ],
       "facets": {},
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 0,
+        "truth": 1,
         "belief": 0,
         "open": 0
       },
@@ -3281,28 +3561,31 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "d0bce2676dfee5f1747dc11f7a43ffc1261810e08c275955d4891c3d58048c7d",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 3,
+      "contentSha256": "0030f3f1a2b5811109b6c11f4eeed7f3cffdb24bbf306f418e4bfbc24afdacd8",
+      "updatedAt": "2026-12-13T07:33:17.268Z",
       "title": {
-        "ko": "제5기 · 교차 위기와 외해 탐사의 시대",
-        "en": "Era 5 · Age of Crossed Crises & Outer Expeditions"
+        "ko": "제4기 후기 · 교차 위기와 외해 탐사의 시대",
+        "en": "Late Era 4 · Age of Crossed Crises & Outer Expeditions"
       },
       "summary": {
-        "ko": "최근 30년부터 현재까지 이어지는 아르케의 살아 있는 시대. 간조기 유역 위기와 첨탑 재가동 논쟁, 상층 기류 관측과 북극 극광 빙해·여명축 외연 탐사가 교차하고 있다.",
-        "en": "The living present of Arche spanning the past thirty years to today, where low-tide basin crises and Ancient Spire reactivation debates intersect with upper-air telemetry and North Aurora Ice Sea expeditions."
+        "ko": "약 400년 전 다시 이은 바다부터 지금까지 이어지는 제4기의 마지막 시기. 두 번째 마왕 침공과 북방 맹약, 대분출과 지금의 마왕을 거쳐, 최근 30년에는 간조기 유역 위기와 첨탑 재가동 논쟁, 상층 기류 관측과 극지·여명축 외해 탐사가 교차하고 있다.",
+        "en": "The last period of Era 4, from the Rejoined Sea about 400 years ago to the present. Through the second Demon King invasion and the Northern Pact, the Great Eruption and the present Demon King, the past thirty years have seen low-tide basin crises and the spire reactivation debate cross paths with upper-air telemetry and polar and Dawn-axis voyages."
       },
       "aliases": [
+        "제4기 후기",
         "제5기",
+        "제5기 · 교차 위기와 외해 탐사의 시대",
         "교차 위기와 외해 탐사의 시대",
-        "현재 시대"
+        "현재 시대",
+        "다시 이은 바다"
       ],
       "facets": {},
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 0,
-        "belief": 0,
+        "truth": 1,
+        "belief": 1,
         "open": 1
       },
       "openQuestionCount": 1,
@@ -3358,9 +3641,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "ed9e92eab0faa42362ccde5558bf1b52812f24e33e59cb6b9ba480044fae36b8",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "963defcf5f012d40f4259c86cfd856be5f86de68a1e50d25c97a1de5fd29a172",
+      "updatedAt": "2026-12-13T01:25:08.850Z",
       "title": {
         "ko": "메마른 차폐 단층 (에테르 공백지)",
         "en": "Dry Shield Fault (Ether Deadzone)"
@@ -3375,8 +3658,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 28.4,
-        "lon": -94,
+        "lat": 25.6,
+        "lon": -95.9,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -3615,16 +3898,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "3879214203e0459ff69be983e4731583833c77a9742c21b94535e03957d8dc63",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 2,
+      "contentSha256": "81c0805c4ed3f0860b24bf7f74f86124281e5e96588908bf5788e90d248fada2",
+      "updatedAt": "2026-12-13T07:33:17.301Z",
       "title": {
         "ko": "북극 극광 해협 첫 횡단 항해",
         "en": "First Crossing of the North Aurora Ice Strait"
       },
       "summary": {
-        "ko": "제5기 초 해인족·갑각족·기계종 합동 탐사선이 극지 환류 공명 나침반과 감압 마나 셀만으로 북위 70° 극광 빙해 단축 항로의 첫 왕복 계측에 성공한 탐사 기록.",
-        "en": "The early Era 5 joint Sea-Folk, Carapace-Folk, and Machine-Kin expedition that achieved the first verified round-trip instrumentation voyage across the 70°N Aurora Ice Sea shortcut using Polar Reflux Compasses and Pressure-Seal Cells."
+        "ko": "약 40년 전 해인족·갑각족·기계종 합동 탐사선이 극지 환류 공명 나침반과 감압 마나 셀만으로 북위 70° 극광 빙해 단축 항로의 첫 왕복 계측에 성공한 탐사 기록.",
+        "en": "The joint Sea-Folk, Carapace-Folk, and Machine-Kin expedition of about 40 years ago that achieved the first verified round-trip instrumentation voyage across the 70°N Aurora Ice Sea shortcut using Polar Reflux Compasses and Pressure-Seal Cells."
       },
       "aliases": [
         "극광 해협 첫 횡단",
@@ -3650,9 +3933,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "c291f1d21942a487c72059fa88d115f8b8e1af5b53e95487f2f5632fa132de09",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "8e76025d02eb7846b590f2a570a34bd5c8e46bd7595bab9e2beeb9fdbbffb5f1",
+      "updatedAt": "2026-12-13T01:25:08.857Z",
       "title": {
         "ko": "아르케 5대 마법 학파",
         "en": "Five Magic Schools of Arche"
@@ -3685,9 +3968,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "bbc3d16bcd67351bbdfc2e09d1e8c4033b20269c8e58c75594b5e76bd636d4a0",
-      "updatedAt": "2026-12-07T15:15:47.673Z",
+      "currentRevision": 3,
+      "contentSha256": "079456989b0ccbdf7c015c95223d53ff225b98d4b0e9b5ee759729dc24c742ee",
+      "updatedAt": "2026-12-13T07:33:17.124Z",
       "title": {
         "ko": "4층 경계 우주론과 고차 간섭 규칙",
         "en": "Four-Plane Boundary Cosmology & Higher-Order Interference"
@@ -3756,16 +4039,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "b7cff0a461f8ab52a8f2a12cd0b8a86518c6148ca16f5aef923e35c7f4e9531f",
-      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "currentRevision": 5,
+      "contentSha256": "06442b91b68605f3f188dc67eafdbdd08215f29f0a7831aa2a24295cabb0d045",
+      "updatedAt": "2026-12-13T07:33:17.367Z",
       "title": {
         "ko": "적흔 고원 열풍 계류 중계정",
         "en": "Red-Scar Thermal Tethered Relay Kite"
       },
       "summary": {
-        "ko": "적흔 고원·붉은터 북서 단애 상공(31.8°N·70.2°W)에 흑철 강선으로 계류된 고공 열풍 연(鳶)·기압 중계정. 상층 기류 계류 관측정과 남부 연안·외해 항로 사이의 광학·음향 조기 경보를 잇는 두 번째 하늘층 거점이다.",
-        "en": "A lightweight box-kite and thermal-updraft optical relay rig anchored by hardened-steel winches above the northwestern escarpment of Red-Scar Plateau (31.8°N, 70.2°W), forming Arche’s second physics-grounded high-altitude sky outpost."
+        "ko": "적흔 고원·부르텐 북서 단애 상공(26.8°N·88.0°W)에 흑철 강선으로 계류된 고공 열풍 연(鳶)·기압 중계정. 상층 기류 계류 관측정과 남부 연안·외해 항로 사이의 광학·음향 조기 경보를 잇는 두 번째 하늘층 거점이다.",
+        "en": "A lightweight box-kite and thermal-updraft optical relay rig anchored by hardened-steel winches above the northwestern escarpment of Red-Scar Plateau (26.8°N, 88.0°W), forming Arche’s second physics-grounded high-altitude sky outpost."
       },
       "aliases": [
         "적흔 열풍 중계정",
@@ -3773,8 +4056,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 31.8,
-        "lon": -70.2,
+        "lat": 26.8,
+        "lon": -88,
         "layer": "sky",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -3800,9 +4083,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "5b0f09cc23842971c97345ba82e6017ac030fc72fd0b9ec7cdb6607b75be80d3",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 3,
+      "contentSha256": "156b4e17e894b4f1f9565b5ecbf83e04ab22843d4fdbffc2a7b7b558d6c824e7",
+      "updatedAt": "2026-12-13T07:33:17.144Z",
       "title": {
         "ko": "거인족",
         "en": "Giant"
@@ -3849,8 +4132,8 @@
         "captionKo": "거인족 연안 거석 방파제 축조와 고산 방풍 등대 개념도 (AI 보조 개념 삽화)"
       },
       "perspectives": {
-        "truth": 1,
-        "belief": 0,
+        "truth": 2,
+        "belief": 1,
         "open": 0
       },
       "openQuestionCount": 0,
@@ -3865,9 +4148,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "b3ab85ec44e32f750d0a36f976cead823ed7119c3bc274e2f60b7267fac0cf2e",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "39337d5bdf8409ee7c49e839190450e6f88ce09ce5ba7ec0c02ddf833c29c832",
+      "updatedAt": "2026-12-13T01:25:08.974Z",
       "title": {
         "ko": "거인족 고산 방풍·석조 길드",
         "en": "Giant Alpine Windbreak & Masonry Guild"
@@ -3967,9 +4250,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "b3ea7982dbde20867ae214c0e90a29f389c3b3010293cabc2fe050ea3f4058aa",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "098b2b447692d19f10c929373192a7b5f316d9c0f6f088f22bf8d60f66f4e53b",
+      "updatedAt": "2026-12-13T01:25:08.569Z",
       "title": {
         "ko": "신",
         "en": "God"
@@ -4028,9 +4311,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "e33465e3e3eb7c15d233a6c53a4c2ac6cbcb54fea4c3b9e525f4f85e4b93b949",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "528f83e2798bbb2754432f9b7c751eea3ab4fd8ab64a147954f79ce31c7ae140",
+      "updatedAt": "2026-12-13T01:25:08.562Z",
       "title": {
         "ko": "골렘",
         "en": "Golem"
@@ -4165,8 +4448,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 36.8,
-        "lon": -104.6,
+        "lat": 34.8,
+        "lon": -108.6,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -4261,16 +4544,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "a9f15a33bced871a259fefeb7ac3466cc8f85c6073cc36c2b2a712c026803bfc",
-      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "currentRevision": 4,
+      "contentSha256": "c014cde5b28252daae4f6369f1c3ed0c945eecb40320878a10388188ea9f1994",
+      "updatedAt": "2026-12-13T07:33:17.384Z",
       "title": {
         "ko": "첫 남반구 역계절 항해 기록",
         "en": "First Southern Antipodal Voyage Log"
       },
       "summary": {
-        "ko": "제5기 중반 여명 발원축을 넘어 동류 순풍 열도·180° 황혼 수렴 해구·남방 황혼 연안·남극 침묵 빙원·서류 외해 산호 환초를 일주하고 귀환해 42,000 km 구체 행성의 역계절과 침강축을 실증한 원양 항해 연대기.",
-        "en": "The mid-Era 5 circumpolar-and-antipodal expedition beyond the Dawn Meridian across the Prograde Gale Archipelago, 180° Dusk Subduction Trench, Austral Dusk Coast, South Silent Ice Sheet, and Outer Retrograde Atoll, empirically verifying Arche’s 42,000 km global circulation."
+        "ko": "최근 20여 년 사이 여명 발원축을 넘어 동류 순풍 열도·180° 황혼 수렴 해구·남방 황혼 연안·남극 침묵 빙원·서류 외해 산호 환초를 일주하고 귀환해 42,000 km 구체 행성의 역계절과 침강축을 실증한 원양 항해 연대기.",
+        "en": "The recent circumpolar-and-antipodal expedition beyond the Dawn Meridian across the Prograde Gale Archipelago, 180° Dusk Subduction Trench, Austral Dusk Coast, South Silent Ice Sheet, and Outer Retrograde Atoll, empirically verifying Arche’s 42,000 km global circulation."
       },
       "aliases": [
         "남반구 역계절 항해",
@@ -4296,9 +4579,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "d726fc4c0d947b8f48ed8fff5f4ce67c93dacb5cc317b5b738eb77a0f6bf59f8",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "b3008e208e21870c8dff1fa3e315e034f7ce12a42223f6b4c5dfa89955eab193",
+      "updatedAt": "2026-12-13T01:25:08.987Z",
       "title": {
         "ko": "열수구 분출 위기와 공백지 첫 횡단 기록",
         "en": "Hydrothermal Vent Surge & First Deadzone Crossing"
@@ -4376,6 +4659,50 @@
       "url": "https://wiki.akashalibrary.com/w/hardened-steel"
     },
     {
+      "slug": "hardol",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 3,
+      "contentSha256": "b582e279f02524833678ab6dd57758699decfb210e57fa81ae5a20372cfd6187",
+      "updatedAt": "2026-12-13T07:33:17.051Z",
+      "title": {
+        "ko": "하르돌",
+        "en": "Hardol"
+      },
+      "summary": {
+        "ko": "동해안 산지와 광맥 위에 선 왕국. 제2기 광산 길드 수장 가문의 혈통을 내세우는 왕가와, 왕을 견제하는 길드 회의가 함께 다스린다.",
+        "en": "A kingdom on the eastern coastal highlands and their ore veins. It is ruled jointly by a royal house that claims descent from Era 2 mining-guild masters and by a guild council that checks the crown."
+      },
+      "aliases": [
+        "Hardol",
+        "하르돌 왕국"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 39.9,
+        "lon": -66.4,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-4"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/hardol"
+    },
+    {
       "slug": "high-elf",
       "category": "race",
       "categoryLabel": {
@@ -4384,16 +4711,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "152f711597843aa56aebc00d5a960de4a897931f18bf51288fefcf29b61b943c",
-      "updatedAt": "2026-12-07T15:15:47.595Z",
+      "currentRevision": 3,
+      "contentSha256": "e74a7530035cf0a259e68e9119d4cca7d036b7c6b1f72d2d23412517b3ef810b",
+      "updatedAt": "2026-12-12T05:09:11.614Z",
       "title": {
         "ko": "하이엘프",
         "en": "High Elf"
       },
       "summary": {
         "ko": "완만하고 맑은 고밀도 식생 마나 흐름에 회로를 조율해 온 엘프의 환경·문화 분파.",
-        "en": "An environmental and cultural branch of Elves tuned to the lucid, gentle vegetative Mana watersheds of Silver Forest."
+        "en": "An environmental and cultural branch of Elves tuned to lucid, gentle vegetative Mana watersheds, native to the Ring Continent and holding Silver Forest as their Central Continent outpost."
       },
       "aliases": [
         "High Elf",
@@ -4510,9 +4837,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "51aaf9dd33f95b6ca7506c0f7d604dab988d781d693d8d2c53d3e6da62303767",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 4,
+      "contentSha256": "2cb91b9ee8381fcbfdb0e610c5abeda8c3e31a860760cbe84b5d19becd1a2b86",
+      "updatedAt": "2026-12-13T07:33:16.975Z",
       "title": {
         "ko": "인간",
         "en": "Human"
@@ -4559,8 +4886,8 @@
         "captionKo": "인간 유역 정착지와 석조 수로·길드 광장 개념도 (AI 보조 개념 삽화)"
       },
       "perspectives": {
-        "truth": 1,
-        "belief": 0,
+        "truth": 2,
+        "belief": 1,
         "open": 0
       },
       "openQuestionCount": 0,
@@ -4575,9 +4902,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "e89b5e540ad34fb23f5ebffe0bad8de19d86c1d62ce26420f6bca9ad59064132",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "38744907fd3284aee900586fdb4be701d79910ada362774ce46471f4ff828a1b",
+      "updatedAt": "2026-12-13T01:25:08.956Z",
       "title": {
         "ko": "열수구 공명 광산",
         "en": "Hydrothermal Vent Resonance Foundry"
@@ -4592,8 +4919,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 24,
-        "lon": -70.4,
+        "lat": 21.4,
+        "lon": -68.8,
         "layer": "abyssal",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -4609,6 +4936,50 @@
       },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/hydrothermal-vent-foundry"
+    },
+    {
+      "slug": "kerdam",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 3,
+      "contentSha256": "9555a0fbd76beac9aabf9e02e6deac3b2e436916f5aea168648c8c6426f3a254",
+      "updatedAt": "2026-12-13T07:33:17.117Z",
+      "title": {
+        "ko": "케르담",
+        "en": "Kerdam"
+      },
+      "summary": {
+        "ko": "서남 해안의 군사 변경국. 제3기 뒤 생긴 해안 석화 유적과 에테르 공백지의 경계를 지키던 성벽 수비대가 나라가 되었다.",
+        "en": "A military march on the southwestern coast. It grew out of the wall garrisons that guarded the frontier of the petrified coastal ruins and the Ether deadzone after Era 3."
+      },
+      "aliases": [
+        "Kerdam",
+        "케르담 왕국"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 37.6,
+        "lon": -108,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-3"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/kerdam"
     },
     {
       "slug": "leyline-resonance-stone",
@@ -4628,7 +4999,7 @@
       },
       "summary": {
         "ko": "대영맥 결절·용궁·고차 관측 매개체(그라이아이 공유 결정 등)에 쓰이는 희귀 위상 증폭 결정 광물.",
-        "en": "A rare phase-amplifying crystalline mineral used in Grand Leyline nodes, Dragon Palace, and high-order observation media such as the Graeae's shared crystal."
+        "en": "A rare phase-amplifying crystalline mineral used in Grand Leyline nodes, Yonggung, and high-order observation media such as the Graeae's shared crystal."
       },
       "aliases": [
         "공명석",
@@ -4708,9 +5079,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "c4ae5f63ac31ec9b4514a8d312974446980ee1f59b6352fe37ca935923c5a0c7",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "574b2ac83d723c87be1233f974703b434aaa7d2274e7dc2ed782125043626d00",
+      "updatedAt": "2026-12-13T01:25:08.556Z",
       "title": {
         "ko": "기계종",
         "en": "Machine-Kin"
@@ -4773,9 +5144,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "2a969787cf7b22248f681e8d43cff118941e7b0b2a96e3bab1f7cbe590b541a9",
-      "updatedAt": "2026-12-07T15:15:47.719Z",
+      "currentRevision": 3,
+      "contentSha256": "6d21310949aa5163b12ebeedd69211568912d49c1c68e109529f2480d21848d5",
+      "updatedAt": "2026-12-13T01:25:08.827Z",
       "title": {
         "ko": "광역 영맥·기후와 3대 교통 규칙",
         "en": "Macro-Leylines, Climate & Three Transit Networks"
@@ -4837,7 +5208,7 @@
       "url": "https://wiki.akashalibrary.com/w/magic-circuit-cost"
     },
     {
-      "slug": "mana",
+      "slug": "mamul",
       "category": "lore",
       "categoryLabel": {
         "ko": "세계 원리",
@@ -4846,8 +5217,43 @@
       "status": "adopted",
       "visibility": "public",
       "currentRevision": 1,
-      "contentSha256": "62058283fde2a7cdf1546b7fdf3987eba47119599d97074bd88946893d498623",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "contentSha256": "dafc6fddcc88efcf31562247b206dea4bd4c723004589fa8b1214265544aacf4",
+      "updatedAt": "2026-12-12T08:20:47.764Z",
+      "title": {
+        "ko": "마물",
+        "en": "Mamul"
+      },
+      "summary": {
+        "ko": "자연 생명 순환 밖에서 사후 잔류나 제4층 외부 변이의 힘으로 존속하는 존재들을 묶는 상위 분류. 언데드 계열과 외부 위상체 계열로 나뉜다.",
+        "en": "Parent classification for beings that persist outside the natural cycle of life through post-mortem residue or Fourth-Plane outer mutation. It divides into an undead lineage and an outer-phase lineage."
+      },
+      "aliases": [
+        "Mamul",
+        "마물 분류"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 2,
+        "belief": 1,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/mamul"
+    },
+    {
+      "slug": "mana",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 2,
+      "contentSha256": "fb15a6f092fb056cbb2860f9bc00ecb4528eabc58c195b33ceb327af5254391f",
+      "updatedAt": "2026-12-13T01:25:08.452Z",
       "title": {
         "ko": "마나와 단일 에너지 원리",
         "en": "Mana"
@@ -4886,9 +5292,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "74012dece695674fe682f0e2e3e974fd952b801e0e687aabdba9010322ac1d22",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "311899b5a563cd47a50461fc4730879a05f07ee2ddea099af82ebb6351b88f4f",
+      "updatedAt": "2026-12-13T01:25:08.608Z",
       "title": {
         "ko": "마나 셀",
         "en": "Mana Cell"
@@ -4957,8 +5363,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 38.9,
-        "lon": -84.2,
+        "lat": 37.2,
+        "lon": -86.8,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -5055,9 +5461,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "63e4041f9624e9d8e8ab3bf6549b3128e05e2f7fdf8cbc71c2ddf724bf897125",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "e0849336f144baacef3981fff7727aec63be2a3190bc9e8593a8810e54a025ff",
+      "updatedAt": "2026-12-13T01:25:08.785Z",
       "title": {
         "ko": "인어 (연안 해인)",
         "en": "Mermaid (Coastal Sea-Folk)"
@@ -5213,9 +5619,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "3cb91c24e32e2dc4c66edf27459a863007368c691db1e82fde24328c8bb87324",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "9dcb0d1f5781e34ac4d585831cd802b58669495019c308075554479feccf80ba",
+      "updatedAt": "2026-12-13T01:25:08.792Z",
       "title": {
         "ko": "안개버들",
         "en": "Mistwillow"
@@ -5257,9 +5663,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "3d1cfbb22666c13d26c329b80f92acc6c54133d0d09ea6e06d65141230d743b4",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "0c19615fcba1524ab4ab3cf9e8d18e94303e88f36876df3c21ff40c174fe2fb0",
+      "updatedAt": "2026-12-13T01:25:08.631Z",
       "title": {
         "ko": "안개버들 완충림",
         "en": "Mistwillow Buffer"
@@ -5273,8 +5679,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 42.2,
-        "lon": -91.2,
+        "lat": 41.8,
+        "lon": -93.6,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -5351,9 +5757,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "df88fa00021da79dd20efd11c8acfcbf0b186c576a286adf92ae08da90c7e17c",
-      "updatedAt": "2026-12-11T05:26:02.930Z",
+      "currentRevision": 3,
+      "contentSha256": "7c1c4b7af4fce051297a0711a67a1973244d06b56e6f34f854960d830b2f7e5f",
+      "updatedAt": "2026-12-13T07:33:17.393Z",
       "title": {
         "ko": "다종족 법·치안과 4층 수직 관할권",
         "en": "Multi-Species Law, Policing & 4-Layer Vertical Jurisdiction"
@@ -5389,9 +5795,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "fd5ae9e87f27785d832ac9b761ba1c8fe05aeda3385cb421d7c35a6f62239156",
-      "updatedAt": "2026-12-07T15:15:47.758Z",
+      "currentRevision": 3,
+      "contentSha256": "4f7a0216cc6ea42a09df6c10059ec1e720cefa9e433b6392f06ceda53078f019",
+      "updatedAt": "2026-12-13T01:25:08.937Z",
       "title": {
         "ko": "다종족 교역·화폐와 감각 계량 표준",
         "en": "Multi-Species Trade, Currency & Sensory Metrology Standards"
@@ -5442,8 +5848,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 35,
-        "lon": -92,
+        "lat": 33.5,
+        "lon": -94.1,
         "layer": "subterranean",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -5522,6 +5928,50 @@
       "url": "https://wiki.akashalibrary.com/w/mycelian"
     },
     {
+      "slug": "naruel",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 3,
+      "contentSha256": "0647c5aaefac0222713bd3a5b62722f0d32ff72115383b9e138ea40870a31e37",
+      "updatedAt": "2026-12-13T07:33:17.065Z",
+      "title": {
+        "ko": "나루엘",
+        "en": "Naruel"
+      },
+      "summary": {
+        "ko": "남해안 항구들이 모인 무역 왕국. 약 1,400년 전 나루 도시들이 묶여 왕국이 되었고, 항구 상인 조합이 커져 제4기 후기(약 300년 전)에 빚진 왕가를 바꾸고 새 왕을 세웠다.",
+        "en": "A trading kingdom of southern harbors. The harbor towns bound themselves into a kingdom about 1,400 years ago; its merchant guilds grew rich, and in Late Era 4 (about 300 years ago) they replaced an indebted royal house and set up a new king."
+      },
+      "aliases": [
+        "Naruel",
+        "나루엘 왕국"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 25.3,
+        "lon": -71.6,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-4"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/naruel"
+    },
+    {
       "slug": "oath-and-pact",
       "category": "lore",
       "categoryLabel": {
@@ -5530,9 +5980,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "ff354a749615de8644a66c0f46a0b97ae208b900bb782f1c6ea54b1f02a79b0b",
-      "updatedAt": "2026-12-11T05:26:02.954Z",
+      "currentRevision": 3,
+      "contentSha256": "c5216d4c5e3b994fc7a820ad9c19d2414d1ac68b94d52b9de24e719740f1714d",
+      "updatedAt": "2026-12-13T01:25:08.484Z",
       "title": {
         "ko": "서약과 계약의 에테르 각인",
         "en": "Ether Engraving of Oaths & Pacts"
@@ -5568,9 +6018,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "ded4df521e911b5ed6981c3595a3ebcb51bbfb76449cb8f58734c76b21e107f8",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "11ce07b1755c1563e4e1d8fa5fc7b38a59a3629d96bfee86fe8ce9cb8c81a313",
+      "updatedAt": "2026-12-13T01:25:08.814Z",
       "title": {
         "ko": "서약비 화강암",
         "en": "Oathstone Granite"
@@ -5612,6 +6062,50 @@
       "url": "https://wiki.akashalibrary.com/w/oathstone-granite"
     },
     {
+      "slug": "ogre",
+      "category": "ecology",
+      "categoryLabel": {
+        "ko": "생태 생물",
+        "en": "Ecology & Creatures"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 2,
+      "contentSha256": "e99809abc4b56e42483468dc7795081ba8c4fb40f9cdc576e8303bec76c7d16c",
+      "updatedAt": "2026-12-13T01:25:08.601Z",
+      "title": {
+        "ko": "오거",
+        "en": "Ogre"
+      },
+      "summary": {
+        "ko": "큰 유인원 계열 짐승이 마나 근육 보강을 얻어 키 3~4 m로 커진 비지성 대형 포식 마수. 초원 가장자리와 숲 경계에 홀로 산다.",
+        "en": "A non-sapient large predatory beast, 3–4 m tall, descended from a great-ape lineage that gained mana-reinforced muscle. It lives alone along steppe margins and forest edges."
+      },
+      "aliases": [
+        "Ogre",
+        "거인의 짐승"
+      ],
+      "facets": {
+        "adaptation_tier": {
+          "ko": "고변동·응축 마수",
+          "en": "High-Flux · Condensed Mana Beast"
+        },
+        "habitat": {
+          "ko": "초원·숲 경계",
+          "en": "Steppe · Forest Edge"
+        }
+      },
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 3,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/ogre"
+    },
+    {
       "slug": "orc",
       "category": "race",
       "categoryLabel": {
@@ -5620,9 +6114,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "be0a2d8dc87c6729d34d3303a8f413771d737520c7d9a8ed2551a4f5d8e39839",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 3,
+      "contentSha256": "fa2e879066b9a19edd53bfb609cf772c614cb1cc39395fe07a579dc4369ea249",
+      "updatedAt": "2026-12-13T01:25:08.528Z",
       "title": {
         "ko": "오크",
         "en": "Orc"
@@ -5668,8 +6162,8 @@
         "captionKo": "오크 적흔 고원 붉은 암반 취락과 방열·냉각 정자 개념도 (AI 보조 개념 삽화)"
       },
       "perspectives": {
-        "truth": 1,
-        "belief": 0,
+        "truth": 2,
+        "belief": 1,
         "open": 0
       },
       "openQuestionCount": 0,
@@ -5684,16 +6178,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "072421906cb5ab528ec88c7ef43a176bc00fce5e1e6838ab87a73c113a9462bc",
-      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "currentRevision": 3,
+      "contentSha256": "ae56ebc40fbb9b10d8e6fd3756b03e1e079f2fad9f72ef21cb1a4a35057aea6c",
+      "updatedAt": "2026-12-13T07:33:17.377Z",
       "title": {
         "ko": "외해 표지·조난 구조 협약",
         "en": "Outer-Horizon Beacon & Rescue Charter"
       },
       "summary": {
-        "ko": "중앙대륙 너머 극지·여명축·황혼축·남반구 외해에 설치된 무인 표지탑과 비상 보급소의 중립 보전, 조난자 무차별 구조, 미탐사 연안 불간섭 원칙을 규정한 제5기 원양 다종족 협약.",
-        "en": "An Era 5 multi-species oceanic treaty guaranteeing neutral access to planetary boundary beacons and emergency caches across the Poles, Dawn/Dusk Meridians, and Southern Hemisphere while forbidding unilateral inland claims on uncharted continents."
+        "ko": "중앙대륙 너머 극지·여명축·황혼축·남반구 외해에 설치된 무인 표지탑과 비상 보급소의 중립 보전, 조난자 무차별 구조, 미탐사 연안 불간섭 원칙을 규정한 제4기 후기 원양 다종족 협약.",
+        "en": "A Late Era 4 multi-species oceanic treaty guaranteeing neutral access to planetary boundary beacons and emergency caches across the Poles, Dawn/Dusk Meridians, and Southern Hemisphere while forbidding unilateral inland claims on uncharted continents."
       },
       "aliases": [
         "외해 표지 협약",
@@ -5719,16 +6213,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "641ee6728d7c17666ad24725f18a4162fc218eceade3d7e0a449489e889d6693",
-      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "currentRevision": 3,
+      "contentSha256": "308eaab60561c2a5a44b3d066ec13ec4ddc67153eb662a3612d2a171c6e48623",
+      "updatedAt": "2026-12-13T01:25:09.124Z",
       "title": {
         "ko": "서류 외해 산호 환초",
         "en": "Outer Retrograde Coral Atoll"
       },
       "summary": {
-        "ko": "남위 16.5°·서류 138.0°W 남서 외해 역류 와류대에 떠 있는 석회질 산호 환초 정박지. 황혼 해구에서 서류 반구 중앙대륙으로 귀환하는 원양 항해선이 역류 와류를 이용해 식수와 돛을 정비하는 중계 닻터다.",
-        "en": "A calcareous coral atoll anchorage in the southwestern Retrograde Ocean at 16.5°S, 138.0°W, serving as the mid-ocean freshwater and sail-refit stepping stone for ships returning from the 180° Dusk Trench toward the Central Continent."
+        "ko": "남위 12.6°·서류 140.2°W 남서 외해 역류 와류대에 떠 있는 석회질 산호 환초 정박지. 황혼 해구에서 서류 반구 중앙대륙으로 귀환하는 원양 항해선이 역류 와류를 이용해 식수와 돛을 정비하는 중계 닻터다.",
+        "en": "A calcareous coral atoll anchorage in the southwestern Retrograde Ocean at 12.6°S, 140.2°W, serving as the mid-ocean freshwater and sail-refit stepping stone for ships returning from the 180° Dusk Trench toward the Central Continent."
       },
       "aliases": [
         "서류 산호 환초",
@@ -5736,8 +6230,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": -16.5,
-        "lon": -138,
+        "lat": -12.6,
+        "lon": -140.2,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -5824,16 +6318,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "6807a507111cb6fa8f9dd121c11010090ce494eb25f98b63a174d749fed9d460",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 2,
+      "contentSha256": "a60e521a1b84ba6bed64dbd2be5d20a1b6f63373d2108f80794b28fc3517745b",
+      "updatedAt": "2026-12-13T07:33:17.359Z",
       "title": {
         "ko": "극지 환류 공명 나침반",
         "en": "Polar Reflux Resonance Compass"
       },
       "summary": {
         "ko": "영맥 공명석 바늘과 정제 은합금·심연 차폐암 짐벌 감쇠기를 결합해 북위 70° 극지 환류 띠에서도 상·하류 영맥 방위를 보정해 주는 정밀 항법 장치.",
-        "en": "A precision Era 5 navigation instrument pairing a Leyline Resonance Stone needle with a Refined Silver Alloy gimbal and Abyss Wardstone baffle ring to compensate for 70°N–85°N polar reflux swirl."
+        "en": "A precision Late Era 4 navigation instrument pairing a Leyline Resonance Stone needle with a Refined Silver Alloy gimbal and Abyss Wardstone baffle ring to compensate for 70°N–85°N polar reflux swirl."
       },
       "aliases": [
         "극지 공명 나침반",
@@ -5928,16 +6422,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "50bdf41ff6a3a6196166c20889b8c7c6c0694f10c47943c3f66fe200141fb558",
-      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "currentRevision": 2,
+      "contentSha256": "6ca6778953fbfc739b555e68d76cdf5dc21d75299809c36e60db33956b67932f",
+      "updatedAt": "2026-12-12T02:23:11.059Z",
       "title": {
         "ko": "동류 순풍 열도 전초",
         "en": "Prograde Gale Archipelago Outpost"
       },
       "summary": {
-        "ko": "북위 34.2°·동류 54.0°E 동류 반구 순풍 해역 외곽 현무암 군도에 세워진 계절형 방풍 기항 초소. 여명축을 넘어 동쪽으로 향하는 고속 영맥 편류와 편서 강풍을 처음 실측한 전초다.",
-        "en": "A seasonal windbreak anchorage established on volcanic basalt islets at 34.2°N, 54.0°E in the Prograde East Hemisphere—the first surveyed outpost measuring the high-speed combined planetary rotation and eastward leyline current beyond the Dawn Meridian."
+        "ko": "북위 30.8°·동류 59.5°E 동류 반구 순풍 해역 외곽 현무암 군도에 세워진 계절형 방풍 기항 초소. 여명축을 넘어 동쪽으로 향하는 고속 영맥 편류와 편서 강풍을 처음 실측한 전초다.",
+        "en": "A seasonal windbreak anchorage established on volcanic basalt islets at 30.8°N, 59.5°E in the Prograde East Hemisphere—the first surveyed outpost measuring the high-speed combined planetary rotation and eastward leyline current beyond the Dawn Meridian."
       },
       "aliases": [
         "동류 열도 전초",
@@ -5945,8 +6439,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 34.2,
-        "lon": 54,
+        "lat": 30.8,
+        "lon": 59.5,
         "layer": "surface",
         "zoneId": "prograde-east-stream",
         "hemisphere": "prograde-east",
@@ -6017,26 +6511,28 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "038c4a3d9e8ecf39487ca8e261de4080c7662c6f69545d15639efe3ec4691f6f",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 3,
+      "contentSha256": "1e57ed6c8397c94a65565810099f0cdcaae30a71455c517caf4879faaf6b9c99",
+      "updatedAt": "2026-12-13T01:25:08.677Z",
       "title": {
-        "ko": "적흔 고원·붉은터",
-        "en": "Red-Scar Plateau · Redstead"
+        "ko": "적흔 고원·부르텐",
+        "en": "Red-Scar Plateau · Burten"
       },
       "summary": {
         "ko": "고변동 마나가 뿜어지는 적색 암반 고원. 마족 정착촌, 오크 목축 공동체, 묘인 길잡이가 공존한다.",
         "en": "A crimson bedrock plateau venting high-variance Mana, where Demonkin settlements, Orc pastoral communities, and feline Beastkin guides coexist."
       },
       "aliases": [
-        "붉은터",
+        "부르텐",
         "적흔 고원",
-        "Red-Scar Plateau"
+        "Red-Scar Plateau",
+        "적흔 고원·붉은터",
+        "붉은터"
       ],
       "facets": {},
       "geo": {
-        "lat": 31.2,
-        "lon": -69.5,
+        "lat": 25.6,
+        "lon": -85.7,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -6046,7 +6542,7 @@
       },
       "coverImage": null,
       "perspectives": {
-        "truth": 0,
+        "truth": 1,
         "belief": 1,
         "open": 0
       },
@@ -6114,9 +6610,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "6d74e1d8c44ae33b4d19fd30552942f079c4dfe97906f9dd305ae292bd8f1507",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "33556612f53abde4a28e3c1a98d4dd85b8292caccfbb4839e5dd84fdc5954049",
+      "updatedAt": "2026-12-13T01:25:08.469Z",
       "title": {
         "ko": "자원의 비대체성과 세 가지 시간",
         "en": "Resource Non-Substitutability & the Three Times"
@@ -6149,9 +6645,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "3a7e7c5a2b1ad6229ca99fb06be7901cf94701fa29d0260d369f0eed9c7d8170",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "55d599652d6ed7c9109feff267cdb6c967bf78360e67bb0399d57513483c57a0",
+      "updatedAt": "2026-12-13T01:25:08.646Z",
       "title": {
         "ko": "갈라진 폐광과 절벽",
         "en": "Rift-Scarred Mines & Cliffs"
@@ -6166,7 +6662,7 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 37.6,
+        "lat": 37.1,
         "lon": -78.6,
         "layer": "subterranean",
         "zoneId": "retrograde-west-stream",
@@ -6311,18 +6807,21 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "e5688a3352cd7456be6a1827df281cf376dd05d63102724acb98e73f9db4c14c",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 3,
+      "contentSha256": "e382c8cc0815f66975cc449c6a15329f8fc26c93d4dff00567715cfdcc4e0732",
+      "updatedAt": "2026-12-13T07:33:17.287Z",
       "title": {
-        "ko": "이음터 수계 분배 협약 체결",
-        "en": "Founding of the Seamstead Watershed Accord"
+        "ko": "이운 수계 분배 협약 체결",
+        "en": "Founding of the Iun Watershed Accord"
       },
       "summary": {
-        "ko": "제4기 초기 대단층 파열의 여파를 수습하며 인간·드워프·하이엘프 공동체가 이음터 합류점에 중립 계량 수문과 충전탑 운영 규약을 세운 역사적 사건.",
-        "en": "The early Era 4 milestone in which Human, Dwarven, and High Elven delegates established neutral metering sluices and shared pumping-tower quotas at the Seamstead confluence after the Great Fault Rupture."
+        "ko": "제4기 중기(약 1,600년 전) 인간·드워프·하이엘프 공동체가 이운 합류점에 중립 계량 수문과 충전탑 운영 규약을 세운 역사적 사건.",
+        "en": "The Middle Era 4 milestone (about 1,600 years ago) in which Human, Dwarven, and High Elven delegates established neutral metering sluices and shared pumping-tower quotas at the Iun confluence."
       },
       "aliases": [
+        "이운 수계 협약",
+        "이운 협약 체결",
+        "이음터 수계 분배 협약 체결",
         "이음터 수계 협약",
         "이음터 협약 체결"
       ],
@@ -6346,25 +6845,28 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "84c1600ca939446d4a36da8536d1ca6396a5dfb9b2fb27e52f7ef34164dfcbdb",
-      "updatedAt": "2026-12-11T05:26:02.965Z",
+      "currentRevision": 4,
+      "contentSha256": "e7ec5df9d3038bf0bea5e532d318e5d174c70e31919ec2cf426c4198be55d2a3",
+      "updatedAt": "2026-12-13T07:33:17.003Z",
       "title": {
-        "ko": "이음터",
-        "en": "Seamstead"
+        "ko": "이운",
+        "en": "Iun"
       },
       "summary": {
-        "ko": "강 본류와 암반 단층이 만나는 약 1,200명 규모의 복합 정착지. 이음 양수·충전탑을 중심으로 돌아간다.",
-        "en": "Multi-species junction town (~1,200 residents) built around the Seam Pumping & Charging Tower where river mainstems meet bedrock faults."
+        "ko": "강 본류와 암반 단층이 만나는 약 1,200명 규모의 복합 정착지. 이운 양수·충전탑을 중심으로 돌아간다.",
+        "en": "Multi-species junction town (~1,200 residents) built around the Iun Pumping & Charging Tower where river mainstems meet bedrock faults."
       },
       "aliases": [
-        "Seamstead",
-        "이음 양수·충전탑"
+        "Iun",
+        "이운 양수·충전탑",
+        "이음 양수·충전탑",
+        "이음터",
+        "Seamstead"
       ],
       "facets": {},
       "geo": {
-        "lat": 40.2,
-        "lon": -81,
+        "lat": 40.9,
+        "lon": -81.7,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -6467,9 +6969,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "fe67e6569023b9ce40f615116b5481eef0ce251f13a86fd6956bb39fa4ddaa5f",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "81fa2958638a8cebd555d2991f53babb289da4511eb366c5ed5cf7dc1d74adf2",
+      "updatedAt": "2026-12-12T08:19:55.905Z",
       "title": {
         "ko": "7대 집착 상위 악마 군주",
         "en": "Seven Obsession Arch-Demon Lords"
@@ -6495,7 +6997,7 @@
       "geo": null,
       "coverImage": null,
       "perspectives": {
-        "truth": 1,
+        "truth": 2,
         "belief": 1,
         "open": 0
       },
@@ -6563,16 +7065,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "bd2351b15d84b51a1cadf8dcb5bae7c500defc9e93e5cb670d666972e84abdef",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 3,
+      "contentSha256": "2bd5cd3a4ba3cbf81ca1b1b9ae23ac77564e74c3b3ed3bceaa2c3bae41517ad0",
+      "updatedAt": "2026-12-13T07:33:16.989Z",
       "title": {
         "ko": "은빛 숲",
         "en": "Silver Forest"
       },
       "summary": {
-        "ko": "서북부 고밀도 완만 식생 영맥이 펼쳐진 엘프·하이엘프의 대표 거주 권역.",
-        "en": "Northwestern retrograde canopy watershed where deep root-veins filter raw mountain Mana into calm, silvery mist—ancestral cradle of the Elves."
+        "ko": "서북부 해안의 고르고 맑은 식생 영맥 권역. 바다 건너 환상 대륙에서 온 하이엘프가 제1기에 세운 중앙대륙 전초다.",
+        "en": "Northwestern coastal canopy watershed of even, lucid flow—the Central Continent outpost founded in Era 1 by High Elves from the Ring Continent across the sea."
       },
       "aliases": [
         "Silver Forest",
@@ -6581,7 +7083,7 @@
       "facets": {},
       "geo": {
         "lat": 46.5,
-        "lon": -98,
+        "lon": -102.2,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -6612,9 +7114,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "828fc7c2660d3f8e70645924d7a9cb02a726f74932e78cdb737359f703ab0d91",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 4,
+      "contentSha256": "2932410edc7e27d53d284714c2e7827c68cbcf68e6ca1dd251bf540ad7ed1583",
+      "updatedAt": "2026-12-13T07:33:17.316Z",
       "title": {
         "ko": "상층 기류 계류 관측정",
         "en": "Upper-Current Tethered Watchstation"
@@ -6630,8 +7132,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 43.6,
-        "lon": -85.5,
+        "lat": 46,
+        "lon": -84,
         "layer": "sky",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -6657,16 +7159,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "9fa690ec96d16f2bafdf3d14281a0a5c34ec77b8ca1fa052bf8bea56c6983c04",
-      "updatedAt": "2026-12-07T10:06:26.179Z",
+      "currentRevision": 2,
+      "contentSha256": "a37fd0793a5bebef9d73bac4df4707da3dd9565e6ed48aea1c768ae9f7616135",
+      "updatedAt": "2026-12-12T02:23:11.087Z",
       "title": {
         "ko": "남극 침묵 빙원 표지석",
         "en": "South Silent Ice Cairn"
       },
       "summary": {
-        "ko": "남위 73.5°·동류 118.0°E 남극 침묵의 빙원 외곽 해안 빙붕 끝에 세워진 화강암·차폐암 표지석. 북극 극광 빙해와 대칭되는 남극 70°S~85°S 환류 고리의 결빙 한계와 무풍 침강 경계를 표시한다.",
-        "en": "A stacked Oathstone Granite and Abyss Wardstone boundary beacon erected on exposed coastal bedrock at 73.5°S, 118.0°E along the rim of the South Polar Silent Ice Sheet, marking the southern twin of the 70°–85° Polar Reflux Ring."
+        "ko": "남위 74.0°·동류 150.0°E 남극 침묵의 빙원 외곽 해안 빙붕 끝에 세워진 화강암·차폐암 표지석. 북극 극광 빙해와 대칭되는 남극 70°S~85°S 환류 고리의 결빙 한계와 무풍 침강 경계를 표시한다.",
+        "en": "A stacked Oathstone Granite and Abyss Wardstone boundary beacon erected on exposed coastal bedrock at 74.0°S, 150.0°E along the rim of the South Polar Silent Ice Sheet, marking the southern twin of the 70°–85° Polar Reflux Ring."
       },
       "aliases": [
         "남극 빙원 표지석",
@@ -6674,8 +7176,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": -73.5,
-        "lon": 118,
+        "lat": -74,
+        "lon": 150,
         "layer": "surface",
         "zoneId": "south-silent-ice-sheet",
         "hemisphere": "prograde-east",
@@ -6701,9 +7203,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "d0d7a0a17a3f76660e0f2ff80044d83bfd346059df0f00915b9c840a66495836",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "8caca724cde436dae60164d26f95ef109e09313fe0a85776152efdebabcc61f4",
+      "updatedAt": "2026-12-13T01:25:08.835Z",
       "title": {
         "ko": "4대 특수 구역과 고대 유적 물리 규칙",
         "en": "Four Special Zones & Ancient Ruin Physics"
@@ -6737,16 +7239,16 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "4924164517bea3adea0850f10f75d3b7173e87eade035b13ee69a0d24ba1a771",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 2,
+      "contentSha256": "7ad02dc9e40e5b7def5c0597b9a6c3806334d2103c171ee1ead5ba1ba6e2c6f3",
+      "updatedAt": "2026-12-13T07:33:17.294Z",
       "title": {
         "ko": "고대 마나 첨탑 재가동 공의회 논쟁",
         "en": "Conclave Debate on Ancient Mana Spire Reactivation"
       },
       "summary": {
-        "ko": "제5기 간조기 격화 속에 은빛 숲 외곽 고대 마나 첨탑의 저출력 완충부만 부분 복원할지, 영구 봉인을 유지할지를 두고 5대 학파와 엘프 양 분파가 맞선 공의회 논쟁.",
-        "en": "The Era 5 joint conclave pitting the Five Magic Schools and both Elven branches over whether to restore only the low-output buffer core of Silver Forest’s Ancient Mana Spire or keep it permanently sealed."
+        "ko": "최근 간조기 격화 속에 은빛 숲 외곽 고대 마나 첨탑의 저출력 완충부만 부분 복원할지, 영구 봉인을 유지할지를 두고 5대 학파와 엘프 양 분파가 맞선 공의회 논쟁.",
+        "en": "The recent joint conclave pitting the Five Magic Schools and both Elven branches over whether to restore only the low-output buffer core of Silver Forest’s Ancient Mana Spire or keep it permanently sealed."
       },
       "aliases": [
         "첨탑 재가동 공의회",
@@ -6979,9 +7481,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "1bf1f1d2f9d3d1e47a26a845a01e76bf49bbf93bfa8c26e6717f051537044146",
-      "updatedAt": "2026-12-06T10:18:31.953Z",
+      "currentRevision": 4,
+      "contentSha256": "95b0dd37f62499273e7f487935a0d1aee2ca68c7f436ec9da96cf7f8c9c74966",
+      "updatedAt": "2026-12-13T07:33:17.332Z",
       "title": {
         "ko": "침몰 석조 아치 해구",
         "en": "Sunken Stone-Arch Trench"
@@ -6996,8 +7498,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 24.8,
-        "lon": -73.8,
+        "lat": 22.3,
+        "lon": -72.7,
         "layer": "abyssal",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -7015,6 +7517,54 @@
       "url": "https://wiki.akashalibrary.com/w/sunken-arch-trench"
     },
     {
+      "slug": "temarn",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 4,
+      "contentSha256": "9e01655d633180b1459c3aff395e9f0b0cfcf8b46658758151625379c8bff8d9",
+      "updatedAt": "2026-12-13T07:33:17.041Z",
+      "title": {
+        "ko": "테마른",
+        "en": "Temarn"
+      },
+      "summary": {
+        "ko": "북동 대유역의 곡창 왕국. 제3기 대단층 파열 때 남쪽에서 올라온 피난민을 뿌리로 약 3,800년 전 섰고, 지금은 북쪽 툰드라를 지키는 중앙대륙의 방패다. 동쪽 끝 반도에 봉신령 오르텐을 둔다.",
+        "en": "The granary kingdom of the great northeastern basin. Rooted in refugees who fled north during the Era 3 Great Fault Rupture and founded about 3,800 years ago, it is now the shield of the Central Continent against the northern tundra. It holds the vassal march of Orten on the far-eastern peninsula."
+      },
+      "aliases": [
+        "Temarn",
+        "테마른 왕국",
+        "오르텐",
+        "Orten",
+        "세물",
+        "Semul"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 48.3,
+        "lon": -66.5,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-3"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 3,
+        "belief": 1,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/temarn"
+    },
+    {
       "slug": "thin-seam-merchant-pact",
       "category": "relation",
       "categoryLabel": {
@@ -7023,9 +7573,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "f7298f4b6fdb8740ee1a39a34e7f624b2433f013359968decefbb8e8d349c172",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "380f3495d7e995beee6b824915b88a5454c5684200a50b47549964319bd7828d",
+      "updatedAt": "2026-12-13T01:25:08.753Z",
       "title": {
         "ko": "갈라진 균열 틈 상인 계약",
         "en": "Thin-Seam Rift Merchant Pact"
@@ -7057,9 +7607,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "a89f3880e30e05168030a29703bf33c4c5779bcbb5399680282629b6dbff9997",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "0bb5621de7f26346766980c07ab0717b0bdaac130e373ca4ff2f1396b24b7244",
+      "updatedAt": "2026-12-13T01:25:08.692Z",
       "title": {
         "ko": "갈라진 균열 틈",
         "en": "Thin-Seam Rift"
@@ -7074,8 +7624,8 @@
       ],
       "facets": {},
       "geo": {
-        "lat": 29.5,
-        "lon": -66.8,
+        "lat": 27.3,
+        "lon": -83,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -7106,25 +7656,27 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "3533153cd211e5af8b4fa7aeadc7b7b794563eaae526dc2c3a518d027feee387",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "5f03d67cf432691e3c1f3a224f9dcc91303f02bcd7c1a0cb4f9aa594cd052179",
+      "updatedAt": "2026-12-13T01:25:08.842Z",
       "title": {
-        "ko": "조간대 반수몰 나루",
-        "en": "Tidal Exchange Port"
+        "ko": "개온",
+        "en": "Gaeon"
       },
       "summary": {
         "ko": "만조에는 해수 항로가, 간조에는 석조 방파제가 열려 육상 문명과 용궁·해인족이 교역하는 연안 이중 기압 관문.",
-        "en": "A coastal dual-pressure gateway where seawater channels open at high tide and stone breakwaters emerge at low tide, linking surface civilizations with Dragon Palace and Sea-Folk."
+        "en": "A coastal dual-pressure gateway where seawater channels open at high tide and stone breakwaters emerge at low tide, linking surface civilizations with Yonggung and Sea-Folk."
       },
       "aliases": [
-        "조간대 나루",
-        "반수몰 나루"
+        "개온",
+        "반수몰 나루",
+        "조간대 반수몰 나루",
+        "조간대 나루"
       ],
       "facets": {},
       "geo": {
-        "lat": 28.7,
-        "lon": -75.6,
+        "lat": 25.5,
+        "lon": -73.8,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -7150,15 +7702,15 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "f0fa28a9db739ca5ee11a4563be9c8c904965df587d13c6662d6e942dd7309f5",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "d1447632845a1a3ad60fe8f23c961bb487aa5987345de5f30310aa24e5e44569",
+      "updatedAt": "2026-12-13T01:25:08.980Z",
       "title": {
         "ko": "조간대 이중 기압·감압 교역 헌장",
         "en": "Tidal Dual-Pressure & Decompression Trade Charter"
       },
       "summary": {
-        "ko": "용왕·해인족과 육상 파발 연합·거인족 석조 길드가 조간대 나루의 감압 안전, 산호 완충초 보전, 감각 계량 표준을 묶은 해양 헌장.",
+        "ko": "용왕·해인족과 육상 파발 연합·거인족 석조 길드가 개온의 감압 안전, 산호 완충초 보전, 감각 계량 표준을 묶은 해양 헌장.",
         "en": "A maritime charter uniting the Dragon King, Sea-Folk, Overland Relay Union, and Giant Masonry Guild around port decompression safety, Coral Buffer Reef conservation, and sensory gauging standards."
       },
       "aliases": [
@@ -7177,6 +7729,49 @@
       "url": "https://wiki.akashalibrary.com/w/tidal-pressure-charter"
     },
     {
+      "slug": "troll",
+      "category": "ecology",
+      "categoryLabel": {
+        "ko": "생태 생물",
+        "en": "Ecology & Creatures"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "267f26c3b1d9a72d573096d497382a5ea0e219804947de93570252e161c17622",
+      "updatedAt": "2026-12-12T12:45:17.776Z",
+      "title": {
+        "ko": "트롤",
+        "en": "Troll"
+      },
+      "summary": {
+        "ko": "춥고 습한 북부 숲과 산기슭 동굴에 사는 비지성 응축 마수. 마나로 상처를 빠르게 메우지만, 겨울에는 피부가 바위처럼 굳은 채 잠든다.",
+        "en": "A non-sapient condensed mana beast of the caves of the cold, wet northern forests and foothills. It mends wounds swiftly with mana, but in winter it sleeps with its skin hardened like stone."
+      },
+      "aliases": [
+        "Troll"
+      ],
+      "facets": {
+        "adaptation_tier": {
+          "ko": "고변동·응축 마수",
+          "en": "High-Flux · Condensed Mana Beast"
+        },
+        "habitat": {
+          "ko": "지하·폐광",
+          "en": "Subterranean · Abandoned Mines"
+        }
+      },
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/troll"
+    },
+    {
       "slug": "undead",
       "category": "race",
       "categoryLabel": {
@@ -7185,9 +7780,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "84d6e6b21e761abcfddd2a37b7cbfaef6ebee523bfaeeabaa9082f8dbeacf464",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "18064c35b243023507228a11f5518c3d66c9e1c3acb9fa8e00e42306b62266af",
+      "updatedAt": "2026-12-12T08:19:55.892Z",
       "title": {
         "ko": "언데드",
         "en": "Undead"
@@ -7341,24 +7936,30 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "e74aa46b1faf779590fe253bbb9ebf4bb1a1acbb91b9661ea4dc294d323ceea0",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 5,
+      "contentSha256": "787203a4b486ba32f09ffe51acb5f70209e0ae3dce3a5d4d342b2d8ba320866c",
+      "updatedAt": "2026-12-13T07:33:17.010Z",
       "title": {
-        "ko": "흰돌 나루",
-        "en": "Whitestone Crossing"
+        "ko": "힌돌",
+        "en": "Hindol"
       },
       "summary": {
-        "ko": "이음터 상단과 붉은터 주민이 맞바꾸는 경계 교역소. 옛 신의 서약비가 서 있다.",
-        "en": "A frontier trading post where Seamstead caravans and Redstead residents exchange goods, anchored by an ancient divine Oath Stele."
+        "ko": "이운 상단과 부르텐 주민이 맞바꾸는 경계 교역소. 옛 신의 서약비가 서 있다.",
+        "en": "A frontier trading post where Iun caravans and Burten residents exchange goods, anchored by an ancient divine Oath Stele."
       },
       "aliases": [
-        "Whitestone Crossing"
+        "Hindol",
+        "힌돌 자유도시",
+        "힌돌 자유도시 연맹",
+        "흰돌 나루",
+        "Whitestone Crossing",
+        "흰돌 나루 자유도시",
+        "흰돌 나루 자유도시 연맹"
       ],
       "facets": {},
       "geo": {
-        "lat": 34.1,
-        "lon": -76.4,
+        "lat": 33.1,
+        "lon": -76.1,
         "layer": "surface",
         "zoneId": "retrograde-west-stream",
         "hemisphere": "retrograde-west",
@@ -7369,7 +7970,7 @@
       "coverImage": null,
       "perspectives": {
         "truth": 1,
-        "belief": 0,
+        "belief": 1,
         "open": 0
       },
       "openQuestionCount": 0,
@@ -7384,19 +7985,20 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "22ffe193088f8d62df9504b53d8b82caf75d3a6047940a87cb4da0c142070a92",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "68b064b6b41d64207cc6c75f9233615acfb0de0bd27cd6dfa8a159ca6dc106b8",
+      "updatedAt": "2026-12-13T01:25:08.748Z",
       "title": {
-        "ko": "흰돌 나루 경계 서약",
-        "en": "Whitestone Crossing Boundary Oath"
+        "ko": "힌돌 경계 서약",
+        "en": "Hindol Boundary Oath"
       },
       "summary": {
-        "ko": "과거 재난을 막기 위해 흰돌 나루 경계비에 각인된 고차 존재(신)의 지역 서약.",
-        "en": "A regional oath of a higher-plane entity (God) engraved into the Whitestone Crossing boundary stele to avert historic catastrophe."
+        "ko": "과거 재난을 막기 위해 힌돌 경계비에 각인된 고차 존재(신)의 지역 서약.",
+        "en": "A regional oath of a higher-plane entity (God) engraved into the Hindol boundary stele to avert historic catastrophe."
       },
       "aliases": [
-        "경계 서약비"
+        "경계 서약비",
+        "흰돌 나루 경계 서약"
       ],
       "facets": {},
       "geo": null,
@@ -7499,9 +8101,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "7567017350bf9567c41b3aa36ff7745373bc10d120ba6c0b82e5b09b16eaadb0",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "205f104f9e25ca5f30af2d7247ff57c3cf0599284a3112d966b9cf836a2c6422",
+      "updatedAt": "2026-12-13T01:25:08.595Z",
       "title": {
         "ko": "와이번",
         "en": "Wyvern"
@@ -9318,6 +9920,70 @@
       "source": "body"
     },
     {
+      "from": "aurun",
+      "to": "ashen-seam-basin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "aurun",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "aurun",
+      "to": "coastal-abyss-accord-chronicle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "aurun",
+      "to": "coastal-abyss-accord-chronicle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "aurun",
+      "to": "era-4-schools-guilds-accords",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "aurun",
+      "to": "era-4-schools-guilds-accords",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "aurun",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "aurun",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
       "from": "austral-tide-observatory",
       "to": "antipodal-tide-almanac",
       "relation": null,
@@ -9623,6 +10289,30 @@
     },
     {
       "from": "avian-folk",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "avian-folk",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "avian-folk",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "avian-folk",
       "to": "beastkin",
       "relation": "상위 종족",
       "relationEn": "Parent Species",
@@ -9639,7 +10329,31 @@
     },
     {
       "from": "avian-folk",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "avian-folk",
       "to": "civilization-habitat-combat",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "avian-folk",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "avian-folk",
+      "to": "giant",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -9886,6 +10600,78 @@
       "source": "body"
     },
     {
+      "from": "baren",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "baren",
+      "to": "crystal-deep-vein",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "baren",
+      "to": "crystal-deep-vein",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "baren",
+      "to": "deep-fault-deadzone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "baren",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "baren",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "baren",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "baren",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "baren",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "beastkin",
       "to": "avian-folk",
       "relation": "환경 분파",
@@ -9916,6 +10702,14 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "boundary-taxonomy-guardrails",
+      "to": "angel",
+      "relation": "종족 대조",
+      "relationEn": "Species Contrast",
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "boundary-taxonomy-guardrails",
@@ -9951,6 +10745,30 @@
     },
     {
       "from": "boundary-taxonomy-guardrails",
+      "to": "demon",
+      "relation": "경계 판별",
+      "relationEn": "Boundary Ruling",
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "boundary-taxonomy-guardrails",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "boundary-taxonomy-guardrails",
+      "to": "demonkin",
+      "relation": "종족 대조",
+      "relationEn": "Species Contrast",
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "boundary-taxonomy-guardrails",
       "to": "dragon-king",
       "relation": null,
       "relationEn": null,
@@ -9967,6 +10785,22 @@
     },
     {
       "from": "boundary-taxonomy-guardrails",
+      "to": "fallen-angel",
+      "relation": "경계 판별",
+      "relationEn": "Boundary Ruling",
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "boundary-taxonomy-guardrails",
+      "to": "god",
+      "relation": "종족 대조",
+      "relationEn": "Species Contrast",
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "boundary-taxonomy-guardrails",
       "to": "graeae-order",
       "relation": "서약 결사",
       "relationEn": "Oath Order",
@@ -9976,6 +10810,14 @@
     {
       "from": "boundary-taxonomy-guardrails",
       "to": "life-healing-soul-boundaries",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "boundary-taxonomy-guardrails",
+      "to": "mamul",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -10422,6 +11264,422 @@
       "source": "infobox"
     },
     {
+      "from": "central-human-kingdoms",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "civilization-habitat-combat",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "crystal-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "demon-king",
+      "relation": "침공 경로",
+      "relationEn": "Invasion Route",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "demonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "dragonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "elvarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "elvarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "era-4-schools-guilds-accords",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "mermaid",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "minotaur",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "ogre",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "seam-accord-founding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "troll",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-landforms",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-landforms",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-landforms",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-landforms",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-landforms",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-landforms",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-landforms",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "cerberus",
       "to": "ecology-pollution-rules",
       "relation": "상위 규칙",
@@ -10640,6 +11898,14 @@
     {
       "from": "civilization-habitat-combat",
       "to": "centaur",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "civilization-habitat-combat",
+      "to": "central-human-kingdoms",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -11115,31 +12381,7 @@
       "relation": null,
       "relationEn": null,
       "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "arche-planetary-geography",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
       "source": "infobox"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "artisan-material-guilds",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "autumn-low-tide-crisis",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
     },
     {
       "from": "continental-chronology",
@@ -11159,7 +12401,7 @@
     },
     {
       "from": "continental-chronology",
-      "to": "coastal-abyss-accord-chronicle",
+      "to": "central-human-kingdoms",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -11167,15 +12409,7 @@
     },
     {
       "from": "continental-chronology",
-      "to": "dark-elf",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "dragon-palace",
+      "to": "demon-king",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -11231,38 +12465,6 @@
     },
     {
       "from": "continental-chronology",
-      "to": "first-aurora-strait-voyage",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "five-magic-schools",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "free-homunculus-coop",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "great-vent-surge-and-deadzone-trek",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
       "to": "great-vent-surge-and-deadzone-trek",
       "relation": null,
       "relationEn": null,
@@ -11271,39 +12473,7 @@
     },
     {
       "from": "continental-chronology",
-      "to": "high-elf",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "homunculus",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "machine-kin",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
       "to": "oathstone-granite",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "shadow-circuit",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -11319,15 +12489,7 @@
     },
     {
       "from": "continental-chronology",
-      "to": "spire-reactivation-conclave",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "continental-chronology",
-      "to": "thin-seam-rift",
+      "to": "spirit-fox-archive-circle",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -11732,6 +12894,22 @@
       "relationEn": null,
       "directional": false,
       "source": "body"
+    },
+    {
+      "from": "dark-elf",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dark-elf",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
     },
     {
       "from": "dark-elf",
@@ -12215,6 +13393,14 @@
     },
     {
       "from": "demon",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon",
       "to": "demonkin",
       "relation": "종족 대조",
       "relationEn": "Species Contrast",
@@ -12234,6 +13420,14 @@
       "to": "fallen-angel",
       "relation": "종족 대조",
       "relationEn": "Species Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "demon",
+      "to": "mamul",
+      "relation": "상위 분류",
+      "relationEn": "Parent Classification",
       "directional": false,
       "source": "infobox"
     },
@@ -12286,6 +13480,150 @@
       "source": "infobox"
     },
     {
+      "from": "demon-king",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "demon-king",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "demon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "demonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "demonkin",
+      "relation": "종족 대조",
+      "relationEn": "Species Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "demon-king",
+      "to": "dual-layers",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "elvarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "era-2-spires-and-ruins",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "era-5-crossed-tides",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "mamul",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "mamul",
+      "relation": "지휘 대상",
+      "relationEn": "Commanded Forces",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "demon-king",
+      "to": "seven-sins-demons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "seven-sins-demons",
+      "relation": "계약 상대",
+      "relationEn": "Pact Counterparty",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "demon-king",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "thin-seam-rift",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "demonkin",
       "to": "beastkin",
       "relation": null,
@@ -12306,6 +13644,38 @@
       "to": "demon",
       "relation": "종족 대조",
       "relationEn": "Species Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "demonkin",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demonkin",
+      "to": "demon-king",
+      "relation": "직위 대조",
+      "relationEn": "Office Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "demonkin",
+      "to": "mamul",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demonkin",
+      "to": "mamul",
+      "relation": "분류 대조",
+      "relationEn": "Classification Contrast",
       "directional": false,
       "source": "infobox"
     },
@@ -13367,6 +14737,22 @@
     },
     {
       "from": "elf",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elf",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "elf",
       "to": "canon-rulings-v6",
       "relation": null,
       "relationEn": null,
@@ -13396,6 +14782,38 @@
       "relationEn": "Environmental Branch",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "elf",
+      "to": "era-0-planar-binding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elf",
+      "to": "era-1-settlement-divergence",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elf",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elf",
+      "to": "era-5-crossed-tides",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "elf",
@@ -13439,6 +14857,14 @@
     },
     {
       "from": "elf",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elf",
       "to": "mana",
       "relation": null,
       "relationEn": null,
@@ -13455,14 +14881,78 @@
     },
     {
       "from": "elf",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elf",
+      "to": "silver-forest",
+      "relation": "거주지",
+      "relationEn": "Homeland",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "elvarn",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "elvarn",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elvarn",
+      "to": "era-1-settlement-divergence",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elvarn",
+      "to": "era-1-settlement-divergence",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "elvarn",
+      "to": "high-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "elvarn",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "elvarn",
       "to": "mistwillow-buffer",
-      "relation": "거주지",
-      "relationEn": "Homeland",
+      "relation": null,
+      "relationEn": null,
       "directional": false,
       "source": "infobox"
     },
     {
-      "from": "elf",
+      "from": "elvarn",
       "to": "silver-forest",
       "relation": null,
       "relationEn": null,
@@ -13470,12 +14960,20 @@
       "source": "body"
     },
     {
-      "from": "elf",
+      "from": "elvarn",
       "to": "silver-forest",
-      "relation": "거주지",
-      "relationEn": "Homeland",
+      "relation": null,
+      "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "elvarn",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "era-0-planar-binding",
@@ -13492,10 +14990,26 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "era-0-planar-binding",
+      "to": "ashen-seam-basin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "era-0-planar-binding",
       "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-0-planar-binding",
+      "to": "central-landforms",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -13508,6 +15022,14 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "era-0-planar-binding",
+      "to": "elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "era-0-planar-binding",
@@ -13564,6 +15086,14 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "era-0-planar-binding",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "era-0-planar-binding",
@@ -13663,6 +15193,14 @@
     },
     {
       "from": "era-1-settlement-divergence",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-1-settlement-divergence",
       "to": "canon-rulings-v6",
       "relation": null,
       "relationEn": null,
@@ -13712,6 +15250,14 @@
     {
       "from": "era-1-settlement-divergence",
       "to": "elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-1-settlement-divergence",
+      "to": "era-0-planar-binding",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -13870,6 +15416,14 @@
       "source": "body"
     },
     {
+      "from": "era-1-settlement-divergence",
+      "to": "yong",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "era-2-spires-and-ruins",
       "to": "ancient-mana-spire",
       "relation": null,
@@ -13884,6 +15438,14 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "era-2-spires-and-ruins",
+      "to": "angel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "era-2-spires-and-ruins",
@@ -13904,6 +15466,22 @@
     {
       "from": "era-2-spires-and-ruins",
       "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-2-spires-and-ruins",
+      "to": "demon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-2-spires-and-ruins",
+      "to": "demon-king",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -13952,6 +15530,22 @@
     {
       "from": "era-2-spires-and-ruins",
       "to": "machine-kin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-2-spires-and-ruins",
+      "to": "oathstone-granite",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-2-spires-and-ruins",
+      "to": "seven-sins-demons",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -14111,6 +15705,14 @@
     },
     {
       "from": "era-3-great-fault-rupture",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-3-great-fault-rupture",
       "to": "mana-cell",
       "relation": null,
       "relationEn": null,
@@ -14151,7 +15753,23 @@
     },
     {
       "from": "era-3-great-fault-rupture",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-3-great-fault-rupture",
       "to": "special-zones-ruins",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-3-great-fault-rupture",
+      "to": "temarn",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -14215,6 +15833,14 @@
     },
     {
       "from": "era-4-schools-guilds-accords",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
       "to": "autumn-low-tide-crisis",
       "relation": null,
       "relationEn": null,
@@ -14239,6 +15865,14 @@
     },
     {
       "from": "era-4-schools-guilds-accords",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
       "to": "coastal-abyss-accord-chronicle",
       "relation": null,
       "relationEn": null,
@@ -14256,6 +15890,14 @@
     {
       "from": "era-4-schools-guilds-accords",
       "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
+      "to": "demon-king",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -14292,6 +15934,14 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
+      "to": "era-5-crossed-tides",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "era-4-schools-guilds-accords",
@@ -14351,6 +16001,14 @@
     },
     {
       "from": "era-4-schools-guilds-accords",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
       "to": "great-vent-surge-and-deadzone-trek",
       "relation": null,
       "relationEn": null,
@@ -14367,7 +16025,23 @@
     },
     {
       "from": "era-4-schools-guilds-accords",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
       "to": "homunculus",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
+      "to": "kerdam",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -14407,7 +16081,31 @@
     },
     {
       "from": "era-4-schools-guilds-accords",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
+      "to": "seam-accord-founding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
       "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
+      "to": "temarn",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -14424,6 +16122,22 @@
     {
       "from": "era-4-schools-guilds-accords",
       "to": "tidal-pressure-charter",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-4-schools-guilds-accords",
+      "to": "world-clock-ether-tide",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-5-crossed-tides",
+      "to": "arche-planetary-geography",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -14492,6 +16206,22 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "era-5-crossed-tides",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "era-5-crossed-tides",
+      "to": "elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "era-5-crossed-tides",
@@ -15871,11 +17601,59 @@
     },
     {
       "from": "giant",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "giant",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "giant",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "giant",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "giant",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "giant",
       "to": "counter-magic-extreme-casting",
       "relation": "적용 규칙",
       "relationEn": "Applied Rule",
       "directional": true,
       "source": "infobox"
+    },
+    {
+      "from": "giant",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "giant",
@@ -16790,6 +18568,102 @@
       "source": "infobox"
     },
     {
+      "from": "hardol",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hardol",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hardol",
+      "to": "azure-vein-falls",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hardol",
+      "to": "azure-vein-falls",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hardol",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hardol",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hardol",
+      "to": "era-2-spires-and-ruins",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hardol",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hardol",
+      "to": "era-4-schools-guilds-accords",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hardol",
+      "to": "rift-scarred-mines",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hardol",
+      "to": "rift-scarred-mines",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hardol",
+      "to": "whitestone-crossing",
+      "relation": "물질 연결",
+      "relationEn": "Material Link",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
       "from": "high-elf",
       "to": "ancient-mana-spire",
       "relation": null,
@@ -16800,6 +18674,22 @@
     {
       "from": "high-elf",
       "to": "ancient-mana-spire",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "high-elf",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "high-elf",
+      "to": "arche-planetary-geography",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -16852,14 +18742,6 @@
       "relationEn": null,
       "directional": false,
       "source": "body"
-    },
-    {
-      "from": "high-elf",
-      "to": "mistwillow-buffer",
-      "relation": "거주지",
-      "relationEn": "Homeland",
-      "directional": false,
-      "source": "infobox"
     },
     {
       "from": "high-elf",
@@ -16940,6 +18822,54 @@
       "relationEn": "Species Contrast",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "human",
+      "to": "ashen-seam-basin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "human",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "human",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "human",
+      "to": "elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "human",
+      "to": "era-0-planar-binding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "human",
+      "to": "era-1-settlement-divergence",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "human",
@@ -17064,6 +18994,94 @@
     {
       "from": "hydrothermal-vent-foundry",
       "to": "vent-shell-symbiote",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "kerdam",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "kerdam",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "kerdam",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "kerdam",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "kerdam",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "kerdam",
+      "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "kerdam",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "kerdam",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "kerdam",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "kerdam",
+      "to": "gorgon-petrified-sanctuary",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "kerdam",
+      "to": "gorgon-petrified-sanctuary",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -17394,6 +19412,190 @@
       "to": "mana",
       "relation": "근원 에너지",
       "relationEn": "Source Energy",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "mamul",
+      "to": "angel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "boundary-taxonomy-guardrails",
+      "relation": "판정 기준",
+      "relationEn": "Ruling Criterion",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "mamul",
+      "to": "death-and-residue",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "demon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "demon",
+      "relation": "하위 계열",
+      "relationEn": "Sub-Lineage",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "mamul",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "demon-king",
+      "relation": "직위 대조",
+      "relationEn": "Office Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "mamul",
+      "to": "demonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "demonkin",
+      "relation": "종족 대조",
+      "relationEn": "Species Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "mamul",
+      "to": "dokkaebi",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "fairy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "fallen-angel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "fallen-angel",
+      "relation": "하위 계열",
+      "relationEn": "Sub-Lineage",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "mamul",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "god",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "golem",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "homunculus",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "machine-kin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "seven-sins-demons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "spirit",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "undead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "mamul",
+      "to": "undead",
+      "relation": "하위 계열",
+      "relationEn": "Sub-Lineage",
       "directional": false,
       "source": "infobox"
     },
@@ -18926,6 +21128,94 @@
       "source": "infobox"
     },
     {
+      "from": "naruel",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "naruel",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "naruel",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "naruel",
+      "to": "dragon-palace",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "naruel",
+      "to": "era-4-schools-guilds-accords",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "naruel",
+      "to": "era-5-crossed-tides",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "naruel",
+      "to": "mermaid",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "naruel",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "naruel",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "naruel",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "naruel",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
       "from": "oath-and-pact",
       "to": "demon",
       "relation": null,
@@ -19052,6 +21342,126 @@
       "relationEn": "Oath Medium",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "ogre",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ogre",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ogre",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "ogre",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ogre",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ogre",
+      "to": "giant",
+      "relation": "생태 대조",
+      "relationEn": "Ecology Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "ogre",
+      "to": "mamul",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ogre",
+      "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ogre",
+      "to": "orc",
+      "relation": "생태 대조",
+      "relationEn": "Ecology Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "ogre",
+      "to": "wyvern",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ogre",
+      "to": "wyvern",
+      "relation": "생태 대조",
+      "relationEn": "Ecology Contrast",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "orc",
+      "to": "demonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "orc",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "orc",
+      "to": "ogre",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "orc",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "orc",
@@ -19927,6 +22337,14 @@
     },
     {
       "from": "red-scar-plateau",
+      "to": "gale-ridge-relay-kite",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "red-scar-plateau",
       "to": "orc",
       "relation": null,
       "relationEn": null,
@@ -19944,10 +22362,26 @@
     {
       "from": "red-scar-plateau",
       "to": "thin-seam-rift",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "red-scar-plateau",
+      "to": "thin-seam-rift",
       "relation": "인접 지역",
       "relationEn": "Adjacent Region",
       "directional": true,
       "source": "infobox"
+    },
+    {
+      "from": "red-scar-plateau",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "red-scar-plateau",
@@ -20767,6 +23201,14 @@
     },
     {
       "from": "seven-sins-demons",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "seven-sins-demons",
       "to": "fallen-angel",
       "relation": null,
       "relationEn": null,
@@ -20943,6 +23385,22 @@
     },
     {
       "from": "silver-forest",
+      "to": "ancient-mana-spire",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "silver-forest",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "silver-forest",
       "to": "ashen-seam-basin",
       "relation": "에테르 연결",
       "relationEn": "Ether Link",
@@ -20959,7 +23417,7 @@
     },
     {
       "from": "silver-forest",
-      "to": "elf",
+      "to": "ashen-spine",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -20972,6 +23430,22 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "silver-forest",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "silver-forest",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "silver-forest",
@@ -21934,6 +24408,78 @@
       "source": "body"
     },
     {
+      "from": "temarn",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "temarn",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
+      "to": "demon-king",
+      "relation": "침공 경로",
+      "relationEn": "Invasion Route",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "temarn",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "temarn",
+      "to": "era-4-schools-guilds-accords",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "thin-seam-merchant-pact",
       "to": "angel",
       "relation": null,
@@ -22398,6 +24944,62 @@
       "source": "body"
     },
     {
+      "from": "troll",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "troll",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "troll",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "troll",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "troll",
+      "to": "mamul",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "troll",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "undead",
+      "to": "boundary-taxonomy-guardrails",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "undead",
       "to": "boundary-taxonomy-guardrails",
       "relation": "경계 판별",
@@ -22418,6 +25020,30 @@
       "to": "death-and-residue",
       "relation": "발생 원리",
       "relationEn": "Genesis Principle",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "undead",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "undead",
+      "to": "mamul",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "undead",
+      "to": "mamul",
+      "relation": "상위 분류",
+      "relationEn": "Parent Classification",
       "directional": false,
       "source": "infobox"
     },
@@ -22631,11 +25257,51 @@
     },
     {
       "from": "whitestone-crossing",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "whitestone-crossing",
       "to": "azure-vein-scar",
       "relation": "상위 지역",
       "relationEn": "Parent Region",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "whitestone-crossing",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "whitestone-crossing",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "whitestone-crossing",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "whitestone-crossing",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "whitestone-crossing",
@@ -22902,6 +25568,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "1abfd73dd2ab335627f48fe826c32a58eed6f7aa9b3c83ccc94d093d9444bf14",
-  "exportedAt": "2026-12-11T05:26:21.203Z"
+  "contentSha256": "71d41dd166748891a8e7d3f48035cc85b93b6d921d5ae5ee4644d5e331a2d2f1",
+  "exportedAt": "2026-12-13T11:37:43.289Z"
 }
