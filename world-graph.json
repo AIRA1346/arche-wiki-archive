@@ -10,19 +10,19 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 168,
-    "edgeCount": 2241,
+    "nodeCount": 172,
+    "edgeCount": 2341,
     "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 168,
+    "translatedNodeCount": 172,
     "coverImageCount": 25,
     "globePinCount": 48,
-    "openQuestionCount": 43,
+    "openQuestionCount": 44,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 171,
-      "belief": 46,
-      "open": 43
+      "truth": 176,
+      "belief": 48,
+      "open": 44
     },
     "readiness": {
       "totalPlaces": 47,
@@ -31,13 +31,13 @@
       "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 25,
+      "lore": 28,
       "race": 35,
       "ecology": 9,
       "item": 16,
       "place": 47,
       "relation": 9,
-      "character": 13,
+      "character": 14,
       "history": 14
     },
     "layerCounts": {
@@ -2018,6 +2018,45 @@
       "url": "https://wiki.akashalibrary.com/w/civilization-habitat-combat"
     },
     {
+      "slug": "climate-biomes-and-habitat-architecture",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "2f3eac0c093f5d8d456bdbc1a5001722913a536d52dc9bbd7b0768be43ff9198",
+      "updatedAt": "2026-12-14T07:04:16.076Z",
+      "title": {
+        "ko": "아르케 기후·바이옴과 종족별 주거·마을 규칙",
+        "en": "Arche Climate, Biomes, and Species Habitat Architecture"
+      },
+      "summary": {
+        "ko": "현실 쾨펜 바닥 기후 위에 0° 여명축·반구 기류·±70° 극광 고리·국지 유효 중력(0.65G~1.35G)을 얹은 4층 통합 기후 체계, 아르케 고유 바이옴 7종, 재료 6축과 종족별 주거·마을 생성 규칙을 정립한 대원칙 E9.",
+        "en": "Core Principle E9 unifying Arche's computable 4-layer climate and local effective gravity (0.65G–1.35G), 7 Arche-unique biomes atop the Köppen floor, 6-axis building materials, 9 species housing archetypes, and 5 universal village generation rules."
+      },
+      "aliases": [
+        "E9",
+        "아르케 기후",
+        "아르케 바이옴",
+        "종족별 주거",
+        "마을 생성 규칙",
+        "국지 유효 중력"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/climate-biomes-and-habitat-architecture"
+    },
+    {
       "slug": "coastal-abyss-accord-chronicle",
       "category": "history",
       "categoryLabel": {
@@ -2580,9 +2619,9 @@
       },
       "status": "draft",
       "visibility": "public",
-      "currentRevision": 4,
-      "contentSha256": "a67ee437f75bf2b8cbb456a9cac9aeee74fd94c7a661ba53cac356c3c6918d12",
-      "updatedAt": "2026-12-14T00:22:04.903Z",
+      "currentRevision": 5,
+      "contentSha256": "d5d9ffd1ba3ffd0caa6c82ea2c74f5ac163a95c012eadd82f17c78db2ab689b8",
+      "updatedAt": "2026-12-14T07:04:16.104Z",
       "title": {
         "ko": "마왕",
         "en": "Demon King"
@@ -3970,6 +4009,46 @@
       "url": "https://wiki.akashalibrary.com/w/first-aurora-strait-voyage"
     },
     {
+      "slug": "five-directional-guardians",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "ccf7f66c3d68a41460fd487d394a7a095f6c0e12462cf32b3341309a11c31af0",
+      "updatedAt": "2026-12-14T07:04:16.044Z",
+      "title": {
+        "ko": "오방 영수 (청룡·주작·백호·현무·기린)",
+        "en": "Five Directional Guardians (Azure Dragon, Vermilion Bird, White Tiger, Black Tortoise, and Qilin)"
+      },
+      "summary": {
+        "ko": "제0기 층위 결합기에 행성 아르케의 4대 극한 에너지 축과 중심 완충 균형에 공진화해 태어난 5대 대영맥 정점 영수. 제1기 큰 물부터 제3기 대단층 파열, 현 마왕성 균열 이상까지 관통하는 행성 서사의 축이다.",
+        "en": "Five planetary macro-leyline apex spirits coevolved during Era 0 along Arche's four extreme energy gradients and central balance point—anchoring a planetary narrative from the Era 1 Great Flood to the present Northern rift crisis."
+      },
+      "aliases": [
+        "오방 영수",
+        "사방수",
+        "청룡",
+        "주작",
+        "백호",
+        "현무",
+        "사신수"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/five-directional-guardians"
+    },
+    {
       "slug": "five-magic-schools",
       "category": "character",
       "categoryLabel": {
@@ -4791,6 +4870,43 @@
       },
       "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/hardol"
+    },
+    {
+      "slug": "hero-third-layer-envoy",
+      "category": "character",
+      "categoryLabel": {
+        "ko": "인물·단체·직위",
+        "en": "People, Groups & Ranks"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "6d974739123d13bc5cead48d852c2bb1589e64996f92f9afee2de48fbc7e9732",
+      "updatedAt": "2026-12-14T07:04:16.035Z",
+      "title": {
+        "ko": "용사 (제3층 천사 대리인)",
+        "en": "Hero (Third-Layer Angelic Envoy)"
+      },
+      "summary": {
+        "ko": "제4층 악마 군주의 대리인인 마왕에 맞서, 제3층 상위 천사와 대계약을 맺고 자연 균열을 봉합하는 필멸자 대리인. 종족·혈통을 가리지 않으며 천사와 용사 양측 모두 막대한 대가를 치른다.",
+        "en": "A mortal proxy bound by Grand Pact to a high-ranking Third-Layer Angel to counter a Demon King and seal a natural rift—blind to species or bloodline, exacting steep physical and spiritual tolls on both sides."
+      },
+      "aliases": [
+        "용사",
+        "천사 대리인",
+        "제3층 대리인",
+        "Hero"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 1,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/hero-third-layer-envoy"
     },
     {
       "slug": "high-elf",
@@ -6435,11 +6551,11 @@
         "ko": "종족",
         "en": "Races"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "12949e93d8d3f85a0dc9091b4557c05a6a6a0a9e2ac1ad601cb72c6c532ba365",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "7cf41e811c4e9380b1120d36b788af769a7d61e15c11f3302a3a218fce5e8e1e",
+      "updatedAt": "2026-12-14T07:04:16.137Z",
       "title": {
         "ko": "봉황",
         "en": "Phoenix"
@@ -6644,11 +6760,11 @@
         "ko": "생태 생물",
         "en": "Ecology & Creatures"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "b993956db81dd5a819715d837a8dbd8c5651d894817ccc6da37ff907b54e7611",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "fbadaf0373d7caa6b8d0c94edb2b52ae1838e5efce5b4dfe3871a6c96c2725c9",
+      "updatedAt": "2026-12-14T07:04:16.121Z",
       "title": {
         "ko": "기린 (완충 지표 영수)",
         "en": "Qilin (Buffer-Indicator Spirit Beast)"
@@ -6919,11 +7035,11 @@
         "ko": "종족",
         "en": "Races"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "996ec78023415c9aee3d9d5e18839c263cca159d473215fc30fe2e940189e3ed",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "9d7d7f86c60771e15c8ca86c56005a5bc55d687d5508040c09a7e5c112b1ea96",
+      "updatedAt": "2026-12-14T07:04:16.165Z",
       "title": {
         "ko": "해인족",
         "en": "Sea-Folk"
@@ -8108,6 +8224,44 @@
       "url": "https://wiki.akashalibrary.com/w/vibration-cipher-rod"
     },
     {
+      "slug": "warfare-tide-doctrine-and-demon-front",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "0c71a3e8052fd7c4c84008c306eb68e8ee8e077077873aecb0f89d388cccd57b",
+      "updatedAt": "2026-12-14T07:04:16.000Z",
+      "title": {
+        "ko": "전쟁·군대·54일 조석 교리와 북방 마왕 전선",
+        "en": "Warfare, 54-Day Tide Doctrine, and the Northern Demon Front"
+      },
+      "summary": {
+        "ko": "54일 에테르 조석에 맞춘 공세·방어 교리, 술사 3단계 위상, 종족별 비대칭 전력, 3중 보급선, 인공 균열 금기, 그리고 북방 마왕 전선의 현실적 연합 구조를 정립한 대원칙 E8.",
+        "en": "Core Principle E8 codifying 54-day Ether tide military doctrine, the three-tier mage hierarchy, asymmetric species warfare, triple supply lines, artificial-rift taboos, and the fractured realism of the Northern Demon Front."
+      },
+      "aliases": [
+        "E8",
+        "전쟁 교리",
+        "54일 조석 교리",
+        "북방 마왕 전선",
+        "아르케 군대"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 2,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/warfare-tide-doctrine-and-demon-front"
+    },
+    {
       "slug": "whitestone-crossing",
       "category": "place",
       "categoryLabel": {
@@ -8323,11 +8477,11 @@
         "ko": "종족",
         "en": "Races"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "7dad7a54dc9f717c51fc24c0d195a1af7eb8eec984695f3ad63a05bc8df1a2d6",
-      "updatedAt": "2026-11-25T14:15:30.229Z",
+      "currentRevision": 2,
+      "contentSha256": "2774d8dda824ef5b159d22fdfae6af1fb7235a4c610a4115ad537e54821bf0bd",
+      "updatedAt": "2026-12-14T07:04:16.156Z",
       "title": {
         "ko": "용",
         "en": "Yong (Eastern Dragon)"
@@ -12436,6 +12590,294 @@
       "source": "body"
     },
     {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "centaur",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "crystal-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "demonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "ecology-pollution-rules",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "hardened-steel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "high-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "material-four-axes",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "material-four-axes",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "mistwillow",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "mistwillow-buffer",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "coastal-abyss-accord-chronicle",
       "to": "abyss-mining-truce",
       "relation": null,
@@ -13789,7 +14231,23 @@
     },
     {
       "from": "demon-king",
+      "to": "five-directional-guardians",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
       "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "hero-third-layer-envoy",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -13846,6 +14304,14 @@
     {
       "from": "demon-king",
       "to": "thin-seam-rift",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "demon-king",
+      "to": "warfare-tide-doctrine-and-demon-front",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -17388,6 +17854,158 @@
       "source": "body"
     },
     {
+      "from": "five-directional-guardians",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "era-0-planar-binding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "era-1-settlement-divergence",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "first-aurora-strait-voyage",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "great-vent-surge-and-deadzone-trek",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "mistwillow-buffer",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "phoenix",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "phoenix",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "qilin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "qilin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "five-directional-guardians",
+      "to": "yong",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "five-magic-schools",
       "to": "abyss-wardstone",
       "relation": null,
@@ -19104,6 +19722,78 @@
       "to": "whitestone-crossing",
       "relation": "물질 연결",
       "relationEn": "Material Link",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "angel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "angel-nine-choirs",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "angel-nine-choirs",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "seven-sins-demons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "warfare-tide-doctrine-and-demon-front",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "hero-third-layer-envoy",
+      "to": "warfare-tide-doctrine-and-demon-front",
+      "relation": null,
+      "relationEn": null,
       "directional": false,
       "source": "infobox"
     },
@@ -22581,6 +23271,14 @@
     },
     {
       "from": "phoenix",
+      "to": "five-directional-guardians",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "phoenix",
       "to": "life-healing-soul-boundaries",
       "relation": "적용 규칙",
       "relationEn": "Applied Rule",
@@ -22965,6 +23663,14 @@
     },
     {
       "from": "qilin",
+      "to": "five-directional-guardians",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "qilin",
       "to": "mana-waterway",
       "relation": null,
       "relationEn": null,
@@ -23325,6 +24031,14 @@
     },
     {
       "from": "sea-folk",
+      "to": "climate-biomes-and-habitat-architecture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "sea-folk",
       "to": "counter-magic-extreme-casting",
       "relation": null,
       "relationEn": null,
@@ -23378,6 +24092,14 @@
       "relationEn": "Environmental Branch",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "sea-folk",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "seam-accord-founding",
@@ -25980,6 +26702,230 @@
       "source": "infobox"
     },
     {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "civilization-habitat-combat",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "elvarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "hero-third-layer-envoy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "hero-third-layer-envoy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "macro-leyline-climate-transport",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "noren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "thin-seam-rift",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "whitestone-crossing",
       "to": "angel",
       "relation": null,
@@ -26301,6 +27247,14 @@
     },
     {
       "from": "yong",
+      "to": "five-directional-guardians",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "yong",
       "to": "wyvern",
       "relation": "생태 대조",
       "relationEn": "Ecology Contrast",
@@ -26308,6 +27262,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "354003c0b7b3dde4414203c4e7e7a1c42122d90f9765017dbce35f30ff0454dc",
-  "exportedAt": "2026-12-14T00:22:28.669Z"
+  "contentSha256": "f8828ec1dff4dc7c842d1ca69ef5ded4fe4016f1f2af2a5eb1f27ff7e93f523c",
+  "exportedAt": "2026-12-14T07:04:38.910Z"
 }
