@@ -10,23 +10,23 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 164,
-    "edgeCount": 2171,
+    "nodeCount": 168,
+    "edgeCount": 2241,
     "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 164,
+    "translatedNodeCount": 168,
     "coverImageCount": 25,
-    "globePinCount": 44,
-    "openQuestionCount": 39,
+    "globePinCount": 48,
+    "openQuestionCount": 43,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 167,
+      "truth": 171,
       "belief": 46,
-      "open": 39
+      "open": 43
     },
     "readiness": {
-      "totalPlaces": 43,
-      "mappedPlaces": 43,
+      "totalPlaces": 47,
+      "mappedPlaces": 47,
       "translatedPct": 100,
       "directionalEdgeCount": 46
     },
@@ -35,14 +35,14 @@
       "race": 35,
       "ecology": 9,
       "item": 16,
-      "place": 43,
+      "place": 47,
       "relation": 9,
       "character": 13,
       "history": 14
     },
     "layerCounts": {
-      "surface": 33,
-      "subterranean": 4,
+      "surface": 36,
+      "subterranean": 5,
       "abyssal": 5,
       "sky": 2
     }
@@ -72,7 +72,7 @@
         "ko": "물질층과 에테르층이 처음 한 좌표에 겹쳐 행성 영맥 순환과 360일/54일 주기가 정착한 태초의 시대와 다원 창세 신화. 시대 끝 무렵 인간과 엘프의 공통 조상 옛 사람이 나타나 두 갈래로 나뉜다.",
         "en": "The primordial era when the Material Layer and Ether Layer first overlapped on shared coordinates—establishing planetary leyline circulation and the 360-day/54-day cycles—and the plural creation myths remembering it differently. Near its end the Old People, common ancestors of Humans and Elves, appear and split in two."
       },
-      "currentRevision": 3
+      "currentRevision": 4
     },
     {
       "order": 2,
@@ -1806,11 +1806,11 @@
         "ko": "장소·지역",
         "en": "Places & Regions"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 4,
-      "contentSha256": "925b89de728e90148c409ca11cf16725d842ea2a81cf6a7ef8d5975ba5e95b4d",
-      "updatedAt": "2026-12-13T07:33:17.024Z",
+      "currentRevision": 5,
+      "contentSha256": "cc4a5c81f1049e9a521804072e821e2748d30260f23cee1460db161a8e488693",
+      "updatedAt": "2026-12-14T00:22:04.868Z",
       "title": {
         "ko": "중앙대륙 인간 왕국과 변경",
         "en": "Human Kingdoms of the Central Continent"
@@ -2578,11 +2578,11 @@
         "ko": "인물·단체·직위",
         "en": "People, Groups & Ranks"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "4c58afdb5bc4c2887668a870032e1f225f74da8b24521669448bf89811442f58",
-      "updatedAt": "2026-12-13T07:33:17.152Z",
+      "currentRevision": 4,
+      "contentSha256": "a67ee437f75bf2b8cbb456a9cac9aeee74fd94c7a661ba53cac356c3c6918d12",
+      "updatedAt": "2026-12-14T00:22:04.903Z",
       "title": {
         "ko": "마왕",
         "en": "Demon King"
@@ -3061,6 +3061,51 @@
       "url": "https://wiki.akashalibrary.com/w/dual-layers"
     },
     {
+      "slug": "dudren",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "8c867c0e8e324c75554ceba52b681a49450b4dc25ef80d819b3252c44bb59c2f",
+      "updatedAt": "2026-12-14T00:22:04.850Z",
+      "title": {
+        "ko": "두드런",
+        "en": "Dudren"
+      },
+      "summary": {
+        "ko": "바렌 황야 남해안 에테르 공백지 가장자리에 들어선 고블린 공방 도시 연합. 술식이 통하지 않는 땅에서 흑철 기계·재활용 공학을 꽃피운 실용 문명이다.",
+        "en": "Goblin workshop-city league along the southern Baren coast at the edge of the Ether Deadzone—a pragmatic mechanical and salvage civilization thriving where spellcraft fails."
+      },
+      "aliases": [
+        "Dudren",
+        "두드런 공방 도시",
+        "고블린 공방 도시"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 23.7,
+        "lon": -99.5,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-3"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/dudren"
+    },
+    {
       "slug": "dusk-ash-sediment",
       "category": "item",
       "categoryLabel": {
@@ -3372,11 +3417,11 @@
         "ko": "사건·연대기",
         "en": "Events & History"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "899314058d709a6dbbc62be89b0f1d01f76d7abd9ee1f0aeac5f85b52d7f7cf3",
-      "updatedAt": "2026-12-13T07:33:17.198Z",
+      "currentRevision": 4,
+      "contentSha256": "2eb9be4ebc26017b7d177b71d0cbf751f002748a8834e2625d4c8c71f2dea38f",
+      "updatedAt": "2026-12-14T00:22:04.955Z",
       "title": {
         "ko": "제0기 · 층위 결합기와 다원 창세 전승",
         "en": "Era 0 · Planar Binding & Plural Creation Myths"
@@ -4081,11 +4126,11 @@
         "ko": "종족",
         "en": "Races"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 3,
-      "contentSha256": "156b4e17e894b4f1f9565b5ecbf83e04ab22843d4fdbffc2a7b7b558d6c824e7",
-      "updatedAt": "2026-12-13T07:33:17.144Z",
+      "currentRevision": 4,
+      "contentSha256": "84093c8fe9976b6f2291592fd1b222094456e4823d25ab523d3a7bb3825e6caf",
+      "updatedAt": "2026-12-14T00:22:04.918Z",
       "title": {
         "ko": "거인족",
         "en": "Giant"
@@ -4605,6 +4650,51 @@
       },
       "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/great-vent-surge-and-deadzone-trek"
+    },
+    {
+      "slug": "grun",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "9579716bc363602a179409030f8d7b13befcfa117f63bd6e2253e03f2d1460b8",
+      "updatedAt": "2026-12-14T00:22:04.813Z",
+      "title": {
+        "ko": "그룬",
+        "en": "Grun"
+      },
+      "summary": {
+        "ko": "잿빛 등마루 남쪽 검은솔 숲과 누레 강 상류에 자리 잡은 수인족 북부 숲 부족권. 테마른 개척민과 숲 경계를 두고 다투면서도 마왕의 겨울 남하 앞에서는 함께 전선에 선다.",
+        "en": "Northern forest Beastkin clans along the southern Blackpine Forest and upper Nure River—quarrelling with Temarn settlers over timber while standing beside them against winter Demon King advances."
+      },
+      "aliases": [
+        "Grun",
+        "그룬 부족",
+        "수인족 북부 숲 부족"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 42.6,
+        "lon": -88.5,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-1"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/grun"
     },
     {
       "slug": "hardened-steel",
@@ -5749,6 +5839,51 @@
       "url": "https://wiki.akashalibrary.com/w/mithril"
     },
     {
+      "slug": "moedal",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "2b3788087443f94bfe8a7dada834085eb26052d5bfc028ec62e55da75d20a3a9",
+      "updatedAt": "2026-12-14T00:22:04.835Z",
+      "title": {
+        "ko": "뫼달",
+        "en": "Moedal"
+      },
+      "summary": {
+        "ko": "하넬 산맥과 잿빛 등마루 아래 수직 갱도망에 세워진 드워프 산하 왕국. 지표의 아우른·하르돌과 4층 수직 관할권으로 겹쳐 공존하는 대륙 최대의 지하 제련·공학 문명이다.",
+        "en": "Dwarven under-mountain kingdom carved beneath the Hanel Range and Ashen Spine—overlapping vertically with Aurun and Hardol on the surface under Arche's 4-layer vertical jurisdiction."
+      },
+      "aliases": [
+        "Moedal",
+        "뫼달 왕국",
+        "드워프 산하 왕국"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 36.8,
+        "lon": -79.2,
+        "layer": "subterranean",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-1"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/moedal"
+    },
+    {
       "slug": "multi-species-law-vertical-jurisdiction",
       "category": "lore",
       "categoryLabel": {
@@ -5970,6 +6105,51 @@
       },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/naruel"
+    },
+    {
+      "slug": "noren",
+      "category": "place",
+      "categoryLabel": {
+        "ko": "장소·지역",
+        "en": "Places & Regions"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "1edbd482eabc6f358ae67bbdd8f4a7ccec2c8df3ae16be418018a2eb4459da40",
+      "updatedAt": "2026-12-14T00:21:35.435Z",
+      "title": {
+        "ko": "노렌",
+        "en": "Noren"
+      },
+      "summary": {
+        "ko": "중앙대륙 한가운데 큰바람 초원의 물길과 오아시스 핵심지에 선 수인족 초원 연맹. 왕 없는 유목 부족 연합이자 가축·소금 교역과 오거 사냥의 중심지다.",
+        "en": "Beastkin steppe league centered on the core oases and river corridors of the Great Wind Steppe—a kingless nomadic federation and center of livestock, salt trade, and Ogre hunting."
+      },
+      "aliases": [
+        "Noren",
+        "노렌 연맹",
+        "수인족 초원 연맹"
+      ],
+      "facets": {},
+      "geo": {
+        "lat": 33.2,
+        "lon": -89.8,
+        "layer": "surface",
+        "zoneId": "retrograde-west-stream",
+        "hemisphere": "retrograde-west",
+        "polarBand": "mid-latitude",
+        "regionCode": "human-kingdoms",
+        "foundedEra": "era-1"
+      },
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/noren"
     },
     {
       "slug": "oath-and-pact",
@@ -7523,11 +7703,11 @@
         "ko": "장소·지역",
         "en": "Places & Regions"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 4,
-      "contentSha256": "9e01655d633180b1459c3aff395e9f0b0cfcf8b46658758151625379c8bff8d9",
-      "updatedAt": "2026-12-13T07:33:17.041Z",
+      "currentRevision": 5,
+      "contentSha256": "01185b4af4acf95c286fde01d753ddd6de2a8f9cc53fbe4b3cf43075a2a1765d",
+      "updatedAt": "2026-12-14T00:22:04.887Z",
       "title": {
         "ko": "테마른",
         "en": "Temarn"
@@ -11297,14 +11477,6 @@
     },
     {
       "from": "central-human-kingdoms",
-      "to": "avian-folk",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "body"
-    },
-    {
-      "from": "central-human-kingdoms",
       "to": "baren",
       "relation": null,
       "relationEn": null,
@@ -11385,6 +11557,22 @@
     },
     {
       "from": "central-human-kingdoms",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
       "to": "elvarn",
       "relation": null,
       "relationEn": null,
@@ -11409,7 +11597,7 @@
     },
     {
       "from": "central-human-kingdoms",
-      "to": "giant",
+      "to": "goblin",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -11417,11 +11605,19 @@
     },
     {
       "from": "central-human-kingdoms",
-      "to": "goblin",
+      "to": "grun",
       "relation": null,
       "relationEn": null,
       "directional": false,
       "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
     },
     {
       "from": "central-human-kingdoms",
@@ -11489,6 +11685,22 @@
     },
     {
       "from": "central-human-kingdoms",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
       "to": "mycelian",
       "relation": null,
       "relationEn": null,
@@ -11506,6 +11718,22 @@
     {
       "from": "central-human-kingdoms",
       "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "noren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "central-human-kingdoms",
+      "to": "noren",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -14268,6 +14496,110 @@
       "to": "world-clock-ether-tide",
       "relation": "주기 변수",
       "relationEn": "Cycle Variable",
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "dudren",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dudren",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "dudren",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "dudren",
+      "to": "civilization-habitat-combat",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dudren",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dudren",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "dudren",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dudren",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "dudren",
+      "to": "hardened-steel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dudren",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dudren",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "dudren",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "dudren",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
       "directional": false,
       "source": "infobox"
     },
@@ -18520,6 +18852,118 @@
       "source": "body"
     },
     {
+      "from": "grun",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "grun",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "grun",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "grun",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "grun",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "noren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "grun",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "grun",
+      "to": "troll",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "hardened-steel",
       "to": "abyss-wardstone",
       "relation": "물성 보완",
@@ -20312,6 +20756,182 @@
       "source": "infobox"
     },
     {
+      "from": "moedal",
+      "to": "abyss-mining-truce",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "abyss-mining-truce",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "ashen-spine",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "crystal-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "minotaur",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "seam-accord-founding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "moedal",
+      "to": "seam-accord-founding",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "moedal",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "multi-species-law-vertical-jurisdiction",
       "to": "abyss-canyon",
       "relation": null,
@@ -21210,6 +21830,118 @@
     {
       "from": "naruel",
       "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "noren",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "noren",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "noren",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "noren",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "noren",
+      "to": "central-human-kingdoms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "noren",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "noren",
+      "to": "central-landforms",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "noren",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "noren",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "noren",
+      "to": "kerdam",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "noren",
+      "to": "ogre",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "noren",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "noren",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "noren",
+      "to": "whitestone-crossing",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -24473,6 +25205,14 @@
     },
     {
       "from": "temarn",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
       "to": "human",
       "relation": null,
       "relationEn": null,
@@ -25568,6 +26308,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "71d41dd166748891a8e7d3f48035cc85b93b6d921d5ae5ee4644d5e331a2d2f1",
-  "exportedAt": "2026-12-13T11:37:43.289Z"
+  "contentSha256": "354003c0b7b3dde4414203c4e7e7a1c42122d90f9765017dbce35f30ff0454dc",
+  "exportedAt": "2026-12-14T00:22:28.669Z"
 }
