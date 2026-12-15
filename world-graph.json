@@ -10,17 +10,17 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 177,
-    "edgeCount": 2489,
+    "nodeCount": 178,
+    "edgeCount": 2501,
     "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 177,
+    "translatedNodeCount": 178,
     "coverImageCount": 25,
     "globePinCount": 48,
     "openQuestionCount": 44,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 182,
+      "truth": 183,
       "belief": 48,
       "open": 44
     },
@@ -31,7 +31,7 @@
       "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 33,
+      "lore": 34,
       "race": 35,
       "ecology": 9,
       "item": 16,
@@ -8030,9 +8030,9 @@
       },
       "status": "draft",
       "visibility": "public",
-      "currentRevision": 5,
-      "contentSha256": "01185b4af4acf95c286fde01d753ddd6de2a8f9cc53fbe4b3cf43075a2a1765d",
-      "updatedAt": "2026-12-14T00:22:04.887Z",
+      "currentRevision": 6,
+      "contentSha256": "8cc6d57e87d88933f261a595e46c2257027a8a58b67c61ee6e71c3adc00f1dce",
+      "updatedAt": "2026-12-15T08:20:46.178Z",
       "title": {
         "ko": "테마른",
         "en": "Temarn"
@@ -8068,6 +8068,45 @@
       },
       "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/temarn"
+    },
+    {
+      "slug": "temarn-farmhouse-objects-and-daily-routines",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "585535143e8b55fd3bf43ac93ec7b074be6d04db49a105fbb83393fe7481f86e",
+      "updatedAt": "2026-12-15T08:20:30.443Z",
+      "title": {
+        "ko": "테마른 강가 농가 · 일상 사물과 24시간 조석 일과",
+        "en": "Temarn River Farmhouse, Everyday Objects & 24-Hour Tidal Routines"
+      },
+      "summary": {
+        "ko": "최종 비전 수직 슬라이스 1호(L3 생활 정본). 테마른 가르나 강변 농가 1채의 위도·기후·부유도 3단 건축 문법, 세월의 흔적 5단계·3단 LOD, 일상 사물 42종과 제작·수리 순환, 그리고 마을 주민 6직종의 24시간×4계절×54일 6마디 조석 일과를 기계 판독 스키마(canon-data/)와 함께 정의한다.",
+        "en": "First L3 everyday vertical slice paired 1:1 with machine-readable canon-data schemas: parametric Temarn farmhouse architecture across three wealth tiers, five age-wear stages and three LOD tiers, 42 everyday objects with crafting/repair loops, and 24-hour x 4-season x 54-day six-phase tidal schedules for six ordinary rural roles."
+      },
+      "aliases": [
+        "테마른 농가",
+        "표준 농가 1호",
+        "일상 사물 42종",
+        "24시간 조석 일과",
+        "건축 문법",
+        "세월의 흔적"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/temarn-farmhouse-objects-and-daily-routines"
     },
     {
       "slug": "thin-seam-merchant-pact",
@@ -27327,6 +27366,102 @@
       "source": "body"
     },
     {
+      "from": "temarn",
+      "to": "temarn-farmhouse-objects-and-daily-routines",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "arche-economy-tidal-markets-and-four-layer-trade",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "arche-economy-tidal-markets-and-four-layer-trade",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "climate-biomes-and-habitat-architecture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "daily-food-clothing-and-three-tier-materials",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "daily-food-clothing-and-three-tier-materials",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "language-calendar-adventurers-and-dungeons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "language-calendar-adventurers-and-dungeons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn-farmhouse-objects-and-daily-routines",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
       "from": "thin-seam-merchant-pact",
       "to": "angel",
       "relation": null,
@@ -28655,6 +28790,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "c370d4ee89f4cf6f88b41a3837cb926c71d38753bfc1a76f23a112f52da0a3e0",
-  "exportedAt": "2026-12-15T07:44:23.214Z"
+  "contentSha256": "77c4eae5fb6eb2f744f29b831323d174f053e77167f460e08fd7a4303b5f4e8c",
+  "exportedAt": "2026-12-15T08:20:48.826Z"
 }
