@@ -1,6 +1,6 @@
 {
   "format": "arche-static-wiki-fallback-v1",
-  "generatedAt": "2026-12-15T07:08:41.593Z",
+  "generatedAt": "2026-12-15T07:44:23.221Z",
   "siteOrigin": "https://wiki.akashalibrary.com",
   "pageCount": 177,
   "imageCount": 25,
@@ -214,6 +214,6 @@
     "w/whitestone-oath-stele/index.html": "0a57aaa4700ee787ee9837fb1bd5c85a1be3757308a13518a1a07a054db8ce68",
     "index.html": "d26290d0fbc2b06430420d3ad5980d2bd4f7871c5ab9cfdd3a6e7f273f9c7a64",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "world-graph.json": "30c3651fead9c7034f2a4eeefe0e45787339d356bccfaf94967bc8af89046a71"
+    "world-graph.json": "8baed92a2fedcf92caad9801950b38ab0c472cf1971f3d089c62ffd8e5c36c2b"
   }
 }
