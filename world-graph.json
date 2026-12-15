@@ -10,17 +10,17 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 175,
-    "edgeCount": 2450,
+    "nodeCount": 177,
+    "edgeCount": 2489,
     "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 175,
+    "translatedNodeCount": 177,
     "coverImageCount": 25,
     "globePinCount": 48,
     "openQuestionCount": 44,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 180,
+      "truth": 182,
       "belief": 48,
       "open": 44
     },
@@ -31,7 +31,7 @@
       "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 31,
+      "lore": 33,
       "race": 35,
       "ecology": 9,
       "item": 16,
@@ -962,6 +962,46 @@
       },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/antipodal-tide-almanac"
+    },
+    {
+      "slug": "arche-economy-tidal-markets-and-four-layer-trade",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "5b8a63b061a211d3dc0cc677186273c6d4ac6918b4f71f1e24dc9d7fda373942",
+      "updatedAt": "2026-12-15T07:07:51.841Z",
+      "title": {
+        "ko": "아르케 경제 · 54일 조석 시장 · 길드와 4층 교역망",
+        "en": "Arche Economy, 54-Day Tidal Markets, Guilds & Four-Layer Trade Network"
+      },
+      "summary": {
+        "ko": "54일 에테르 조석 경기 순환과 일상 체감 물가 사다리, 다극 주조·공명 감별·서약 어음 금융, 지표·지하·해양·하늘 4층 수직 교역망, 4대 경제 주체와 유한 자원 휴광 쿼터제·4층 밀수를 정립한 대원칙 E11.",
+        "en": "Core Principle E11 establishing Arche's 54-day tidal market cycle and everyday price ladder, multi-mint coinage with resonance assay and Oath Bills, four-layer vertical trade arteries, four economic pillars, finite-ore fallow quotas, and four-layer smuggling."
+      },
+      "aliases": [
+        "E11",
+        "아르케 경제",
+        "조석 시장",
+        "서약 어음",
+        "4층 교역망",
+        "천공 대장터",
+        "휴광 쿼터제"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/arche-economy-tidal-markets-and-four-layer-trade"
     },
     {
       "slug": "arche-flora-fauna-mounts-and-bestiary",
@@ -2070,18 +2110,18 @@
         "ko": "세계 원리",
         "en": "World Laws"
       },
-      "status": "draft",
+      "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "b2606f133e9f1f7ac686af76fd6f3884830dfdad048bcaebd80a97fe3180a405",
-      "updatedAt": "2026-12-15T02:13:08.877Z",
+      "currentRevision": 3,
+      "contentSha256": "c37c6624dbbb35a8e531fd27764b4967eea7cee3754360e001674b055a4b5f86",
+      "updatedAt": "2026-12-15T07:07:51.770Z",
       "title": {
         "ko": "아르케 기후·바이옴과 종족별 주거·마을 규칙",
         "en": "Arche Climate, Biomes, and Species Habitat Architecture"
       },
       "summary": {
-        "ko": "현실 쾨펜 바닥 기후 위에 0° 여명축·반구 기류·±70° 극광 고리·국지 유효 중력(0.65G~1.35G)을 얹은 4층 통합 기후 체계, 아르케 고유 바이옴 7종, 재료 6축과 종족별 주거·마을 생성 규칙을 정립한 대원칙 E9.",
-        "en": "Core Principle E9 unifying Arche's computable 4-layer climate and local effective gravity (0.65G–1.35G), 7 Arche-unique biomes atop the Köppen floor, 6-axis building materials, 9 species housing archetypes, and 5 universal village generation rules."
+        "ko": "현실 쾨펜 바닥 기후 위에 0° 여명축·반구 기류·±70° 극광 고리·국지 유효 중력(특수 구역 ~10~15% 집중, 0.65G~1.35G)을 얹은 통합 기후 체계, 아르케 고유 바이옴 11종(3단 스펙트럼), 재료 6축과 종족별 주거·마을 생성 규칙을 정립한 대원칙 E9.",
+        "en": "Core Principle E9 unifying Arche's computable climate and special-zone effective gravity (~10–15% of land, 0.65G–1.35G), 11 Arche-unique biomes within the 3-tier land spectrum, 6-axis building materials, 9 species housing archetypes, and 5 universal village generation rules."
       },
       "aliases": [
         "E9",
@@ -6734,6 +6774,47 @@
       "url": "https://wiki.akashalibrary.com/w/phoenix"
     },
     {
+      "slug": "planetary-biomes-oceans-skies-and-wonders",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "a176be9ab3bac4635b6f8166c5b90d4652737e5984f805778f1e85e36c862cda",
+      "updatedAt": "2026-12-15T07:07:51.791Z",
+      "title": {
+        "ko": "아르케 5레이어 행성 환경 · 해양 · 하늘섬 · 특수 지형",
+        "en": "Arche 5-Layer Planetary Environment, Oceans, Sky Islands & 15 Wonders"
+      },
+      "summary": {
+        "ko": "5레이어 직교 시뮬레이션 아키텍처, 육지 3단 바이옴 스펙트럼(기본 9·영맥 변종 9·고유 11종), 해양 4축과 5대 바이옴, 지질 연동 지하 5대 바이옴, 하늘 3층과 4대 하늘섬, 판타지 특수 지형 15종(3단계 규모), Base+Delta 동적 변화를 정립한 행성 환경 마스터 정본.",
+        "en": "Master v6.15 simulation architecture uniting the 5 orthogonal environmental layers, 3-tier land biome spectrum (9 baseline, 9 ley/tidal variants, 11 Arche-unique), 4-axis oceans, 5 geology-linked cavern biomes, 3-layer skies with 4 Sky Island classes, 15 fantasy landforms in 3 scale tiers, and Base+Delta dynamic change."
+      },
+      "aliases": [
+        "5레이어 바이옴",
+        "해양 바이옴",
+        "지하 바이옴",
+        "하늘섬 4유형",
+        "특수 지형 15종",
+        "한사리 부유석원",
+        "중앙 순회 천공섬",
+        "Base+Delta"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/planetary-biomes-oceans-skies-and-wonders"
+    },
+    {
       "slug": "polar-reflux-compass",
       "category": "item",
       "categoryLabel": {
@@ -9428,6 +9509,174 @@
       "relationEn": "Cycle Variable",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "dragon-palace",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "language-calendar-adventurers-and-dungeons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "mithril",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "planetary-biomes-oceans-skies-and-wonders",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "vibration-cipher-rod",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-economy-tidal-markets-and-four-layer-trade",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "arche-flora-fauna-mounts-and-bestiary",
@@ -13223,14 +13472,6 @@
     },
     {
       "from": "climate-biomes-and-habitat-architecture",
-      "to": "multi-species-law-vertical-jurisdiction",
-      "relation": null,
-      "relationEn": null,
-      "directional": false,
-      "source": "infobox"
-    },
-    {
-      "from": "climate-biomes-and-habitat-architecture",
       "to": "mycelian",
       "relation": null,
       "relationEn": null,
@@ -13240,6 +13481,30 @@
     {
       "from": "climate-biomes-and-habitat-architecture",
       "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "planetary-biomes-oceans-skies-and-wonders",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "planetary-biomes-oceans-skies-and-wonders",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
+      "to": "qilin",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -24286,6 +24551,134 @@
       "source": "infobox"
     },
     {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "arche-economy-tidal-markets-and-four-layer-trade",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "arche-planetary-geography",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "climate-biomes-and-habitat-architecture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "leyline-resonance-stone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "machine-kin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "mithril",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "planetary-biomes-oceans-skies-and-wonders",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "polar-reflux-compass",
       "to": "abyss-wardstone",
       "relation": null,
@@ -28262,6 +28655,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "95f44f647f73d83583bd2b121a628f68a01d4eaf3a514c3dba454b9fbf82545c",
-  "exportedAt": "2026-12-15T02:13:15.347Z"
+  "contentSha256": "c370d4ee89f4cf6f88b41a3837cb926c71d38753bfc1a76f23a112f52da0a3e0",
+  "exportedAt": "2026-12-15T07:08:41.586Z"
 }
