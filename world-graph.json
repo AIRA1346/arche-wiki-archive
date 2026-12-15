@@ -10,19 +10,19 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 179,
-    "edgeCount": 2520,
+    "nodeCount": 180,
+    "edgeCount": 2558,
     "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 179,
+    "translatedNodeCount": 180,
     "coverImageCount": 25,
     "globePinCount": 48,
-    "openQuestionCount": 44,
+    "openQuestionCount": 45,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 184,
+      "truth": 186,
       "belief": 48,
-      "open": 44
+      "open": 45
     },
     "readiness": {
       "totalPlaces": 47,
@@ -31,7 +31,7 @@
       "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 35,
+      "lore": 36,
       "race": 35,
       "ecology": 9,
       "item": 16,
@@ -1103,6 +1103,46 @@
       "url": "https://wiki.akashalibrary.com/w/arche-planetary-geography"
     },
     {
+      "slug": "arche-religion-and-faith-systems",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "caaf322166543fdac52e7727d8088ecc0616da51873fc69c41d0fe3c5ee261db",
+      "updatedAt": "2026-12-15T13:39:34.858Z",
+      "title": {
+        "ko": "아르케 종교와 3층 신앙 체계",
+        "en": "Arche Religion & Three-Tier Faith Systems"
+      },
+      "summary": {
+        "ko": "아르케의 E12 공식 종교·신앙 체계: 공개 4층 우주론과 G9 여백 보존, 3층 입체 신앙 모자이크(여명·천익 서약 교단 / 사신수·정령·조석·선조 토착 신앙 / 8대 왕국·종족별 성소와 두드런 비신앙 공학주의), B안 다극 자치 + 이운 중립 공의회 성지, R1/R2/E5 비치트 신성 술식 규칙을 정의한다.",
+        "en": "E12 canonical ARCHE religion architecture: observable 4-layer cosmology with G9 open mystery beyond Layer 4, 3-tier faith mosaic (Continental Dawn-Wing Oath Order, Folk Guardian/Spirit/Tide devotion, 8 Realm/Species monuments & secular Dudren), Option-B polycentric autonomy + Seamstead Neutral Conclave, and R1/R2/E5 non-cheat divine circuit rules."
+      },
+      "aliases": [
+        "아르케 종교",
+        "E12 종교",
+        "여명 천익 서약 교단",
+        "서약 대성소",
+        "중립 공의회 성지",
+        "신성 술식 규칙",
+        "3층 신앙 체계"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 2,
+        "belief": 0,
+        "open": 1
+      },
+      "openQuestionCount": 1,
+      "url": "https://wiki.akashalibrary.com/w/arche-religion-and-faith-systems"
+    },
+    {
       "slug": "arche-urban-planning-and-semul-masterplan",
       "category": "lore",
       "categoryLabel": {
@@ -1111,9 +1151,9 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "e865689edec9cb87418d60d7389214cb49823523a1cd6caf9fc1884454171f58",
-      "updatedAt": "2026-12-15T12:02:26.160Z",
+      "currentRevision": 3,
+      "contentSha256": "434c3ed67dccfcaa3641602d137caba112ad3b5d17a40595da96e80322fec9cc",
+      "updatedAt": "2026-12-15T13:39:23.065Z",
       "title": {
         "ko": "아르케 범용 도시계획 원칙과 왕도 세물 마스터플랜",
         "en": "Arche Universal Urban Planning Principles & Royal Capital Semul Masterplan"
@@ -8069,11 +8109,11 @@
         "ko": "장소·지역",
         "en": "Places & Regions"
       },
-      "status": "draft",
+      "status": "adopted",
       "visibility": "public",
-      "currentRevision": 7,
-      "contentSha256": "1d4b87a9b8760f24503141bcbe8c53d12a83facda1b7da55ff678cb8dfb1906e",
-      "updatedAt": "2026-12-15T11:29:39.443Z",
+      "currentRevision": 8,
+      "contentSha256": "b392cfc05ebc72939d27181ed2a4f2a26c58612522577d1a70e10ae28463a094",
+      "updatedAt": "2026-12-15T13:38:59.944Z",
       "title": {
         "ko": "테마른",
         "en": "Temarn"
@@ -10471,6 +10511,286 @@
       "source": "body"
     },
     {
+      "from": "arche-religion-and-faith-systems",
+      "to": "angel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "angel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "arche-urban-planning-and-semul-masterplan",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "demon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "demon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "dragon-palace",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "era-3-great-fault-rupture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "ether",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "five-directional-guardians",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "five-directional-guardians",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "hero-third-layer-envoy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "hero-third-layer-envoy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "high-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "mistwillow-buffer",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "noren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "spirit",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-religion-and-faith-systems",
+      "to": "undead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
       "from": "arche-urban-planning-and-semul-masterplan",
       "to": "arche-economy-tidal-markets-and-four-layer-trade",
       "relation": null,
@@ -10481,6 +10801,22 @@
     {
       "from": "arche-urban-planning-and-semul-masterplan",
       "to": "arche-economy-tidal-markets-and-four-layer-trade",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "arche-religion-and-faith-systems",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "arche-religion-and-faith-systems",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -27472,6 +27808,14 @@
     },
     {
       "from": "temarn",
+      "to": "arche-religion-and-faith-systems",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
       "to": "arche-urban-planning-and-semul-masterplan",
       "relation": null,
       "relationEn": null,
@@ -28983,6 +29327,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "2fa92611e7ee3ef66b4cd2500d90fc52fd4df934feb303361189bee7b3a42e7d",
-  "exportedAt": "2026-12-15T12:02:28.073Z"
+  "contentSha256": "db507057586ba5fa974de29744d18a6fc8f65fd1a308fc8cf69f0b2bb2aa6f40",
+  "exportedAt": "2026-12-15T13:39:54.954Z"
 }
