@@ -1111,24 +1111,26 @@
       },
       "status": "adopted",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "891ebdc7ad879187d41be09d9de17046ff1a7bd4d73e02412aef74ab150d3407",
-      "updatedAt": "2026-12-15T11:29:38.920Z",
+      "currentRevision": 2,
+      "contentSha256": "e865689edec9cb87418d60d7389214cb49823523a1cd6caf9fc1884454171f58",
+      "updatedAt": "2026-12-15T12:02:26.160Z",
       "title": {
         "ko": "아르케 범용 도시계획 원칙과 왕도 세물 마스터플랜",
         "en": "Arche Universal Urban Planning Principles & Royal Capital Semul Masterplan"
       },
       "summary": {
-        "ko": "전 종족 공용 아르케 도시계획 5대 공리(\"주민은 바보가 아니다\"), 6단계 마스터플랜 파이프라인, 보행권 4단 위계, 10개 도시 영역 34종 인구비례 시설 공식, 배후지 4중 고리, 6종족 환경 치환 규칙과 이를 10만 도시 테마른 왕도 세물에 적용한 12구역·14근린주구·36핵심시설 설계를 정의한다.",
-        "en": "Species-reusable ARCHE urban planning standard built on five axioms ('inhabitants are not fools'), a 6-step pipeline, 4 walking tiers, 34 per-capita facility formulas across 10 domains, 4 hinterland rings, 6-species substitutions, and its 100,000-pop application to Semul (12 zones, 14 wards, 36 anchors)."
+        "ko": "전 종족 공용 아르케 도시계획 5대 공리(\"주민은 바보가 아니다\"), 접도 의무(고립 건물 0채), 용도지역(Z1~Z7)·용도지구(6종)·건축물 분류(B01~B10)·건폐율/용적률, 5단 시장 체계, 계층별 지대 분화, 34종 시설 공식과 이를 적용한 테마른 왕도 세물 마스터플랜을 정의한다.",
+        "en": "Species-reusable ARCHE urban planning standard: five axioms, mandatory street/alley access (zero floating buildings), Land-Use Zones (Z1-Z7), 6 Overlay Districts, 10 Building Use Classes (B01-B10), 5-tier market hierarchy, class stratification, 34 facility formulas, and Semul's full masterplan."
       },
       "aliases": [
         "아르케 도시계획",
         "세물 마스터플랜",
         "도시계획 5대 공리",
-        "근린주구 14동",
-        "34종 도시 시설",
-        "배후지 4중 고리"
+        "용도지역 용도지구",
+        "건축물 분류",
+        "5단 시장 체계",
+        "접도 의무",
+        "근린주구 14동"
       ],
       "facets": {},
       "geo": null,
@@ -28981,6 +28983,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "8b90526220e7aefd9753cbf9ae73b328e38f61cf19795875df4b4fc7d05ef06e",
-  "exportedAt": "2026-12-15T11:30:10.148Z"
+  "contentSha256": "2fa92611e7ee3ef66b4cd2500d90fc52fd4df934feb303361189bee7b3a42e7d",
+  "exportedAt": "2026-12-15T12:02:28.073Z"
 }

@@ -1,12 +1,12 @@
 {
   "format": "arche-static-wiki-fallback-v1",
-  "generatedAt": "2026-12-15T11:30:10.154Z",
+  "generatedAt": "2026-12-15T12:02:28.078Z",
   "siteOrigin": "https://wiki.akashalibrary.com",
   "pageCount": 179,
   "imageCount": 25,
   "enTranslationCount": 179,
   "worldGraphFormat": "arche-world-graph-v1",
-  "worldGraphSha256": "8b90526220e7aefd9753cbf9ae73b328e38f61cf19795875df4b4fc7d05ef06e",
+  "worldGraphSha256": "2fa92611e7ee3ef66b4cd2500d90fc52fd4df934feb303361189bee7b3a42e7d",
   "filesSha256": {
     "assets/static-wiki.css": "335d9f3444102aec6a3cc73ee3a977a1f751135b2a3540bbcf3fcc2b37a1ae95",
     "assets/static-wiki.js": "8db872f4f5fb2068c79389dcfd6da040c86302f981024fe10b001e5b477061d6",
@@ -111,7 +111,7 @@
     "media/wimg-e31c6e27-44f5-4e6f-9d71-6b6c483d450e.jpg": "ab5f6eb8c423b3e65031908d1196b05b6888f48e51fb1f90b4aff6dcc0bf6fd1",
     "w/continental-chronology/index.html": "111bc5beeb6173ad284b3c72890d326165afc2ca5cac3225c27bce2121164571",
     "w/arche-flora-fauna-mounts-and-bestiary/index.html": "d122abb1bbe209e5ea13f28f79bd00fcbb1f801733812418bd999d9da4a9fb1d",
-    "w/arche-urban-planning-and-semul-masterplan/index.html": "102edb868c2fbf93a4d3e8cb752f4ce88052da72f0225a53057366b966192ebe",
+    "w/arche-urban-planning-and-semul-masterplan/index.html": "282985d170c0be6454f2515123138d0388195bbb730b746f81783c1ef298419e",
     "w/daily-food-clothing-and-three-tier-materials/index.html": "36405aa7503412fa98550db8768c1008ea33456045a99724aa3da14a1956e569",
     "media/wimg-78040d5e-3343-41c3-9555-fe97aed0934b.jpg": "6f1a1771048a5b722adb9b3cc916b9134a4c91c13e7614c722e728b59d0771d2",
     "w/arche-planetary-geography/index.html": "3b00fa2447250a9310f696aef6d7b2dae02c6392302ed1620758819e48098dec",
@@ -214,8 +214,8 @@
     "w/hardened-steel/index.html": "b917a5f1996f642769716b2bae556aded56d006e26ffd9a63853ef865b1fb210",
     "w/whitestone-crossing/index.html": "03e1aa17da35abee68208a67d3538d0a6aa0a9a8245b3b13e231aafc6235ef2c",
     "w/whitestone-oath-stele/index.html": "0a57aaa4700ee787ee9837fb1bd5c85a1be3757308a13518a1a07a054db8ce68",
-    "index.html": "86c61a8baf8368a9d661c7adcb0ae7979648deccd299547ae793c34ac38b2a16",
+    "index.html": "1c7ab75e60ef86a8862b445f61dd3c27027932154eab964206992ff63a0510ec",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "world-graph.json": "fc62dae618e1b549bb8c9aa52b1f7348b0798b2e2498d17a2aef5c19cb2c80c5"
+    "world-graph.json": "46591646a44199bd4f50b0fd61e80ccc39460d7002a1f893585cb566a618fc56"
   }
 }
