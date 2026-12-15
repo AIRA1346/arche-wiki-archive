@@ -10,17 +10,17 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 172,
-    "edgeCount": 2341,
+    "nodeCount": 175,
+    "edgeCount": 2450,
     "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 172,
+    "translatedNodeCount": 175,
     "coverImageCount": 25,
     "globePinCount": 48,
     "openQuestionCount": 44,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 176,
+      "truth": 180,
       "belief": 48,
       "open": 44
     },
@@ -31,7 +31,7 @@
       "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 28,
+      "lore": 31,
       "race": 35,
       "ecology": 9,
       "item": 16,
@@ -962,6 +962,52 @@
       },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/antipodal-tide-almanac"
+    },
+    {
+      "slug": "arche-flora-fauna-mounts-and-bestiary",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "84950b295fc6634dbcdb2b6439fb9b6496f87613543947ba3b52e1db02ba8e00",
+      "updatedAt": "2026-12-15T02:13:08.788Z",
+      "title": {
+        "ko": "아르케 동식물·탈것·괴수 생태 도감",
+        "en": "Arche Flora, Fauna, Mounts, and Bestiary Compendium"
+      },
+      "summary": {
+        "ko": "중앙대륙 일반 동식물 바닥 기준, 일반 말(99.9%+)과 환상마(0.1% 미만)·비마 탈것, 3층 공식 기반 고유 생물 7종·전통 괴수 8종·실용 식물 6종, 그리고 모험가 회관 현장 대응 경보 4단계를 정리한 생태 도감.",
+        "en": "Central Continent baseline flora and fauna, ordinary horses (99.9%+) vs. rare mythic steeds (<0.1%) and non-equine mounts, seven biome-linked unique creatures, eight Arche-reimagined classic beasts, six practical plants, and the four-tier Field Response Alert scale."
+      },
+      "aliases": [
+        "생태 도감",
+        "아르케 탈것",
+        "유니콘",
+        "페가수스",
+        "그리핀",
+        "바실리스크",
+        "만티코어",
+        "히드라",
+        "크라켄",
+        "미믹",
+        "가고일",
+        "트렌트",
+        "현장 대응 경보"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/arche-flora-fauna-mounts-and-bestiary"
     },
     {
       "slug": "arche-planetary-geography",
@@ -2026,9 +2072,9 @@
       },
       "status": "draft",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "2f3eac0c093f5d8d456bdbc1a5001722913a536d52dc9bbd7b0768be43ff9198",
-      "updatedAt": "2026-12-14T07:04:16.076Z",
+      "currentRevision": 2,
+      "contentSha256": "b2606f133e9f1f7ac686af76fd6f3884830dfdad048bcaebd80a97fe3180a405",
+      "updatedAt": "2026-12-15T02:13:08.877Z",
       "title": {
         "ko": "아르케 기후·바이옴과 종족별 주거·마을 규칙",
         "en": "Arche Climate, Biomes, and Species Habitat Architecture"
@@ -2324,6 +2370,49 @@
       },
       "openQuestionCount": 0,
       "url": "https://wiki.akashalibrary.com/w/crystal-folk"
+    },
+    {
+      "slug": "daily-food-clothing-and-three-tier-materials",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "f00065ad5abf34a3b453317416bcc86f3c33d0204f012f9de853476553562e69",
+      "updatedAt": "2026-12-15T02:13:08.774Z",
+      "title": {
+        "ko": "아르케 의·식 생활 규칙과 3층 재료 도감",
+        "en": "Arche Daily Food, Clothing, and Three-Tier Materials Compendium"
+      },
+      "summary": {
+        "ko": "54일 조석 농업·발효 보존식과 종족별 식단, 신체 구조별 의복 문법, 그리고 현실의 희귀·특이 자연 재료 7종과 아르케 고유 에테르 특수재를 결합한 3층 재료 체계를 정리한 생활 정본.",
+        "en": "54-day tidal farming and fermentation, species-specific diets and apparel grammar, and the three-tier material system pairing seven real-world rare natural materials with Arche's Ether-reactive specialties."
+      },
+      "aliases": [
+        "의식주",
+        "3층 재료",
+        "조석 발효",
+        "화산회 모르타르",
+        "바다 비단",
+        "기름철목",
+        "버섯 가죽",
+        "투명 운모판",
+        "현무암 방화 섬유",
+        "녹음합금"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/daily-food-clothing-and-three-tier-materials"
     },
     {
       "slug": "dark-elf",
@@ -3311,11 +3400,11 @@
         "ko": "세계 원리",
         "en": "World Laws"
       },
-      "status": "adopted",
+      "status": "draft",
       "visibility": "public",
-      "currentRevision": 2,
-      "contentSha256": "f6385aa75d50653b80a68e177cd96449d82b624972c517c889cd912fb97e8b89",
-      "updatedAt": "2026-12-07T15:15:47.631Z",
+      "currentRevision": 3,
+      "contentSha256": "265a1e4cfeff0fb24440dd788d31ff5795c13b7032364c62ced97c75a5497455",
+      "updatedAt": "2026-12-15T02:13:08.807Z",
       "title": {
         "ko": "생태 4단계 스펙트럼과 마나 오염",
         "en": "Four-Tier Ecological Spectrum & Mana Pollution"
@@ -5186,6 +5275,45 @@
       },
       "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/kerdam"
+    },
+    {
+      "slug": "language-calendar-adventurers-and-dungeons",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "draft",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "ab76ab021429c7dde641a0eb23d7e1ec1eaf67e189dac742d404cfa76b301221",
+      "updatedAt": "2026-12-15T02:13:08.740Z",
+      "title": {
+        "ko": "언어·다감각 표기·일상 달력과 모험가·던전 3종",
+        "en": "Language, Multi-Sensory Scripts, Daily Calendar, Adventurers & Three Dungeon Types"
+      },
+      "summary": {
+        "ko": "중앙대륙 교역 공용어 나루말과 3중 다감각 표기, 360일 태양력×54일 6마디 조석 일상 달력, 5대 학파 수련 4단계, 주민 일상어 몬스터, 관문 모험가 회관, 그리고 실재 던전 3종을 정립한 대원칙 E10.",
+        "en": "Core Principle E10 codifying the Central Continent trade lingua franca Narumal, tri-modal sensory notation, the 360-day solar by 54-day six-phase tidal calendar, four-tier School training, colloquial 'monsters', gateway Adventurer Halls, and three physically grounded dungeon types."
+      },
+      "aliases": [
+        "E10",
+        "나루말",
+        "모험가 회관",
+        "던전 3종",
+        "일상 달력",
+        "6마디 조석"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 2,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/language-calendar-adventurers-and-dungeons"
     },
     {
       "slug": "leyline-resonance-stone",
@@ -8232,9 +8360,9 @@
       },
       "status": "draft",
       "visibility": "public",
-      "currentRevision": 1,
-      "contentSha256": "0c71a3e8052fd7c4c84008c306eb68e8ee8e077077873aecb0f89d388cccd57b",
-      "updatedAt": "2026-12-14T07:04:16.000Z",
+      "currentRevision": 2,
+      "contentSha256": "b008cf068c09439c1371f627474fd1e81c5fcdf43dead7ec04fd0af3964769b6",
+      "updatedAt": "2026-12-15T02:13:08.860Z",
       "title": {
         "ko": "전쟁·군대·54일 조석 교리와 북방 마왕 전선",
         "en": "Warfare, 54-Day Tide Doctrine, and the Northern Demon Front"
@@ -9300,6 +9428,286 @@
       "relationEn": "Cycle Variable",
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "abyss-canyon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "aurun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "baren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "climate-biomes-and-habitat-architecture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "dragon",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "ecology-pollution-rules",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "ecology-pollution-rules",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "elvarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "fairy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "hardol",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "language-calendar-adventurers-and-dungeons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "machine-kin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "mamul",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "mistwillow-buffer",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "noren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "ogre",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "phoenix",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "sunken-arch-trench",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "troll",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "wild-slime",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "wyvern",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-flora-fauna-mounts-and-bestiary",
+      "to": "yong",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "arche-planetary-geography",
@@ -12663,6 +13071,14 @@
     },
     {
       "from": "climate-biomes-and-habitat-architecture",
+      "to": "daily-food-clothing-and-three-tier-materials",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "climate-biomes-and-habitat-architecture",
       "to": "dark-elf",
       "relation": null,
       "relationEn": null,
@@ -13536,6 +13952,318 @@
     {
       "from": "crystal-folk",
       "to": "mana-waterway",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "abyss-wardstone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "artisan-material-guilds",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "beastkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "centaur",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "climate-biomes-and-habitat-architecture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "climate-biomes-and-habitat-architecture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "crystal-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "dark-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "dragonkin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "dusk-ash-sediment",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "dwarf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "giant",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "giant-hearth-wardens",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "goblin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "grun",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "high-elf",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "homunculus",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "human",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "language-calendar-adventurers-and-dungeons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "leyline-resonance-stone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "machine-kin",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "material-four-axes",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "mermaid",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "mistwillow-buffer",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "mithril",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "naruel",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "oathstone-granite",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "orc",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "red-scar-plateau",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "daily-food-clothing-and-three-tier-materials",
+      "to": "tidal-exchange-port",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -15359,6 +16087,14 @@
     },
     {
       "from": "ecology-pollution-rules",
+      "to": "arche-flora-fauna-mounts-and-bestiary",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ecology-pollution-rules",
       "to": "beastkin",
       "relation": null,
       "relationEn": null,
@@ -15392,6 +16128,14 @@
     {
       "from": "ecology-pollution-rules",
       "to": "ether-dead-zone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "ecology-pollution-rules",
+      "to": "language-calendar-adventurers-and-dungeons",
       "relation": null,
       "relationEn": null,
       "directional": false,
@@ -20220,6 +20964,254 @@
       "relationEn": null,
       "directional": false,
       "source": "infobox"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "ancient-mana-spire",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "carapace-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "civic-calendar-standardization-pact",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "civic-calendar-standardization-pact",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "crystal-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "demon-king",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "dudren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "ecology-pollution-rules",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "era-2-spires-and-ruins",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "five-magic-schools",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "golem",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "leyline-resonance-stone",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "mamul",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "mithril",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "mycelian",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "noren",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "oathstone-granite",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "rift-seal-alloy",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "sea-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "seamstead",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "sunken-arch-trench",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "thin-seam-rift",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "tidal-exchange-port",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "vibration-cipher-rod",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "warfare-tide-doctrine-and-demon-front",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "warfare-tide-doctrine-and-demon-front",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "whitestone-crossing",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "language-calendar-adventurers-and-dungeons",
+      "to": "wild-slime",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
     },
     {
       "from": "leyline-resonance-stone",
@@ -26815,6 +27807,14 @@
     },
     {
       "from": "warfare-tide-doctrine-and-demon-front",
+      "to": "language-calendar-adventurers-and-dungeons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "warfare-tide-doctrine-and-demon-front",
       "to": "macro-leyline-climate-transport",
       "relation": null,
       "relationEn": null,
@@ -27262,6 +28262,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "f8828ec1dff4dc7c842d1ca69ef5ded4fe4016f1f2af2a5eb1f27ff7e93f523c",
-  "exportedAt": "2026-12-14T07:04:38.910Z"
+  "contentSha256": "95f44f647f73d83583bd2b121a628f68a01d4eaf3a514c3dba454b9fbf82545c",
+  "exportedAt": "2026-12-15T02:13:15.347Z"
 }
