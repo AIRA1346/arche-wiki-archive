@@ -10,17 +10,17 @@
     "grandCycleDays": 1080
   },
   "stats": {
-    "nodeCount": 178,
-    "edgeCount": 2501,
+    "nodeCount": 179,
+    "edgeCount": 2520,
     "typedEdgeCount": 386,
     "directionalEdgeCount": 46,
-    "translatedNodeCount": 178,
+    "translatedNodeCount": 179,
     "coverImageCount": 25,
     "globePinCount": 48,
     "openQuestionCount": 44,
     "timelineEventCount": 14,
     "perspectiveTotals": {
-      "truth": 183,
+      "truth": 184,
       "belief": 48,
       "open": 44
     },
@@ -31,7 +31,7 @@
       "directionalEdgeCount": 46
     },
     "categoryCounts": {
-      "lore": 34,
+      "lore": 35,
       "race": 35,
       "ecology": 9,
       "item": 16,
@@ -1101,6 +1101,45 @@
       },
       "openQuestionCount": 1,
       "url": "https://wiki.akashalibrary.com/w/arche-planetary-geography"
+    },
+    {
+      "slug": "arche-urban-planning-and-semul-masterplan",
+      "category": "lore",
+      "categoryLabel": {
+        "ko": "세계 원리",
+        "en": "World Laws"
+      },
+      "status": "adopted",
+      "visibility": "public",
+      "currentRevision": 1,
+      "contentSha256": "891ebdc7ad879187d41be09d9de17046ff1a7bd4d73e02412aef74ab150d3407",
+      "updatedAt": "2026-12-15T11:29:38.920Z",
+      "title": {
+        "ko": "아르케 범용 도시계획 원칙과 왕도 세물 마스터플랜",
+        "en": "Arche Universal Urban Planning Principles & Royal Capital Semul Masterplan"
+      },
+      "summary": {
+        "ko": "전 종족 공용 아르케 도시계획 5대 공리(\"주민은 바보가 아니다\"), 6단계 마스터플랜 파이프라인, 보행권 4단 위계, 10개 도시 영역 34종 인구비례 시설 공식, 배후지 4중 고리, 6종족 환경 치환 규칙과 이를 10만 도시 테마른 왕도 세물에 적용한 12구역·14근린주구·36핵심시설 설계를 정의한다.",
+        "en": "Species-reusable ARCHE urban planning standard built on five axioms ('inhabitants are not fools'), a 6-step pipeline, 4 walking tiers, 34 per-capita facility formulas across 10 domains, 4 hinterland rings, 6-species substitutions, and its 100,000-pop application to Semul (12 zones, 14 wards, 36 anchors)."
+      },
+      "aliases": [
+        "아르케 도시계획",
+        "세물 마스터플랜",
+        "도시계획 5대 공리",
+        "근린주구 14동",
+        "34종 도시 시설",
+        "배후지 4중 고리"
+      ],
+      "facets": {},
+      "geo": null,
+      "coverImage": null,
+      "perspectives": {
+        "truth": 1,
+        "belief": 0,
+        "open": 0
+      },
+      "openQuestionCount": 0,
+      "url": "https://wiki.akashalibrary.com/w/arche-urban-planning-and-semul-masterplan"
     },
     {
       "slug": "artisan-material-guilds",
@@ -8030,9 +8069,9 @@
       },
       "status": "draft",
       "visibility": "public",
-      "currentRevision": 6,
-      "contentSha256": "8cc6d57e87d88933f261a595e46c2257027a8a58b67c61ee6e71c3adc00f1dce",
-      "updatedAt": "2026-12-15T08:20:46.178Z",
+      "currentRevision": 7,
+      "contentSha256": "1d4b87a9b8760f24503141bcbe8c53d12a83facda1b7da55ff678cb8dfb1906e",
+      "updatedAt": "2026-12-15T11:29:39.443Z",
       "title": {
         "ko": "테마른",
         "en": "Temarn"
@@ -10428,6 +10467,150 @@
       "relationEn": null,
       "directional": false,
       "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "arche-economy-tidal-markets-and-four-layer-trade",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "arche-economy-tidal-markets-and-four-layer-trade",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "avian-folk",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "canon-rulings-v6",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "centaur-wind-relay",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "climate-biomes-and-habitat-architecture",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "dragon-palace",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "language-calendar-adventurers-and-dungeons",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "mana-cell",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "moedal",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "multi-species-law-vertical-jurisdiction",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "silver-forest",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "spirit-fox-archive-circle",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "temarn",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "temarn-farmhouse-objects-and-daily-routines",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "arche-urban-planning-and-semul-masterplan",
+      "to": "temarn-farmhouse-objects-and-daily-routines",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "infobox"
     },
     {
       "from": "artisan-material-guilds",
@@ -27287,6 +27470,14 @@
     },
     {
       "from": "temarn",
+      "to": "arche-urban-planning-and-semul-masterplan",
+      "relation": null,
+      "relationEn": null,
+      "directional": false,
+      "source": "body"
+    },
+    {
+      "from": "temarn",
       "to": "avian-folk",
       "relation": null,
       "relationEn": null,
@@ -28790,6 +28981,6 @@
       "source": "infobox"
     }
   ],
-  "contentSha256": "77c4eae5fb6eb2f744f29b831323d174f053e77167f460e08fd7a4303b5f4e8c",
-  "exportedAt": "2026-12-15T09:52:39.163Z"
+  "contentSha256": "8b90526220e7aefd9753cbf9ae73b328e38f61cf19795875df4b4fc7d05ef06e",
+  "exportedAt": "2026-12-15T11:30:10.148Z"
 }
